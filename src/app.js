@@ -11,7 +11,8 @@ function feedback(text){$('feedback').textContent=text;}
 function record(action,before,last=null){
   const result=m.RESET||action==='RESET'?'RESET':last?.INV?'RECUPERACIÓN':m.CONF?'CONFLICTO':m.RECH?'RECHAZO':m.q>before?'ENTRADA':m.q<before?'SALIDA':'RETENCIÓN';
   history.unshift({step:++sequence,action,before,after:m.q,LE:last?.LE??0,LS:last?.LS??0,result});history.splice(100);
-  if(last&&m.q!==before&&!last.INV)parking?.accepted();
+  if(result==='RESET')parking?.reset();
+  else if(last&&m.q!==before&&!last.INV)parking?.accepted(before,m.q);
   $('trace-empty').hidden=true;
   $('trace').innerHTML=history.map(r=>`<tr><td>${String(r.step).padStart(2,'0')}</td><td>${r.action}</td><td>${r.before} → ${r.after}</td><td>${r.LE} / ${r.LS}</td><td>${r.result}</td></tr>`).join('');
 }
