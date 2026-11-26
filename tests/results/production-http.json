@@ -1,41 +1,59 @@
 {
   "url": "https://fed-aforo9-web.vercel.app",
-  "status": 200,
-  "headers": {
-    "Accept-Ranges": "bytes",
-    "Access-Control-Allow-Origin": "*",
-    "Age": "26",
-    "Cache-Control": "public, max-age=0, must-revalidate",
-    "Content-Disposition": "inline",
-    "Content-Length": "7815",
-    "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'",
-    "Content-Type": "text/html; charset=utf-8",
-    "Date": "Thu, 26 Nov 2026 04:22:26 GMT",
-    "Etag": "\"75c7e08a23bba09a748e6c48f146047c\"",
-    "Last-Modified": "Thu, 26 Nov 2026 04:22:00 GMT",
-    "Referrer-Policy": "no-referrer",
-    "Server": "Vercel",
-    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload",
-    "X-Content-Type-Options": "nosniff",
-    "X-Robots-Tag": "noindex, nofollow, noarchive",
-    "X-Vercel-Cache": "HIT",
-    "X-Vercel-Id": "gru1::9swkk-1795666946936-66a8d13c8faa",
-    "Connection": "close"
-  },
-  "matches_local_html": true,
-  "noindex_meta": true,
+  "checkedAt": "2026-11-26T05:27:44.296Z",
   "assets": {
+    "index.html": {
+      "status": 200,
+      "match": true,
+      "sha256": "3e55005ec5d571a0d5f0ed6c39a87e0985e2fb1b0cdc106876516d8ea92b2f00",
+      "localSha256": "3e55005ec5d571a0d5f0ed6c39a87e0985e2fb1b0cdc106876516d8ea92b2f00"
+    },
     "assets/app.js": {
-      "match": true
+      "status": 200,
+      "match": true,
+      "sha256": "00b9b9b309dbe16ce901dea579159eb885ebf4497fdd5c3018ace5e76d85244c",
+      "localSha256": "00b9b9b309dbe16ce901dea579159eb885ebf4497fdd5c3018ace5e76d85244c"
     },
     "styles.css": {
-      "match": true
+      "status": 200,
+      "match": true,
+      "sha256": "45dc829ef6907dbf28c52cbedd485c9441fe7385f23eeff42b82a5e3072c774b",
+      "localSha256": "45dc829ef6907dbf28c52cbedd485c9441fe7385f23eeff42b82a5e3072c774b"
     },
     "assets/logo_fis.png": {
-      "match": true
+      "status": 200,
+      "match": true,
+      "sha256": "9ccc51db19ea356e60f5ffd96eae556fa9cf8349093c90de71426b41a015530e",
+      "localSha256": "9ccc51db19ea356e60f5ffd96eae556fa9cf8349093c90de71426b41a015530e"
     },
     "assets/logo_unica.png": {
-      "match": true
+      "status": 200,
+      "match": true,
+      "sha256": "41f429a94a7e0828104e799097a7c6528b06212cf03be6c2746a5662b5fcf90a",
+      "localSha256": "41f429a94a7e0828104e799097a7c6528b06212cf03be6c2746a5662b5fcf90a"
     }
-  }
+  },
+  "status": 200,
+  "headers": {
+    "access-control-allow-origin": "*",
+    "age": "200",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "content-disposition": "inline",
+    "content-encoding": "br",
+    "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Thu, 26 Nov 2026 05:27:43 GMT",
+    "etag": "W/\"75c7e08a23bba09a748e6c48f146047c\"",
+    "last-modified": "Thu, 26 Nov 2026 05:24:23 GMT",
+    "referrer-policy": "no-referrer",
+    "server": "Vercel",
+    "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+    "transfer-encoding": "chunked",
+    "x-content-type-options": "nosniff",
+    "x-robots-tag": "noindex, nofollow, noarchive",
+    "x-vercel-cache": "HIT",
+    "x-vercel-id": "gru1::4lv97-1795670863925-bb841b183418"
+  },
+  "matches_local_html": true,
+  "noindex_meta": true
 }
