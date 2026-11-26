@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Indexing is disabled by HTML robots meta and X-Robots-Tag response headers.

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#171a19">
+<title>Aforo9 · Laboratorio de lógica digital</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+<script defer src="assets/app.js"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#laboratorio" aria-label="Aforo9, inicio"><span class="brandmark">P<span>9</span></span><span>Aforo<span class="yellow">9</span><small>LABORATORIO DIGITAL</small></span></a><div class="course">FUNDAMENTOS DE ELECTRÓNICA DIGITAL <span>Proyecto integrador · Segundo parcial</span></div><div class="logos"><img src="assets/logo_unica.png" alt="Universidad Nacional San Luis Gonzaga"><img src="assets/logo_fis.png" alt="Facultad de Ingeniería de Sistemas"></div></header>
+<main id="laboratorio">
+<div class="intro"><div><p class="eyebrow">01 / SIMULADOR INTERACTIVO</p><h1>Nueve plazas.<br>Una lógica que las controla.</h1></div><p class="intro-note">Del pulso al estado.<br>Captura una solicitud, observa los biestables<br class="desktop"> y avanza el reloj para ver el resultado.</p></div>
+<div class="workspace">
+<section class="scene-panel" aria-label="Estacionamiento tridimensional">
+<div class="scene-heading"><span><i class="live-dot"></i> MAQUETA 3D</span><span id="render-label">Preparando WebGL…</span></div>
+<div id="scene" role="img" aria-label="Estacionamiento 3D con nueve plazas y barrera. La ocupación se describe debajo."><div id="scene-error" role="alert" hidden>No se pudo iniciar WebGL. La lógica sigue disponible; abre esta página en un navegador con aceleración gráfica.</div></div>
+<div class="view-tools" aria-label="Cámara"><button id="view-iso" class="small" aria-pressed="true">Perspectiva</button><button id="view-top" class="small" aria-pressed="false">Planta</button><span>Arrastra para girar</span></div>
+<div class="scene-bottom"><div><span class="eyebrow">OCUPACIÓN ACTUAL</span><p><strong id="count">0</strong><span> / 9 plazas</span></p></div><div class="availability"><strong id="available">9</strong><span>disponibles</span></div></div>
+<div id="spaces" class="spaces" aria-label="Estado de cada plaza"></div>
+<p class="scene-caption">Los autos representan el conteo, no sensores individuales. La barrera es una animación didáctica de una solicitud aceptada.</p>
+</section>
+<aside class="console" aria-labelledby="console-title">
+<div class="console-title"><span class="eyebrow">PANEL DE CONTROL</span><span class="mono">FED / 2P</span></div>
+<h2 id="console-title">Cada flanco cuenta.</h2>
+<div class="display-row"><svg id="display" viewBox="0 0 100 160" role="img" aria-label="Display: 0"><g id="segments"></g></svg><div><span class="eyebrow">ESTADO BCD</span><p id="bcd" class="bcd">0000</p><span id="clock-state" class="clock-state">CLK 0 · CAPTURA HABILITADA</span></div></div>
+<div class="leds"><span id="led-empty" class="led green">VACÍO <b>1</b></span><span id="led-full" class="led red">LLENO <b>0</b></span><span id="led-conflict" class="led amber">CONFLICTO <b>0</b></span><span id="led-reject" class="led amber">RECHAZO <b>0</b></span></div>
+<p class="register-note">CONFLICTO / RECHAZO conservan el último flanco.</p>
+<div class="mode"><label for="mode">Modo de operación</label><select id="mode"><option value="manual">Manual · solicitud + reloj</option><option value="step">Paso a paso · ciclo guiado</option></select></div>
+<div class="controls"><button id="entry" class="primary"><span>↗</span> ENTRADA <small>Pulso E</small></button><button id="exit"><span>↙</span> SALIDA <small>Pulso S</small></button><button id="both" class="wide">E + S <span>Solicitudes simultáneas</span></button><button id="clock">CLK ↑↓ <small>Ciclo completo</small></button><button id="reset">RESET <small>Asíncrono</small></button></div>
+<div id="step-controls" hidden><div class="phase-track"><span id="phase">01 / CAPTURAR SOLICITUD</span></div><button id="next" class="primary wide">Siguiente fase →</button></div>
+<div class="feedback" role="status" aria-live="polite" id="feedback">Listo. Envía un pulso de entrada y después un ciclo CLK.</div>
+</aside>
+</div>
+<section class="logic-panel" aria-labelledby="logic-title"><div class="section-head"><div><p class="eyebrow">02 / POR DENTRO DEL CIRCUITO</p><h2 id="logic-title">Señales, sin caja negra.</h2></div><span class="live-label">Valores del modelo web</span></div>
+<div class="logic-grid"><div class="signal-group"><h3>A / Memoria de solicitudes</h3><div id="latches" class="bit-row"></div><p>SR con NOR. Captura con CLK = 0 y RESET = 0; soltar el pulso no borra LE / LS.</p></div><div class="signal-group"><h3>B / Decisión combinacional</h3><div id="control-signals" class="bit-row"></div><p>UP / DN habilitan el conteo. INV fuerza la recuperación síncrona a 0000.</p></div><div class="signal-group"><h3>C / Excitación de los JK</h3><table><thead><tr><th>Bit</th><th>Q</th><th>J</th><th>K</th></tr></thead><tbody id="jk"></tbody></table><p>J/K actuales, antes del siguiente flanco. Al subir CLK se consumen las solicitudes y J/K se recalculan.</p></div></div>
+<details><summary>Banco de pruebas · flancos e inyección de estados</summary><div class="bench"><button id="rise">CLK = 1 · subida</button><button id="fall">CLK = 0 · bajada</button><button id="hold-reset" aria-pressed="false">RESET mantenido: 0</button><label>Estado inválido de prueba<select id="invalid"><option value="10">1010 (10)</option><option value="11">1011 (11)</option><option value="12">1100 (12)</option><option value="13">1101 (13)</option><option value="14">1110 (14)</option><option value="15">1111 (15)</option></select></label><button id="inject">Inyectar estado</button></div><p>Inyección didáctica, no entrada del circuito. En 10–15, el decodificador y los indicadores de extremos pueden tomar valores indiferentes; INV identifica el estado inválido y el próximo flanco recupera 0.</p></details>
+</section>
+<section class="trace-panel"><div class="section-head"><div><p class="eyebrow">03 / TRAZA DE OPERACIÓN</p><h2>Lo que ocurrió en el flanco.</h2></div><button id="download" class="small">Exportar CSV</button></div><div class="table-scroll"><table class="trace"><thead><tr><th>Paso</th><th>Acción</th><th>Q antes → después</th><th>LE / LS muestreados</th><th>Resultado</th></tr></thead><tbody id="trace"></tbody></table></div><p id="trace-empty">Aún no hay flancos registrados. La captura por sí sola no cambia el conteo.</p><p class="register-note">Se conservan hasta 100 operaciones en esta sesión; RESET se registra sin borrar la traza.</p></section>
+<section class="contract"><span class="eyebrow">ALCANCE DE LA MAQUETA</span><h2>Simulación lógica, no conexión física.</h2><p>Reproducción lógica independiente, contrastada con el modelo Python del circuito Logisim-evolution. <strong>No existe conexión en vivo con Logisim.</strong> Las entradas son pulsos digitales: no se implementan sensores físicos ni se promete antirrebote o un evento por pulsación sostenida. El contador interno es módulo 10; el control limita el aforo a 0–9.</p><p>RESET borra el conteo, las solicitudes y los indicadores de forma asíncrona. Una coincidencia LE = LS = 1 conserva el conteo y registra CONFLICTO; entrada en 9 o salida en 0 registra RECHAZO. En todos los casos, el flanco consume las solicitudes.</p></section>
+</main>
+<footer><span>Aforo9 · UNICA / FIS</span><span>VII ciclo · Sección B · Ica, diciembre de 2026</span><span>Sin red. Sin sensores. Con lógica.</span></footer>
+<noscript>Activa JavaScript para ejecutar el modelo y la escena 3D.</noscript>
+</body></html>

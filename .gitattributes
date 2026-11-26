@@ -1,0 +1,6 @@
+# Generated shader strings preserve upstream whitespace.
+assets/app.js -whitespace linguist-generated=true
+*.png binary
+*.js text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf

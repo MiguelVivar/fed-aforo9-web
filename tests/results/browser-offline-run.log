@@ -1,0 +1,158 @@
+
+> fed-aforo9-web@1.0.0 test:browser
+> node tests/browser.mjs
+
+{
+  "artifact": "file:///C:/Users/mviva/OneDrive/Documentos/UNIVERSIDAD/VII%20CICLO/CURSOS/FUNDAMENTOS%20DE%20ELECTR%C3%93NICA%20DIGITAL/PROYECTOS/Proyecto_Integrador_2P/06_Web3D/index.html",
+  "browser": "158.0.4370.33",
+  "checks": [
+    "initial empty state",
+    "capture persists after released pulse",
+    "clock consumes latch",
+    "simultaneous conflict",
+    "conflict indicator retained before edge",
+    "reset asynchronous",
+    "empty rejection",
+    "full saturation and rejection",
+    "nine real visible car groups",
+    "capture gated during high clock",
+    "held reset priority",
+    "held reset gates capture",
+    "inject 10 and INV",
+    "recover 10",
+    "inject 11 and INV",
+    "recover 11",
+    "inject 12 and INV",
+    "recover 12",
+    "inject 13 and INV",
+    "recover 13",
+    "inject 14 and INV",
+    "recover 14",
+    "inject 15 and INV",
+    "recover 15",
+    "guided capture",
+    "guided rising edge",
+    "guided falling edge",
+    "keyboard input",
+    "five occupied scene groups",
+    "top view selected",
+    "CSV exported",
+    "no page overflow 320",
+    "images loaded 320",
+    "button labels 320",
+    "no page overflow 390",
+    "images loaded 390",
+    "button labels 390",
+    "no page overflow 768",
+    "images loaded 768",
+    "button labels 768",
+    "no page overflow 1024",
+    "images loaded 1024",
+    "button labels 1024",
+    "no page overflow 1440",
+    "images loaded 1440",
+    "button labels 1440",
+    "webgl renderer",
+    "nine modeled slots",
+    "no uncaught browser errors",
+    "no HTTP requests offline",
+    "mobile touch entry + clock"
+  ],
+  "viewports": [
+    {
+      "width": 320,
+      "client": 320,
+      "scroll": 320,
+      "broken": 0,
+      "canvas": {
+        "x": 21,
+        "y": 357.296875,
+        "width": 278,
+        "height": 320,
+        "top": 357.296875,
+        "right": 299,
+        "bottom": 677.296875,
+        "left": 21
+      },
+      "unlabeled": 0
+    },
+    {
+      "width": 390,
+      "client": 390,
+      "scroll": 390,
+      "broken": 0,
+      "canvas": {
+        "x": 21,
+        "y": 351.796875,
+        "width": 348,
+        "height": 320,
+        "top": 351.796875,
+        "right": 369,
+        "bottom": 671.796875,
+        "left": 21
+      },
+      "unlabeled": 0
+    },
+    {
+      "width": 768,
+      "client": 768,
+      "scroll": 768,
+      "broken": 0,
+      "canvas": {
+        "x": 25,
+        "y": 260.6875,
+        "width": 389.109375,
+        "height": 420,
+        "top": 260.6875,
+        "right": 414.109375,
+        "bottom": 680.6875,
+        "left": 25
+      },
+      "unlabeled": 0
+    },
+    {
+      "width": 1024,
+      "client": 1024,
+      "scroll": 1024,
+      "broken": 0,
+      "canvas": {
+        "x": 41,
+        "y": 272.59375,
+        "width": 583.453125,
+        "height": 420,
+        "top": 272.59375,
+        "right": 624.453125,
+        "bottom": 692.59375,
+        "left": 41
+      },
+      "unlabeled": 0
+    },
+    {
+      "width": 1440,
+      "client": 1440,
+      "scroll": 1440,
+      "broken": 0,
+      "canvas": {
+        "x": 41,
+        "y": 300.03125,
+        "width": 848.171875,
+        "height": 420,
+        "top": 300.03125,
+        "right": 889.171875,
+        "bottom": 720.03125,
+        "left": 41
+      },
+      "unlabeled": 0
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "finalScene": {
+    "webgl": true,
+    "drawCalls": 387,
+    "triangles": 6950,
+    "visibleCars": 5,
+    "slots": 9
+  },
+  "passed": true
+}

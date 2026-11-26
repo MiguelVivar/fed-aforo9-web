@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.vercel/
+.env*
+*.pem
+__pycache__/
+tests/results/*.tmp

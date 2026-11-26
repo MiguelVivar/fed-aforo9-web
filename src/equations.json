@@ -1,0 +1,392 @@
+{
+  "sourceSHA256": "5141ab6fd41af89ac4dae77b915c1a55d9bb66192e09a9de3215115d20c17c62",
+  "up": {
+    "J3": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "-111"
+      ],
+      "expression": "Q2·Q1·Q0"
+    },
+    "K3": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "---1"
+      ],
+      "expression": "Q0"
+    },
+    "J2": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "--11"
+      ],
+      "expression": "Q1·Q0"
+    },
+    "K2": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "--11"
+      ],
+      "expression": "Q1·Q0"
+    },
+    "J1": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "0--1"
+      ],
+      "expression": "Q3'·Q0"
+    },
+    "K1": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "---1"
+      ],
+      "expression": "Q0"
+    },
+    "J0": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "----"
+      ],
+      "expression": "1"
+    },
+    "K0": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "----"
+      ],
+      "expression": "1"
+    }
+  },
+  "dn": {
+    "J3": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "-000"
+      ],
+      "expression": "Q2'·Q1'·Q0'"
+    },
+    "K3": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "---0"
+      ],
+      "expression": "Q0'"
+    },
+    "J2": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "1--0"
+      ],
+      "expression": "Q3·Q0'"
+    },
+    "K2": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "--00"
+      ],
+      "expression": "Q1'·Q0'"
+    },
+    "J1": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "1--0",
+        "-1-0"
+      ],
+      "expression": "Q3·Q0' + Q2·Q0'"
+    },
+    "K1": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "---0"
+      ],
+      "expression": "Q0'"
+    },
+    "J0": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "----"
+      ],
+      "expression": "1"
+    },
+    "K0": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "----"
+      ],
+      "expression": "1"
+    }
+  },
+  "control": {
+    "UP": {
+      "variables": [
+        "LE",
+        "LS",
+        "LLENO",
+        "VACÍO"
+      ],
+      "terms": [
+        "100-"
+      ],
+      "expression": "LE·LS'·LLENO'"
+    },
+    "DN": {
+      "variables": [
+        "LE",
+        "LS",
+        "LLENO",
+        "VACÍO"
+      ],
+      "terms": [
+        "01-0"
+      ],
+      "expression": "LE'·LS·VACÍO'"
+    },
+    "CONF": {
+      "variables": [
+        "LE",
+        "LS",
+        "LLENO",
+        "VACÍO"
+      ],
+      "terms": [
+        "11--"
+      ],
+      "expression": "LE·LS"
+    },
+    "RECH": {
+      "variables": [
+        "LE",
+        "LS",
+        "LLENO",
+        "VACÍO"
+      ],
+      "terms": [
+        "101-",
+        "01-1"
+      ],
+      "expression": "LE·LS'·LLENO + LE'·LS·VACÍO"
+    }
+  },
+  "segments": {
+    "a": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "1---",
+        "--1-",
+        "-1-1",
+        "-0-0"
+      ],
+      "expression": "Q3 + Q1 + Q2·Q0 + Q2'·Q0'"
+    },
+    "b": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "-0--",
+        "--11",
+        "--00"
+      ],
+      "expression": "Q2' + Q1·Q0 + Q1'·Q0'"
+    },
+    "c": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "-1--",
+        "--0-",
+        "---1"
+      ],
+      "expression": "Q2 + Q1' + Q0"
+    },
+    "d": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "1---",
+        "-01-",
+        "-0-0",
+        "--10",
+        "-101"
+      ],
+      "expression": "Q3 + Q2'·Q1 + Q2'·Q0' + Q1·Q0' + Q2·Q1'·Q0"
+    },
+    "e": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "-0-0",
+        "--10"
+      ],
+      "expression": "Q2'·Q0' + Q1·Q0'"
+    },
+    "f": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "1---",
+        "-10-",
+        "-1-0",
+        "--00"
+      ],
+      "expression": "Q3 + Q2·Q1' + Q2·Q0' + Q1'·Q0'"
+    },
+    "g": {
+      "variables": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q0"
+      ],
+      "terms": [
+        "1---",
+        "-10-",
+        "-01-",
+        "--10"
+      ],
+      "expression": "Q3 + Q2·Q1' + Q2'·Q1 + Q1·Q0'"
+    }
+  },
+  "full": {
+    "variables": [
+      "Q3",
+      "Q2",
+      "Q1",
+      "Q0"
+    ],
+    "terms": [
+      "1--1"
+    ],
+    "expression": "Q3·Q0"
+  },
+  "empty": {
+    "variables": [
+      "Q3",
+      "Q2",
+      "Q1",
+      "Q0"
+    ],
+    "terms": [
+      "0000"
+    ],
+    "expression": "Q3'·Q2'·Q1'·Q0'"
+  },
+  "invalid": {
+    "variables": [
+      "Q3",
+      "Q2",
+      "Q1",
+      "Q0"
+    ],
+    "terms": [
+      "11--",
+      "1-1-"
+    ],
+    "expression": "Q3·Q2 + Q3·Q1"
+  }
+}
