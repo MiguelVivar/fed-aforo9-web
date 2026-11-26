@@ -1,0 +1,75 @@
+Vercel CLI 59.10.0 (Node.js 24.19.0)
+The "--name" option is deprecated (https://vercel.link/name-flag)
+Loading teams…
+
+  Directory       ~\OneDrive\Documentos\UNIVERSIDAD\VII CICLO\CURSOS\FUNDAMENTOS DE ELECTRÓNICA DIGITAL\PROYECTOS\Proyecto_Integrador_2P\06_Web3D
+
+Searching for existing projects…
+  Local settings detected in vercel.json:
+  Build Command: npm run build
+  Output Directory: dist
+
+  No framework detected. Default Project Settings:
+  Development Command: None
+  Install Command: `yarn install`, `pnpm install`, `npm install`, or `bun install`
+
+✓ Created         miguelvivars-projects/fed-aforo9-web
+> Connecting GitHub repository: https://github.com/MiguelVivar/fed-aforo9-web
+> Connected
+Deploying miguelvivars-projects/fed-aforo9-web
+Uploading [--------------------] (0.0B/1.4MB)
+Uploading [=====---------------] (370.9KB/1.4MB)
+Uploading [==========----------] (746.1KB/1.4MB)
+Uploading [===============-----] (1.1MB/1.4MB)
+Uploading [====================] (1.4MB/1.4MB)
+  Inspect         https://vercel.com/miguelvivars-projects/fed-aforo9-web/G9vKycFyuaZwPWnY1oa7vtqT51UX
+  Production      https://fed-aforo9-apdam6lsq-miguelvivars-projects.vercel.app
+Building…
+Building…
+Running build in Washington, D.C., USA (East) – iad1
+Build machine configuration: 2 cores, 8 GB
+Retrieving list of deployment files...
+Previous build caches not available.
+Downloading 27 deployment files...
+Running "vercel build"
+Vercel CLI 66.6.0
+Installing dependencies...
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+added 4 packages in 2s
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+> fed-aforo9-web@1.0.0 build
+> node build.mjs
+Offline index.html and deployable dist/ built.
+[2K[1A[2K[G  Production      https://fed-aforo9-apdam6lsq-miguelvivars-projects.vercel.app
+Completing…
+▲ Aliased         https://fed-aforo9-web.vercel.app
+{
+  "status": "ok",
+  "deployment": {
+    "id": "dpl_G9vKycFyuaZwPWnY1oa7vtqT51UX",
+    "url": "https://fed-aforo9-apdam6lsq-miguelvivars-projects.vercel.app",
+    "inspectorUrl": "https://vercel.com/miguelvivars-projects/fed-aforo9-web/G9vKycFyuaZwPWnY1oa7vtqT51UX",
+    "readyState": "READY",
+    "target": "production",
+    "deploymentApiUrl": "https://api.vercel.com/v13/deployments/dpl_G9vKycFyuaZwPWnY1oa7vtqT51UX"
+  },
+  "message": "Deployment fed-aforo9-apdam6lsq-miguelvivars-projects.vercel.app ready.",
+  "next": [
+    {
+      "command": "vercel curl https://fed-aforo9-apdam6lsq-miguelvivars-projects.vercel.app",
+      "when": "Verify deployment, including when Deployment Protection is enabled"
+    },
+    {
+      "command": "vercel inspect fed-aforo9-apdam6lsq-miguelvivars-projects.vercel.app",
+      "when": "Inspect deployment"
+    },
+    {
+      "command": "vercel deploy --prod",
+      "when": "Promote to production"
+    }
+  ]
+}

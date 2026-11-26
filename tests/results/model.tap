@@ -1,99 +1,532 @@
-
-> fed-aforo9-web@1.0.0 test
-> node --test tests/model.test.mjs
-
-✔ Python q=0 LE=0 LS=0 (4.7731ms)
-✔ Python q=0 LE=0 LS=1 (0.2803ms)
-✔ Python q=0 LE=1 LS=0 (0.2119ms)
-✔ Python q=0 LE=1 LS=1 (0.2271ms)
-✔ Python q=1 LE=0 LS=0 (0.184ms)
-✔ Python q=1 LE=0 LS=1 (0.1631ms)
-✔ Python q=1 LE=1 LS=0 (0.2028ms)
-✔ Python q=1 LE=1 LS=1 (0.148ms)
-✔ Python q=2 LE=0 LS=0 (0.1627ms)
-✔ Python q=2 LE=0 LS=1 (0.3196ms)
-✔ Python q=2 LE=1 LS=0 (0.2768ms)
-✔ Python q=2 LE=1 LS=1 (0.1751ms)
-✔ Python q=3 LE=0 LS=0 (0.1024ms)
-✔ Python q=3 LE=0 LS=1 (0.1112ms)
-✔ Python q=3 LE=1 LS=0 (0.1084ms)
-✔ Python q=3 LE=1 LS=1 (0.1685ms)
-✔ Python q=4 LE=0 LS=0 (0.1672ms)
-✔ Python q=4 LE=0 LS=1 (0.1962ms)
-✔ Python q=4 LE=1 LS=0 (0.1392ms)
-✔ Python q=4 LE=1 LS=1 (0.0764ms)
-✔ Python q=5 LE=0 LS=0 (0.0861ms)
-✔ Python q=5 LE=0 LS=1 (0.1277ms)
-✔ Python q=5 LE=1 LS=0 (0.1208ms)
-✔ Python q=5 LE=1 LS=1 (0.0875ms)
-✔ Python q=6 LE=0 LS=0 (0.8594ms)
-✔ Python q=6 LE=0 LS=1 (0.2413ms)
-✔ Python q=6 LE=1 LS=0 (0.1456ms)
-✔ Python q=6 LE=1 LS=1 (0.1662ms)
-✔ Python q=7 LE=0 LS=0 (0.1443ms)
-✔ Python q=7 LE=0 LS=1 (0.131ms)
-✔ Python q=7 LE=1 LS=0 (0.1704ms)
-✔ Python q=7 LE=1 LS=1 (0.1473ms)
-✔ Python q=8 LE=0 LS=0 (0.1243ms)
-✔ Python q=8 LE=0 LS=1 (0.1248ms)
-✔ Python q=8 LE=1 LS=0 (0.18ms)
-✔ Python q=8 LE=1 LS=1 (0.1779ms)
-✔ Python q=9 LE=0 LS=0 (0.201ms)
-✔ Python q=9 LE=0 LS=1 (0.1535ms)
-✔ Python q=9 LE=1 LS=0 (0.1107ms)
-✔ Python q=9 LE=1 LS=1 (0.2378ms)
-✔ Python q=10 LE=0 LS=0 (0.1312ms)
-✔ Python q=10 LE=0 LS=1 (0.0889ms)
-✔ Python q=10 LE=1 LS=0 (0.1356ms)
-✔ Python q=10 LE=1 LS=1 (0.1129ms)
-✔ Python q=11 LE=0 LS=0 (0.1656ms)
-✔ Python q=11 LE=0 LS=1 (0.163ms)
-✔ Python q=11 LE=1 LS=0 (0.1756ms)
-✔ Python q=11 LE=1 LS=1 (0.1934ms)
-✔ Python q=12 LE=0 LS=0 (0.1705ms)
-✔ Python q=12 LE=0 LS=1 (0.098ms)
-✔ Python q=12 LE=1 LS=0 (0.113ms)
-✔ Python q=12 LE=1 LS=1 (0.0764ms)
-✔ Python q=13 LE=0 LS=0 (0.2985ms)
-✔ Python q=13 LE=0 LS=1 (0.1009ms)
-✔ Python q=13 LE=1 LS=0 (0.1103ms)
-✔ Python q=13 LE=1 LS=1 (0.0767ms)
-✔ Python q=14 LE=0 LS=0 (0.1019ms)
-✔ Python q=14 LE=0 LS=1 (0.078ms)
-✔ Python q=14 LE=1 LS=0 (0.7022ms)
-✔ Python q=14 LE=1 LS=1 (0.1077ms)
-✔ Python q=15 LE=0 LS=0 (0.0585ms)
-✔ Python q=15 LE=0 LS=1 (0.0519ms)
-✔ Python q=15 LE=1 LS=0 (0.0508ms)
-✔ Python q=15 LE=1 LS=1 (0.093ms)
-✔ Academic case 1 (0.3383ms)
-✔ Academic case 2 (0.1303ms)
-✔ Academic case 3 (0.0626ms)
-✔ Academic case 4 (0.0659ms)
-✔ Academic case 5 (0.0807ms)
-✔ Academic case 6 (0.0642ms)
-✔ Academic case 7 (0.0487ms)
-✔ Academic case 8 (0.0536ms)
-✔ Academic case 9 (0.0546ms)
-✔ Academic case 10 (0.0455ms)
-✔ Academic case 11 (0.0411ms)
-✔ Academic case 12 (0.032ms)
-✔ Academic case 13 (0.0406ms)
-✔ Academic case 14 (0.0336ms)
-✔ Academic case 15 (0.0445ms)
-✔ Academic case 16 (0.041ms)
-✔ Academic case 17 (0.1724ms)
-✔ Academic case 18 (0.1778ms)
-✔ pulse retained after release, captured only while low (0.1214ms)
-✔ asynchronous reset and reset capture gate (0.1572ms)
-✔ registered indicators last until next rising edge or reset (0.1262ms)
-✔ held input recaptures at falling edge: no debounce claim (0.0916ms)
-✔ repeated high clock is not another edge (0.1323ms)
-ℹ tests 87
-ℹ suites 0
-ℹ pass 87
-ℹ fail 0
-ℹ cancelled 0
-ℹ skipped 0
-ℹ todo 0
-ℹ duration_ms 206.1124
+TAP version 13
+# Subtest: Python q=0 LE=0 LS=0
+ok 1 - Python q=0 LE=0 LS=0
+  ---
+  duration_ms: 8.8176
+  type: 'test'
+  ...
+# Subtest: Python q=0 LE=0 LS=1
+ok 2 - Python q=0 LE=0 LS=1
+  ---
+  duration_ms: 0.826
+  type: 'test'
+  ...
+# Subtest: Python q=0 LE=1 LS=0
+ok 3 - Python q=0 LE=1 LS=0
+  ---
+  duration_ms: 0.552
+  type: 'test'
+  ...
+# Subtest: Python q=0 LE=1 LS=1
+ok 4 - Python q=0 LE=1 LS=1
+  ---
+  duration_ms: 0.4615
+  type: 'test'
+  ...
+# Subtest: Python q=1 LE=0 LS=0
+ok 5 - Python q=1 LE=0 LS=0
+  ---
+  duration_ms: 0.4356
+  type: 'test'
+  ...
+# Subtest: Python q=1 LE=0 LS=1
+ok 6 - Python q=1 LE=0 LS=1
+  ---
+  duration_ms: 0.3708
+  type: 'test'
+  ...
+# Subtest: Python q=1 LE=1 LS=0
+ok 7 - Python q=1 LE=1 LS=0
+  ---
+  duration_ms: 0.484
+  type: 'test'
+  ...
+# Subtest: Python q=1 LE=1 LS=1
+ok 8 - Python q=1 LE=1 LS=1
+  ---
+  duration_ms: 0.3308
+  type: 'test'
+  ...
+# Subtest: Python q=2 LE=0 LS=0
+ok 9 - Python q=2 LE=0 LS=0
+  ---
+  duration_ms: 0.4484
+  type: 'test'
+  ...
+# Subtest: Python q=2 LE=0 LS=1
+ok 10 - Python q=2 LE=0 LS=1
+  ---
+  duration_ms: 0.6796
+  type: 'test'
+  ...
+# Subtest: Python q=2 LE=1 LS=0
+ok 11 - Python q=2 LE=1 LS=0
+  ---
+  duration_ms: 0.4207
+  type: 'test'
+  ...
+# Subtest: Python q=2 LE=1 LS=1
+ok 12 - Python q=2 LE=1 LS=1
+  ---
+  duration_ms: 0.3693
+  type: 'test'
+  ...
+# Subtest: Python q=3 LE=0 LS=0
+ok 13 - Python q=3 LE=0 LS=0
+  ---
+  duration_ms: 0.2473
+  type: 'test'
+  ...
+# Subtest: Python q=3 LE=0 LS=1
+ok 14 - Python q=3 LE=0 LS=1
+  ---
+  duration_ms: 0.1966
+  type: 'test'
+  ...
+# Subtest: Python q=3 LE=1 LS=0
+ok 15 - Python q=3 LE=1 LS=0
+  ---
+  duration_ms: 0.1809
+  type: 'test'
+  ...
+# Subtest: Python q=3 LE=1 LS=1
+ok 16 - Python q=3 LE=1 LS=1
+  ---
+  duration_ms: 0.1928
+  type: 'test'
+  ...
+# Subtest: Python q=4 LE=0 LS=0
+ok 17 - Python q=4 LE=0 LS=0
+  ---
+  duration_ms: 0.177
+  type: 'test'
+  ...
+# Subtest: Python q=4 LE=0 LS=1
+ok 18 - Python q=4 LE=0 LS=1
+  ---
+  duration_ms: 0.2068
+  type: 'test'
+  ...
+# Subtest: Python q=4 LE=1 LS=0
+ok 19 - Python q=4 LE=1 LS=0
+  ---
+  duration_ms: 0.1838
+  type: 'test'
+  ...
+# Subtest: Python q=4 LE=1 LS=1
+ok 20 - Python q=4 LE=1 LS=1
+  ---
+  duration_ms: 0.1581
+  type: 'test'
+  ...
+# Subtest: Python q=5 LE=0 LS=0
+ok 21 - Python q=5 LE=0 LS=0
+  ---
+  duration_ms: 0.1739
+  type: 'test'
+  ...
+# Subtest: Python q=5 LE=0 LS=1
+ok 22 - Python q=5 LE=0 LS=1
+  ---
+  duration_ms: 0.2759
+  type: 'test'
+  ...
+# Subtest: Python q=5 LE=1 LS=0
+ok 23 - Python q=5 LE=1 LS=0
+  ---
+  duration_ms: 0.1867
+  type: 'test'
+  ...
+# Subtest: Python q=5 LE=1 LS=1
+ok 24 - Python q=5 LE=1 LS=1
+  ---
+  duration_ms: 0.2107
+  type: 'test'
+  ...
+# Subtest: Python q=6 LE=0 LS=0
+ok 25 - Python q=6 LE=0 LS=0
+  ---
+  duration_ms: 1.7246
+  type: 'test'
+  ...
+# Subtest: Python q=6 LE=0 LS=1
+ok 26 - Python q=6 LE=0 LS=1
+  ---
+  duration_ms: 0.3566
+  type: 'test'
+  ...
+# Subtest: Python q=6 LE=1 LS=0
+ok 27 - Python q=6 LE=1 LS=0
+  ---
+  duration_ms: 0.2021
+  type: 'test'
+  ...
+# Subtest: Python q=6 LE=1 LS=1
+ok 28 - Python q=6 LE=1 LS=1
+  ---
+  duration_ms: 0.3202
+  type: 'test'
+  ...
+# Subtest: Python q=7 LE=0 LS=0
+ok 29 - Python q=7 LE=0 LS=0
+  ---
+  duration_ms: 0.196
+  type: 'test'
+  ...
+# Subtest: Python q=7 LE=0 LS=1
+ok 30 - Python q=7 LE=0 LS=1
+  ---
+  duration_ms: 0.1434
+  type: 'test'
+  ...
+# Subtest: Python q=7 LE=1 LS=0
+ok 31 - Python q=7 LE=1 LS=0
+  ---
+  duration_ms: 0.2306
+  type: 'test'
+  ...
+# Subtest: Python q=7 LE=1 LS=1
+ok 32 - Python q=7 LE=1 LS=1
+  ---
+  duration_ms: 0.1342
+  type: 'test'
+  ...
+# Subtest: Python q=8 LE=0 LS=0
+ok 33 - Python q=8 LE=0 LS=0
+  ---
+  duration_ms: 0.1479
+  type: 'test'
+  ...
+# Subtest: Python q=8 LE=0 LS=1
+ok 34 - Python q=8 LE=0 LS=1
+  ---
+  duration_ms: 0.1664
+  type: 'test'
+  ...
+# Subtest: Python q=8 LE=1 LS=0
+ok 35 - Python q=8 LE=1 LS=0
+  ---
+  duration_ms: 0.2162
+  type: 'test'
+  ...
+# Subtest: Python q=8 LE=1 LS=1
+ok 36 - Python q=8 LE=1 LS=1
+  ---
+  duration_ms: 0.1854
+  type: 'test'
+  ...
+# Subtest: Python q=9 LE=0 LS=0
+ok 37 - Python q=9 LE=0 LS=0
+  ---
+  duration_ms: 0.2884
+  type: 'test'
+  ...
+# Subtest: Python q=9 LE=0 LS=1
+ok 38 - Python q=9 LE=0 LS=1
+  ---
+  duration_ms: 0.1469
+  type: 'test'
+  ...
+# Subtest: Python q=9 LE=1 LS=0
+ok 39 - Python q=9 LE=1 LS=0
+  ---
+  duration_ms: 0.1912
+  type: 'test'
+  ...
+# Subtest: Python q=9 LE=1 LS=1
+ok 40 - Python q=9 LE=1 LS=1
+  ---
+  duration_ms: 0.1499
+  type: 'test'
+  ...
+# Subtest: Python q=10 LE=0 LS=0
+ok 41 - Python q=10 LE=0 LS=0
+  ---
+  duration_ms: 0.2359
+  type: 'test'
+  ...
+# Subtest: Python q=10 LE=0 LS=1
+ok 42 - Python q=10 LE=0 LS=1
+  ---
+  duration_ms: 0.1308
+  type: 'test'
+  ...
+# Subtest: Python q=10 LE=1 LS=0
+ok 43 - Python q=10 LE=1 LS=0
+  ---
+  duration_ms: 0.2555
+  type: 'test'
+  ...
+# Subtest: Python q=10 LE=1 LS=1
+ok 44 - Python q=10 LE=1 LS=1
+  ---
+  duration_ms: 0.212
+  type: 'test'
+  ...
+# Subtest: Python q=11 LE=0 LS=0
+ok 45 - Python q=11 LE=0 LS=0
+  ---
+  duration_ms: 0.1488
+  type: 'test'
+  ...
+# Subtest: Python q=11 LE=0 LS=1
+ok 46 - Python q=11 LE=0 LS=1
+  ---
+  duration_ms: 0.1302
+  type: 'test'
+  ...
+# Subtest: Python q=11 LE=1 LS=0
+ok 47 - Python q=11 LE=1 LS=0
+  ---
+  duration_ms: 0.1154
+  type: 'test'
+  ...
+# Subtest: Python q=11 LE=1 LS=1
+ok 48 - Python q=11 LE=1 LS=1
+  ---
+  duration_ms: 0.1276
+  type: 'test'
+  ...
+# Subtest: Python q=12 LE=0 LS=0
+ok 49 - Python q=12 LE=0 LS=0
+  ---
+  duration_ms: 0.1366
+  type: 'test'
+  ...
+# Subtest: Python q=12 LE=0 LS=1
+ok 50 - Python q=12 LE=0 LS=1
+  ---
+  duration_ms: 0.1978
+  type: 'test'
+  ...
+# Subtest: Python q=12 LE=1 LS=0
+ok 51 - Python q=12 LE=1 LS=0
+  ---
+  duration_ms: 0.1359
+  type: 'test'
+  ...
+# Subtest: Python q=12 LE=1 LS=1
+ok 52 - Python q=12 LE=1 LS=1
+  ---
+  duration_ms: 0.1138
+  type: 'test'
+  ...
+# Subtest: Python q=13 LE=0 LS=0
+ok 53 - Python q=13 LE=0 LS=0
+  ---
+  duration_ms: 0.4242
+  type: 'test'
+  ...
+# Subtest: Python q=13 LE=0 LS=1
+ok 54 - Python q=13 LE=0 LS=1
+  ---
+  duration_ms: 0.1175
+  type: 'test'
+  ...
+# Subtest: Python q=13 LE=1 LS=0
+ok 55 - Python q=13 LE=1 LS=0
+  ---
+  duration_ms: 0.1334
+  type: 'test'
+  ...
+# Subtest: Python q=13 LE=1 LS=1
+ok 56 - Python q=13 LE=1 LS=1
+  ---
+  duration_ms: 0.1162
+  type: 'test'
+  ...
+# Subtest: Python q=14 LE=0 LS=0
+ok 57 - Python q=14 LE=0 LS=0
+  ---
+  duration_ms: 0.1132
+  type: 'test'
+  ...
+# Subtest: Python q=14 LE=0 LS=1
+ok 58 - Python q=14 LE=0 LS=1
+  ---
+  duration_ms: 0.1149
+  type: 'test'
+  ...
+# Subtest: Python q=14 LE=1 LS=0
+ok 59 - Python q=14 LE=1 LS=0
+  ---
+  duration_ms: 0.1043
+  type: 'test'
+  ...
+# Subtest: Python q=14 LE=1 LS=1
+ok 60 - Python q=14 LE=1 LS=1
+  ---
+  duration_ms: 1.4146
+  type: 'test'
+  ...
+# Subtest: Python q=15 LE=0 LS=0
+ok 61 - Python q=15 LE=0 LS=0
+  ---
+  duration_ms: 0.1655
+  type: 'test'
+  ...
+# Subtest: Python q=15 LE=0 LS=1
+ok 62 - Python q=15 LE=0 LS=1
+  ---
+  duration_ms: 0.1109
+  type: 'test'
+  ...
+# Subtest: Python q=15 LE=1 LS=0
+ok 63 - Python q=15 LE=1 LS=0
+  ---
+  duration_ms: 0.0984
+  type: 'test'
+  ...
+# Subtest: Python q=15 LE=1 LS=1
+ok 64 - Python q=15 LE=1 LS=1
+  ---
+  duration_ms: 0.182
+  type: 'test'
+  ...
+# Subtest: Academic case 1
+ok 65 - Academic case 1
+  ---
+  duration_ms: 0.437
+  type: 'test'
+  ...
+# Subtest: Academic case 2
+ok 66 - Academic case 2
+  ---
+  duration_ms: 0.5444
+  type: 'test'
+  ...
+# Subtest: Academic case 3
+ok 67 - Academic case 3
+  ---
+  duration_ms: 0.333
+  type: 'test'
+  ...
+# Subtest: Academic case 4
+ok 68 - Academic case 4
+  ---
+  duration_ms: 0.2534
+  type: 'test'
+  ...
+# Subtest: Academic case 5
+ok 69 - Academic case 5
+  ---
+  duration_ms: 0.3486
+  type: 'test'
+  ...
+# Subtest: Academic case 6
+ok 70 - Academic case 6
+  ---
+  duration_ms: 0.1794
+  type: 'test'
+  ...
+# Subtest: Academic case 7
+ok 71 - Academic case 7
+  ---
+  duration_ms: 0.1122
+  type: 'test'
+  ...
+# Subtest: Academic case 8
+ok 72 - Academic case 8
+  ---
+  duration_ms: 0.4714
+  type: 'test'
+  ...
+# Subtest: Academic case 9
+ok 73 - Academic case 9
+  ---
+  duration_ms: 0.2695
+  type: 'test'
+  ...
+# Subtest: Academic case 10
+ok 74 - Academic case 10
+  ---
+  duration_ms: 0.1874
+  type: 'test'
+  ...
+# Subtest: Academic case 11
+ok 75 - Academic case 11
+  ---
+  duration_ms: 0.3287
+  type: 'test'
+  ...
+# Subtest: Academic case 12
+ok 76 - Academic case 12
+  ---
+  duration_ms: 0.1168
+  type: 'test'
+  ...
+# Subtest: Academic case 13
+ok 77 - Academic case 13
+  ---
+  duration_ms: 0.172
+  type: 'test'
+  ...
+# Subtest: Academic case 14
+ok 78 - Academic case 14
+  ---
+  duration_ms: 0.3074
+  type: 'test'
+  ...
+# Subtest: Academic case 15
+ok 79 - Academic case 15
+  ---
+  duration_ms: 0.2213
+  type: 'test'
+  ...
+# Subtest: Academic case 16
+ok 80 - Academic case 16
+  ---
+  duration_ms: 0.1545
+  type: 'test'
+  ...
+# Subtest: Academic case 17
+ok 81 - Academic case 17
+  ---
+  duration_ms: 0.8061
+  type: 'test'
+  ...
+# Subtest: Academic case 18
+ok 82 - Academic case 18
+  ---
+  duration_ms: 0.5116
+  type: 'test'
+  ...
+# Subtest: pulse retained after release, captured only while low
+ok 83 - pulse retained after release, captured only while low
+  ---
+  duration_ms: 0.5094
+  type: 'test'
+  ...
+# Subtest: asynchronous reset and reset capture gate
+ok 84 - asynchronous reset and reset capture gate
+  ---
+  duration_ms: 0.2598
+  type: 'test'
+  ...
+# Subtest: registered indicators last until next rising edge or reset
+ok 85 - registered indicators last until next rising edge or reset
+  ---
+  duration_ms: 0.4876
+  type: 'test'
+  ...
+# Subtest: held input recaptures at falling edge: no debounce claim
+ok 86 - held input recaptures at falling edge: no debounce claim
+  ---
+  duration_ms: 0.2572
+  type: 'test'
+  ...
+# Subtest: repeated high clock is not another edge
+ok 87 - repeated high clock is not another edge
+  ---
+  duration_ms: 0.3607
+  type: 'test'
+  ...
+1..87
+# tests 87
+# suites 0
+# pass 87
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 238.5399

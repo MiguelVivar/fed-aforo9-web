@@ -1,0 +1,41 @@
+{
+  "url": "https://fed-aforo9-web.vercel.app",
+  "status": 200,
+  "headers": {
+    "Accept-Ranges": "bytes",
+    "Access-Control-Allow-Origin": "*",
+    "Age": "26",
+    "Cache-Control": "public, max-age=0, must-revalidate",
+    "Content-Disposition": "inline",
+    "Content-Length": "7815",
+    "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'",
+    "Content-Type": "text/html; charset=utf-8",
+    "Date": "Thu, 26 Nov 2026 04:22:26 GMT",
+    "Etag": "\"75c7e08a23bba09a748e6c48f146047c\"",
+    "Last-Modified": "Thu, 26 Nov 2026 04:22:00 GMT",
+    "Referrer-Policy": "no-referrer",
+    "Server": "Vercel",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload",
+    "X-Content-Type-Options": "nosniff",
+    "X-Robots-Tag": "noindex, nofollow, noarchive",
+    "X-Vercel-Cache": "HIT",
+    "X-Vercel-Id": "gru1::9swkk-1795666946936-66a8d13c8faa",
+    "Connection": "close"
+  },
+  "matches_local_html": true,
+  "noindex_meta": true,
+  "assets": {
+    "assets/app.js": {
+      "match": true
+    },
+    "styles.css": {
+      "match": true
+    },
+    "assets/logo_fis.png": {
+      "match": true
+    },
+    "assets/logo_unica.png": {
+      "match": true
+    }
+  }
+}
