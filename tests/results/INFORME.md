@@ -40,6 +40,23 @@ Capturar ENTRADA y soltar; observar LE retenido; aplicar CLK; combinar E+S; cons
 
 Capturas definitivas en `../screenshots/offline/` y `../screenshots/production/`. Las capturas de 390 y 1440 se inspeccionaron visualmente. Se corrigió el encuadre de cámara para mantener el rótulo, postes y base completos; se volvió a ejecutar el recorrido tras la corrección.
 
+## Cierre: trayectorias reales de entrada y salida
+
+La versión revisada conserva exactamente `index.html`, `styles.css`, `src/model.js` y `src/equations.json`; no modifica el circuito ni el generador padre. Cambian únicamente la representación de vehículos/barrera, su conexión a transiciones aceptadas y las pruebas/documentación del subproyecto web.
+
+- Un recorrido por cada uno de los nueve objetos existentes, con interpolación de coordenadas por el carril y cruce de la barrera; llegada exacta a la plaza original o salida hasta x=-14 antes de ocultarse.
+- El conteo cambia al flanco. `targetCars` refleja ese objetivo, `visibleCars` cuenta los objetos realmente visibles y `movingCars` cuenta trayectorias activas. Las pruebas esperan el final antes de comparar ocupación estable.
+- RESET cancela incluso una salida cuyo aforo lógico ya es cero. Ráfagas opuestas retoman la posición actual del mismo objeto; no generan clones ni callbacks pendientes. Movimiento reducido se respeta al cargar y al cambiar la preferencia.
+- **31 comprobaciones de movimiento offline y 30 en producción aprobadas**, además de **87 pruebas de modelo, 51 de navegador offline y 50 en producción**. Cero errores JS; ambas suites offline usan `file://` con red desactivada y cero solicitudes HTTP.
+- Evidencia independiente: `motion-offline.json` y `motion-production.json` contienen UUID, colores, posiciones y matrices de las mallas reales observadas mediante el hook de DevTools de Three.js. Se registra después del render y se prueba el cruce del plano de barrera en ambos sentidos. No se toma `visibleCars` como prueba única. El caso de movimiento falló contra la versión anterior estática: `motion-red.log`.
+- Se ejercitaron rechazo vacío/lleno, conflicto, captura sin flanco, RESET durante entrada y salida, RESET mantenido, ráfagas de nueve entradas y 30 pares salida/entrada, convergencia a cinco plazas, inyección inválida, recarga y movimiento reducido. Se conservan exactamente nueve UUID y nueve colores durante las ráfagas.
+- Capturas finales de producción renovadas a 320/390/768/1024/1440 px; se inspeccionaron 390/768/1440 y las capturas `entry-moving.png` / `exit-moving.png`. Vista final estable: cinco autos, nueve plazas, 387 llamadas de dibujo y 6950 triángulos.
+- `tests/http.mjs` comprueba HTTP 200, meta/encabezado noindex y coincidencia byte a byte/SHA-256 de HTML, JS, CSS y logos publicados con el artefacto local. No se añadió configuración CI; los controles existentes de GitGuardian y Vercel se consultan en la PR.
+
+Las trayectorias son didácticas, no una simulación de tráfico con colisiones: las ráfagas pueden animar varios autos a la vez. Las verificaciones se ejecutaron en Edge headless/SwiftShader, no en GPU física ni Safari móvil.
+
+Incidencias de pruebas corregidas: la emulación de movimiento reducido requiere esperar su evento en vez de suponer 100 ms; la meta robots usa comas sin espacios y el verificador HTTP acepta espacios opcionales. Ninguna requirió alterar el modelo o el HTML.
+
 ## Límites y advertencias
 
 - **No hay conexión en vivo a Logisim.** Esta verificación compara la web con el modelo central; no ejecuta el `.circ`. Los ensayos CLI directos de Logisim pertenecen al trabajo del generador central.

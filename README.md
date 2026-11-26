@@ -22,7 +22,7 @@ El banco de pruebas permite inyectar estados 10–15, que se recuperan a 0 en el
 
 ## Contrato de simulación
 
-**Reproducción lógica independiente; no hay conexión en vivo a Logisim ni sensores físicos.** Los autos muestran la ocupación total, no un sistema de asignación de plazas. La barrera anima una transición aceptada; no se deriva de tiempos mecánicos o sensores adicionales. No se promete antirrebote ni un evento por pulsación sostenida: una entrada mantenida puede volver a capturarse al bajar CLK.
+**Reproducción lógica independiente; no hay conexión en vivo a Logisim ni sensores físicos.** Los autos muestran la ocupación total, no un sistema de asignación de plazas. Cada transición aceptada mueve un vehículo existente por el carril y la barrera hasta su plaza, o desde ella hasta el exterior. El aforo lógico y los indicadores cambian inmediatamente al flanco; la trayectoria es una representación didáctica posterior, no temporización mecánica ni sensores adicionales. Durante una salida puede haber más coches visibles que aforo objetivo; `visibleCars` cuenta los objetos reales, `targetCars` el objetivo y `movingCars` las trayectorias activas. Las ráfagas se representan simultáneamente (sin simulación de colisiones): una orden opuesta reorienta el mismo auto desde su posición actual, sin duplicarlo. RESET, inyección inválida y recarga cancelan las trayectorias; movimiento reducido aplica el estado final sin animación. Rechazo, conflicto y retención no inician recorridos. No se promete antirrebote ni un evento por pulsación sostenida: una entrada mantenida puede volver a capturarse al bajar CLK.
 
 Las ecuaciones provienen, sin editarlo, de `../generador/logica.py`. El exportador guarda sus términos mínimos y SHA-256 en `src/equations.json`. La implementación JavaScript evalúa esos términos y aplica la ecuación característica JK. Las transiciones se contrastan con `paso_reloj`, modelo Python de alto nivel; no se inventan lecturas de Logisim. Las pruebas directas del `.circ` pertenecen al generador central y no se vuelven a ejecutar desde esta carpeta.
 
@@ -34,6 +34,7 @@ python -B tests/export_reference.py  # requiere el generador del proyecto padre
 npm test
 npm run build
 npm run test:browser                # Edge Windows instalado
+npm run test:motion                 # observa mallas/matrices reales, no solo stats
 ```
 
 El repo conserva `tests/reference.json`; `npm test` no necesita Python ni el proyecto padre. `npm run build` produce tanto `assets/app.js` (doble clic) como `dist/` (publicación estática). El despliegue excluye fuentes, pruebas y evidencias del directorio público.
@@ -47,6 +48,7 @@ Para verificar la publicación con el mismo recorrido:
 
 ```sh
 AFORO_URL=https://fed-aforo9-web.vercel.app npm run test:browser
+AFORO_URL=https://fed-aforo9-web.vercel.app npm run test:motion
 ```
 
 ## Publicación y privacidad

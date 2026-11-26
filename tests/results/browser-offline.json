@@ -148,6 +148,8 @@
     "drawCalls": 387,
     "triangles": 6950,
     "visibleCars": 5,
+    "targetCars": 5,
+    "movingCars": 0,
     "slots": 9
   },
   "passed": true

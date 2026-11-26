@@ -84,21 +84,68 @@ export function createParking(host){
   for(const x of [-8.1,8.1]){box(.09,3.5,.09,x,1.75,-6,black);box(1,.12,.4,x,3.5,-5.8,concrete);}
   for(const z of [2.2,3,3.8]){box(.13,.65,.13,-8.8,.33,z,yellow);box(.14,.12,.14,-8.8,.42,z,black);}
   const ground=new THREE.Mesh(new THREE.PlaneGeometry(200,200),mat('#232923'));ground.rotation.x=-Math.PI/2;ground.position.y=-.75;ground.receiveShadow=true;scene.add(ground);
-  let openingUntil=0,disposed=false;
-  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let disposed=false,targetQ=0;
+  const motionPreference=matchMedia('(prefers-reduced-motion: reduce)');
+  const homes=cars.map(c=>({position:c.position.clone(),rotation:c.rotation.y}));
+  // One replaceable trajectory per existing car: no timers, clones or stale callbacks.
+  const motions=new Map(),outside=new THREE.Vector3(-14,0,0);
+  function finish(i,entering){
+    const c=cars[i];c.position.copy(entering?homes[i].position:outside);
+    c.rotation.y=entering?homes[i].rotation:-Math.PI/2;c.visible=entering;motions.delete(i);
+  }
+  function synchronize(q){
+    targetQ=q;motions.clear();barrier.rotation.x=0;
+    cars.forEach((c,i)=>{c.position.copy(homes[i].position);c.rotation.y=homes[i].rotation;c.visible=q<=9&&i<q;});
+  }
+  function accept(before,after){
+    if(before>9||after>9||Math.abs(after-before)!==1)return;
+    targetQ=after;
+    const entering=after>before,i=entering?before:after,c=cars[i];
+    if(motionPreference.matches){finish(i,entering);return;}
+    if(!c.visible)c.position.copy(outside);
+    const points=[c.position.clone()];
+    // Reverse/retarget a burst from the current position, never from an old callback.
+    const lane=new THREE.Vector3(c.position.x,0,0);
+    if(points.at(-1).distanceTo(lane)>.001)points.push(lane);
+    const end=entering?homes[i].position:outside;
+    const turn=new THREE.Vector3(end.x,0,0);
+    if(points.at(-1).distanceTo(turn)>.001)points.push(turn);
+    if(points.at(-1).distanceTo(end)>.001)points.push(end.clone());
+    c.visible=true;
+    motions.set(i,{points,entering,start:performance.now()+250});
+  }
+  function animateCars(now){
+    for(const [i,m] of motions){
+      let distance=Math.max(0,now-m.start)*.008,done=true;
+      for(let j=1;j<m.points.length;j++){
+        const a=m.points[j-1],b=m.points[j],length=a.distanceTo(b);
+        if(distance<length){
+          cars[i].position.lerpVectors(a,b,distance/length);
+          // Back into each bay, preserving the original parked heading.
+          cars[i].rotation.y=Math.abs(b.x-a.x)>.001?(b.x>a.x?Math.PI/2:-Math.PI/2):homes[i].rotation;
+          done=false;break;
+        }
+        distance-=length;
+      }
+      if(done)finish(i,m.entering);
+    }
+  }
+  const reduceMotion=()=>{if(motionPreference.matches){for(const [i,m] of motions)finish(i,m.entering);barrier.rotation.x=0;}};
+  motionPreference.addEventListener('change',reduceMotion);
   const resize=()=>{const w=host.clientWidth,h=host.clientHeight;renderer.setSize(w,h,false);const span=host.clientWidth<500?17:18.5;camera.left=-span;camera.right=span;camera.top=span*h/w;camera.bottom=-span*h/w;camera.updateProjectionMatrix();};
   const observer=new ResizeObserver(resize);observer.observe(host);resize();
   renderer.setAnimationLoop(()=>{
     if(disposed)return;
-    controls.update();const target=performance.now()<openingUntil?-Math.PI*.43:0;
-    barrier.rotation.x=reduced?target:THREE.MathUtils.lerp(barrier.rotation.x,target,.12);
+    animateCars(performance.now());controls.update();const target=motions.size?-Math.PI*.43:0;
+    barrier.rotation.x=motionPreference.matches?0:THREE.MathUtils.lerp(barrier.rotation.x,target,.12);
     renderer.render(scene,camera);
   });
   return {
-    update(q,segments){cars.forEach((c,i)=>{c.visible=q<=9&&i<q;slots[i].material.color.set(c.visible?'#e4c251':'#94b79a');});paintBoard(q,segments);host.setAttribute('aria-label',`Estacionamiento 3D: ${q<=9?q:'estado inválido'}, de nueve plazas. Barrera animada didáctica.`);},
-    accepted(){openingUntil=performance.now()+1600;},
+    update(q,segments){if(q!==targetQ)synchronize(q);slots.forEach((s,i)=>s.material.color.set(q<=9&&i<q?'#e4c251':'#94b79a'));paintBoard(q,segments);host.setAttribute('aria-label',`Estacionamiento 3D: ${q<=9?q:'estado inválido'}, de nueve plazas. Trayectorias y barrera didácticas; el aforo cambia al flanco.`);},
+    accepted:accept,
+    reset(){synchronize(0);},
     view(top){camera.position.set(...(top?[0,30,.01]:[19,22,25]));camera.zoom=1;controls.target.set(0,0,0);controls.update();},
-    stats(){return {webgl:renderer.getContext() instanceof WebGL2RenderingContext,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,visibleCars:cars.filter(c=>c.visible).length,slots:slots.length};},
-    dispose(){disposed=true;observer.disconnect();controls.dispose();renderer.setAnimationLoop(null);renderer.dispose();}
+    stats(){return {webgl:renderer.getContext() instanceof WebGL2RenderingContext,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles,visibleCars:cars.filter(c=>c.visible).length,targetCars:targetQ<=9?targetQ:0,movingCars:motions.size,slots:slots.length};},
+    dispose(){disposed=true;motions.clear();motionPreference.removeEventListener('change',reduceMotion);observer.disconnect();controls.dispose();renderer.setAnimationLoop(null);renderer.dispose();}
   };
 }

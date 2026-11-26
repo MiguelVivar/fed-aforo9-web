@@ -26,6 +26,7 @@ try{
   await page.click('#exit');await page.click('#clock');check('empty rejection',[(await snap()).q,(await snap()).RECH],[0,1]);
   for(let i=0;i<10;i++){await page.click('#entry');await page.click('#clock');}
   check('full saturation and rejection',[(await snap()).q,(await snap()).RECH],[9,1]);
+  await page.waitForFunction(()=>window.aforo9.snapshot().scene.movingCars===0);
   check('nine real visible car groups',(await snap()).scene.visibleCars,9);
   await page.screenshot({path:path.join(screenshots,'full-1440.png'),fullPage:true});
   await page.locator('summary').click();await page.click('#rise');await page.click('#entry');check('capture gated during high clock',(await snap()).LE,0);
@@ -37,6 +38,7 @@ try{
   await page.click('#next');check('guided rising edge',[(await snap()).q,(await snap()).CLK],[1,1]);await page.click('#next');check('guided falling edge',(await snap()).CLK,0);
   await page.selectOption('#mode','manual');await page.focus('#entry');await page.keyboard.press('Enter');check('keyboard input',(await snap()).LE,1);await page.click('#clock');
   for(let i=0;i<3;i++){await page.click('#entry');await page.click('#clock');}
+  await page.waitForFunction(()=>window.aforo9.snapshot().scene.movingCars===0);
   check('five occupied scene groups',(await snap()).scene.visibleCars,5);
   await page.click('#view-top');check('top view selected',await page.getAttribute('#view-top','aria-pressed'),'true');
   await page.screenshot({path:path.join(screenshots,'top-1440.png'),fullPage:true});await page.click('#view-iso');

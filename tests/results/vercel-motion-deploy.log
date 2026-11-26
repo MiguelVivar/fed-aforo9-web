@@ -1,0 +1,48 @@
+Vercel CLI 59.10.0 (Node.js 24.19.0)
+Deploying fed-aforo9-web
+Uploading [--------------------] (0.0B/1.1MB)
+Uploading [=====---------------] (289.8KB/1.1MB)
+Uploading [==========----------] (577.8KB/1.1MB)
+Uploading [===============-----] (865.8KB/1.1MB)
+Uploading [====================] (1.1MB/1.1MB)
+  Inspect         https://vercel.com/miguelvivars-projects/fed-aforo9-web/7jfrrmy9LHVPMtkfw2nmvm4TXysT
+  Production      https://fed-aforo9-kaqwdd4cj-miguelvivars-projects.vercel.app
+Building…
+Building…
+Running build in Washington, D.C., USA (East) – iad1
+Build machine configuration: 2 cores, 8 GB
+Retrieving list of deployment files...
+Downloading 27 deployment files...
+Restored build cache from previous deployment (Eq8W2GaWKyupPN3MSy1CgCh54Vu4)
+Running "vercel build"
+Vercel CLI 66.6.0
+Installing dependencies...
+[2K[1A[2K[G  Production      https://fed-aforo9-kaqwdd4cj-miguelvivars-projects.vercel.app
+Completing…
+▲ Aliased         https://fed-aforo9-web.vercel.app
+{
+  "status": "ok",
+  "deployment": {
+    "id": "dpl_7jfrrmy9LHVPMtkfw2nmvm4TXysT",
+    "url": "https://fed-aforo9-kaqwdd4cj-miguelvivars-projects.vercel.app",
+    "inspectorUrl": "https://vercel.com/miguelvivars-projects/fed-aforo9-web/7jfrrmy9LHVPMtkfw2nmvm4TXysT",
+    "readyState": "READY",
+    "target": "production",
+    "deploymentApiUrl": "https://api.vercel.com/v13/deployments/dpl_7jfrrmy9LHVPMtkfw2nmvm4TXysT"
+  },
+  "message": "Deployment fed-aforo9-kaqwdd4cj-miguelvivars-projects.vercel.app ready.",
+  "next": [
+    {
+      "command": "vercel curl https://fed-aforo9-kaqwdd4cj-miguelvivars-projects.vercel.app",
+      "when": "Verify deployment, including when Deployment Protection is enabled"
+    },
+    {
+      "command": "vercel inspect fed-aforo9-kaqwdd4cj-miguelvivars-projects.vercel.app",
+      "when": "Inspect deployment"
+    },
+    {
+      "command": "vercel deploy --prod",
+      "when": "Promote to production"
+    }
+  ]
+}

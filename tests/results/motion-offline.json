@@ -1,0 +1,10207 @@
+{
+  "artifact": "file:///C:/Users/mviva/OneDrive/Documentos/UNIVERSIDAD/VII%20CICLO/CURSOS/FUNDAMENTOS%20DE%20ELECTR%C3%93NICA%20DIGITAL/PROYECTOS/Proyecto_Integrador_2P/06_Web3D/index.html",
+  "checks": [
+    "exactly nine existing physical vehicle objects",
+    "capture alone does not move vehicles",
+    "accepted entry changes real mesh coordinates over time",
+    "count changes at edge before parking completes",
+    "entry begins outside and travels in lane",
+    "entry finishes in assigned original parking space",
+    "rendered entry crosses barrier through lane",
+    "rendered matrices match moving object coordinates",
+    "exit moves instead of disappearing at clock",
+    "visibleCars reports actual objects, not target count",
+    "exit ends outside lot then hides",
+    "rendered departure crosses barrier outward",
+    "empty rejection cannot start vehicle motion",
+    "conflict cannot start vehicle motion",
+    "RESET cancels motion immediately and stale frames cannot restore cars",
+    "RESET at logical zero also cancels departing car",
+    "burst fills all nine original spaces",
+    "full rejection cannot start vehicle motion",
+    "full conflict cannot start vehicle motion",
+    "bursts never allocate extra car objects",
+    "opposing bursts converge without ghosts",
+    "original nine colors preserved",
+    "enabling reduced motion settles active trajectory",
+    "reduced motion keeps correct state without interpolation",
+    "held RESET cancels active departure",
+    "invalid-state injection cancels in-flight cars",
+    "invalid recovery produces no vehicle transition",
+    "reload cannot resurrect previous animation",
+    "initial reduced-motion preference is honored",
+    "zero uncaught errors",
+    "offline file artifact makes zero HTTP requests"
+  ],
+  "traces": {
+    "entry": [
+      {
+        "q": 1,
+        "stats": {
+          "webgl": true,
+          "drawCalls": 267,
+          "triangles": 4102,
+          "visibleCars": 1,
+          "targetCars": 1,
+          "movingCars": 1,
+          "slots": 9
+        },
+        "cars": [
+          {
+            "id": "3713644f-833a-4f14-96cc-5f699b28d816",
+            "visible": true,
+            "position": [
+              -14,
+              0,
+              0
+            ],
+            "matrix": [
+              2.220446049250313e-16,
+              0,
+              -1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              2.220446049250313e-16,
+              0,
+              -14,
+              0,
+              0,
+              1
+            ],
+            "rotation": 1.5707963267948966,
+            "color": "bbaa72"
+          },
+          {
+            "id": "42ad4468-757a-4a00-94d2-c2f560da79d2",
+            "visible": false,
+            "position": [
+              -3.3499999999999996,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -3.3499999999999996,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "a1b5ac"
+          },
+          {
+            "id": "1939f04e-2b3b-406e-98b6-d970b9abe247",
+            "visible": false,
+            "position": [
+              -0.09999999999999964,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -0.09999999999999964,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "b16c53"
+          },
+          {
+            "id": "2c3fa79f-7f77-4bd0-a11f-37b85d7121a7",
+            "visible": false,
+            "position": [
+              3.1500000000000004,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              3.1500000000000004,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "d2d0bd"
+          },
+          {
+            "id": "b54991f8-e32d-4ab9-9ec0-11dac30c7d22",
+            "visible": false,
+            "position": [
+              6.4,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              6.4,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "7b8b6e"
+          },
+          {
+            "id": "61f12b48-5ad9-4b4a-9837-afd11049743e",
+            "visible": false,
+            "position": [
+              -6.6,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -6.6,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "b9a28a"
+          },
+          {
+            "id": "20584889-f930-4f70-b773-adf67f3e280d",
+            "visible": false,
+            "position": [
+              -3.3499999999999996,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -3.3499999999999996,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "8f9e9e"
+          },
+          {
+            "id": "0e238fe7-133e-495f-8071-a5ef3a7c8fa2",
+            "visible": false,
+            "position": [
+              -0.09999999999999964,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -0.09999999999999964,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "c7b866"
+          },
+          {
+            "id": "e5b7264d-fc6f-474d-ba10-eca23ba3f456",
+            "visible": false,
+            "position": [
+              3.1500000000000004,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              3.1500000000000004,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "c7c1a9"
+          }
+        ]
+      },
+      {
+        "q": 1,
+        "stats": {
+          "webgl": true,
+          "drawCalls": 267,
+          "triangles": 4102,
+          "visibleCars": 1,
+          "targetCars": 1,
+          "movingCars": 1,
+          "slots": 9
+        },
+        "cars": [
+          {
+            "id": "3713644f-833a-4f14-96cc-5f699b28d816",
+            "visible": true,
+            "position": [
+              -12.00320000076294,
+              0,
+              0
+            ],
+            "matrix": [
+              2.220446049250313e-16,
+              0,
+              -1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              2.220446049250313e-16,
+              0,
+              -12.00320000076294,
+              0,
+              0,
+              1
+            ],
+            "rotation": 1.5707963267948966,
+            "color": "bbaa72"
+          },
+          {
+            "id": "42ad4468-757a-4a00-94d2-c2f560da79d2",
+            "visible": false,
+            "position": [
+              -3.3499999999999996,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -3.3499999999999996,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "a1b5ac"
+          },
+          {
+            "id": "1939f04e-2b3b-406e-98b6-d970b9abe247",
+            "visible": false,
+            "position": [
+              -0.09999999999999964,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -0.09999999999999964,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "b16c53"
+          },
+          {
+            "id": "2c3fa79f-7f77-4bd0-a11f-37b85d7121a7",
+            "visible": false,
+            "position": [
+              3.1500000000000004,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              3.1500000000000004,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "d2d0bd"
+          },
+          {
+            "id": "b54991f8-e32d-4ab9-9ec0-11dac30c7d22",
+            "visible": false,
+            "position": [
+              6.4,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              6.4,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "7b8b6e"
+          },
+          {
+            "id": "61f12b48-5ad9-4b4a-9837-afd11049743e",
+            "visible": false,
+            "position": [
+              -6.6,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -6.6,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "b9a28a"
+          },
+          {
+            "id": "20584889-f930-4f70-b773-adf67f3e280d",
+            "visible": false,
+            "position": [
+              -3.3499999999999996,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -3.3499999999999996,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "8f9e9e"
+          },
+          {
+            "id": "0e238fe7-133e-495f-8071-a5ef3a7c8fa2",
+            "visible": false,
+            "position": [
+              -0.09999999999999964,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -0.09999999999999964,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "c7b866"
+          },
+          {
+            "id": "e5b7264d-fc6f-474d-ba10-eca23ba3f456",
+            "visible": false,
+            "position": [
+              3.1500000000000004,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              3.1500000000000004,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "c7c1a9"
+          }
+        ]
+      },
+      {
+        "q": 1,
+        "stats": {
+          "webgl": true,
+          "drawCalls": 267,
+          "triangles": 4102,
+          "visibleCars": 1,
+          "targetCars": 1,
+          "movingCars": 0,
+          "slots": 9
+        },
+        "cars": [
+          {
+            "id": "3713644f-833a-4f14-96cc-5f699b28d816",
+            "visible": true,
+            "position": [
+              -6.6,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -6.6,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "bbaa72"
+          },
+          {
+            "id": "42ad4468-757a-4a00-94d2-c2f560da79d2",
+            "visible": false,
+            "position": [
+              -3.3499999999999996,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -3.3499999999999996,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "a1b5ac"
+          },
+          {
+            "id": "1939f04e-2b3b-406e-98b6-d970b9abe247",
+            "visible": false,
+            "position": [
+              -0.09999999999999964,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -0.09999999999999964,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "b16c53"
+          },
+          {
+            "id": "2c3fa79f-7f77-4bd0-a11f-37b85d7121a7",
+            "visible": false,
+            "position": [
+              3.1500000000000004,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              3.1500000000000004,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "d2d0bd"
+          },
+          {
+            "id": "b54991f8-e32d-4ab9-9ec0-11dac30c7d22",
+            "visible": false,
+            "position": [
+              6.4,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              6.4,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "7b8b6e"
+          },
+          {
+            "id": "61f12b48-5ad9-4b4a-9837-afd11049743e",
+            "visible": false,
+            "position": [
+              -6.6,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -6.6,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "b9a28a"
+          },
+          {
+            "id": "20584889-f930-4f70-b773-adf67f3e280d",
+            "visible": false,
+            "position": [
+              -3.3499999999999996,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -3.3499999999999996,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "8f9e9e"
+          },
+          {
+            "id": "0e238fe7-133e-495f-8071-a5ef3a7c8fa2",
+            "visible": false,
+            "position": [
+              -0.09999999999999964,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -0.09999999999999964,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "c7b866"
+          },
+          {
+            "id": "e5b7264d-fc6f-474d-ba10-eca23ba3f456",
+            "visible": false,
+            "position": [
+              3.1500000000000004,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              3.1500000000000004,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "c7c1a9"
+          }
+        ]
+      }
+    ],
+    "entryRendered": [
+      {
+        "time": 803.0999999046326,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 838.5,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 905.6999999284744,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 911.6999999284744,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 921.8999999761581,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 931.5,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 938.2999999523163,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 945.2999999523163,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 951.1999999284744,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 959.3999999761581,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 966.3999999761581,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 981,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 986.5999999046326,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 993.6999999284744,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1010.7999999523163,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1015.6999999284744,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1023.7999999523163,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1030.1999999284744,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1035.5999999046326,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1043.0999999046326,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1048.6999999284744,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1055.5999999046326,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1062.0999999046326,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1067.2999999523163,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1077.3999999761581,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1082.0999999046326,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1090.7999999523163,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1096.1999999284744,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1104.5,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1111.3999999761581,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1119.0999999046326,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1124.6999999284744,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1131.6999999284744,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1138.6999999284744,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1147,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1153.7999999523163,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1160.2999999523163,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1167.2999999523163,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1174.5999999046326,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1182,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1188.7999999523163,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1194.5999999046326,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1202.5999999046326,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1210.5999999046326,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1216.0999999046326,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1222.6999999284744,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1228.5999999046326,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1236.5,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1242.6999999284744,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1249,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1256,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1264.7999999523163,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1270.8999999761581,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1277.2999999523163,
+        "visible": false,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 1297.3999999761581,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1308.0999999046326,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1316.7999999523163,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1335.1999999284744,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1341.8999999761581,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1348.5,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1355,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1361.6999999284744,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1371.5,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1375.5999999046326,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1382.5999999046326,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1388.2999999523163,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1395.6999999284744,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1404.6999999284744,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1411.6999999284744,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1418.7999999523163,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1423.7999999523163,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1432.5999999046326,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1438.3999999761581,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1446.2999999523163,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1453,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1458.0999999046326,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1466.6999999284744,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1472.6999999284744,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1480.6999999284744,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1487,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1493.2999999523163,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1499.5,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1505.7999999523163,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1514,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1521.2999999523163,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1528.6999999284744,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1536.7999999523163,
+        "visible": true,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1541,
+        "visible": true,
+        "position": [
+          -13.948800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.948800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1550.0999999046326,
+        "visible": true,
+        "position": [
+          -13.89360000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.89360000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1557.3999999761581,
+        "visible": true,
+        "position": [
+          -13.836,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.836,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1563,
+        "visible": true,
+        "position": [
+          -13.78560000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.78560000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1569.2999999523163,
+        "visible": true,
+        "position": [
+          -13.724,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.724,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1577.5,
+        "visible": true,
+        "position": [
+          -13.672,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.672,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1584.5,
+        "visible": true,
+        "position": [
+          -13.61520000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.61520000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1589.3999999761581,
+        "visible": true,
+        "position": [
+          -13.559200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.559200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1596,
+        "visible": true,
+        "position": [
+          -13.506400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.506400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1603.2999999523163,
+        "visible": true,
+        "position": [
+          -13.450400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.450400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1609.8999999761581,
+        "visible": true,
+        "position": [
+          -13.395200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.395200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1617.2999999523163,
+        "visible": true,
+        "position": [
+          -13.34,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.34,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1624,
+        "visible": true,
+        "position": [
+          -13.284800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.284800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1633,
+        "visible": true,
+        "position": [
+          -13.225600000381469,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.225600000381469,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1639.5999999046326,
+        "visible": true,
+        "position": [
+          -13.168800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.168800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1647.7999999523163,
+        "visible": true,
+        "position": [
+          -13.114400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.114400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1653.5999999046326,
+        "visible": true,
+        "position": [
+          -13.06,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.06,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1660.6999999284744,
+        "visible": true,
+        "position": [
+          -13.00560000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.00560000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1666.5,
+        "visible": true,
+        "position": [
+          -12.946400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.946400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1673.1999999284744,
+        "visible": true,
+        "position": [
+          -12.896,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.896,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1682.0999999046326,
+        "visible": true,
+        "position": [
+          -12.83760000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.83760000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1686.5,
+        "visible": true,
+        "position": [
+          -12.783200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.783200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1694.2999999523163,
+        "visible": true,
+        "position": [
+          -12.725600000381469,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.725600000381469,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1702.0999999046326,
+        "visible": true,
+        "position": [
+          -12.671200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.671200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1707,
+        "visible": true,
+        "position": [
+          -12.614400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.614400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1715.8999999761581,
+        "visible": true,
+        "position": [
+          -12.56,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.56,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1722.5,
+        "visible": true,
+        "position": [
+          -12.504800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.504800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1730.5999999046326,
+        "visible": true,
+        "position": [
+          -12.446400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.446400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1735.3999999761581,
+        "visible": true,
+        "position": [
+          -12.396800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.396800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1742.7999999523163,
+        "visible": true,
+        "position": [
+          -12.340800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.340800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1750.0999999046326,
+        "visible": true,
+        "position": [
+          -12.282400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.282400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1755.6999999284744,
+        "visible": true,
+        "position": [
+          -12.22720000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.22720000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1763.5,
+        "visible": true,
+        "position": [
+          -12.168800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.168800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1770.7999999523163,
+        "visible": true,
+        "position": [
+          -12.116,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.116,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1778.7999999523163,
+        "visible": true,
+        "position": [
+          -12.058400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.058400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1784,
+        "visible": true,
+        "position": [
+          -12.00320000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.00320000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1791.0999999046326,
+        "visible": true,
+        "position": [
+          -11.950400000572206,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.950400000572206,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1798.5,
+        "visible": true,
+        "position": [
+          -11.892800000190736,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.892800000190736,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1804.7999999523163,
+        "visible": true,
+        "position": [
+          -11.838400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.838400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1813.2999999523163,
+        "visible": true,
+        "position": [
+          -11.782400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.782400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1820.1999999284744,
+        "visible": true,
+        "position": [
+          -11.728,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.728,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1826.8999999761581,
+        "visible": true,
+        "position": [
+          -11.668800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.668800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1835.3999999761581,
+        "visible": true,
+        "position": [
+          -11.61520000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.61520000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1840.2999999523163,
+        "visible": true,
+        "position": [
+          -11.56,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.56,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1847.7999999523163,
+        "visible": true,
+        "position": [
+          -11.504800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.504800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1854.2999999523163,
+        "visible": true,
+        "position": [
+          -11.450400000572206,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.450400000572206,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1861.3999999761581,
+        "visible": true,
+        "position": [
+          -11.394400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.394400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1867.1999999284744,
+        "visible": true,
+        "position": [
+          -11.338400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.338400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1873.8999999761581,
+        "visible": true,
+        "position": [
+          -11.282400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.282400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1882.6999999284744,
+        "visible": true,
+        "position": [
+          -11.228,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.228,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1888.2999999523163,
+        "visible": true,
+        "position": [
+          -11.17360000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.17360000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1897.8999999761581,
+        "visible": true,
+        "position": [
+          -11.116800000190736,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.116800000190736,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1902.6999999284744,
+        "visible": true,
+        "position": [
+          -11.06160000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.06160000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1909,
+        "visible": true,
+        "position": [
+          -11.004800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.004800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1915.5,
+        "visible": true,
+        "position": [
+          -10.952800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.952800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1922.6999999284744,
+        "visible": true,
+        "position": [
+          -10.895200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.895200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1931.8999999761581,
+        "visible": true,
+        "position": [
+          -10.83920000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.83920000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1938,
+        "visible": true,
+        "position": [
+          -10.780800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.780800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1944.5999999046326,
+        "visible": true,
+        "position": [
+          -10.728800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.728800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1950.6999999284744,
+        "visible": true,
+        "position": [
+          -10.674400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.674400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1956.3999999761581,
+        "visible": true,
+        "position": [
+          -10.616,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.616,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1963,
+        "visible": true,
+        "position": [
+          -10.56320000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.56320000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1971.1999999284744,
+        "visible": true,
+        "position": [
+          -10.508,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.508,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1977.3999999761581,
+        "visible": true,
+        "position": [
+          -10.452,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.452,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1984.8999999761581,
+        "visible": true,
+        "position": [
+          -10.396,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.396,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 1995,
+        "visible": true,
+        "position": [
+          -10.33760000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.33760000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2000.1999999284744,
+        "visible": true,
+        "position": [
+          -10.28160000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.28160000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2007.6999999284744,
+        "visible": true,
+        "position": [
+          -10.226400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.226400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2015.2999999523163,
+        "visible": true,
+        "position": [
+          -10.170400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.170400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2023.6999999284744,
+        "visible": true,
+        "position": [
+          -10.116,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.116,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2030.0999999046326,
+        "visible": true,
+        "position": [
+          -10.054400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.054400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2036,
+        "visible": true,
+        "position": [
+          -10.00320000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.00320000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2043.0999999046326,
+        "visible": true,
+        "position": [
+          -9.948,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.948,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2050.6999999284744,
+        "visible": true,
+        "position": [
+          -9.893600000381468,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.893600000381468,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2056.6999999284744,
+        "visible": true,
+        "position": [
+          -9.83760000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.83760000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2065.2999999523163,
+        "visible": true,
+        "position": [
+          -9.78160000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.78160000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2072.399999976158,
+        "visible": true,
+        "position": [
+          -9.720800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.720800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2080.5999999046326,
+        "visible": true,
+        "position": [
+          -9.662400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.662400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2088.7999999523163,
+        "visible": true,
+        "position": [
+          -9.59520000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.59520000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2094.0999999046326,
+        "visible": true,
+        "position": [
+          -9.532800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.532800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2102.399999976158,
+        "visible": true,
+        "position": [
+          -9.482400000572206,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.482400000572206,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2108.0999999046326,
+        "visible": true,
+        "position": [
+          -9.426400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.426400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2113.5999999046326,
+        "visible": true,
+        "position": [
+          -9.37760000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.37760000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2119,
+        "visible": true,
+        "position": [
+          -9.335200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.335200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2125.5,
+        "visible": true,
+        "position": [
+          -9.280800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.280800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2132.1999999284744,
+        "visible": true,
+        "position": [
+          -9.225600000381469,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.225600000381469,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2140,
+        "visible": true,
+        "position": [
+          -9.168800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.168800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2146,
+        "visible": true,
+        "position": [
+          -9.116,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.116,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2153.5999999046326,
+        "visible": true,
+        "position": [
+          -9.059999999999999,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.059999999999999,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2160.0999999046326,
+        "visible": true,
+        "position": [
+          -9.004800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.004800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2168,
+        "visible": true,
+        "position": [
+          -8.948800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.948800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2175.5,
+        "visible": true,
+        "position": [
+          -8.895200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.895200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2181.6999999284744,
+        "visible": true,
+        "position": [
+          -8.836800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.836800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2189.1999999284744,
+        "visible": true,
+        "position": [
+          -8.782400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.782400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2197.0999999046326,
+        "visible": true,
+        "position": [
+          -8.72720000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.72720000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2204.6999999284744,
+        "visible": true,
+        "position": [
+          -8.668,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.668,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2211.1999999284744,
+        "visible": true,
+        "position": [
+          -8.606400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.606400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2218.5999999046326,
+        "visible": true,
+        "position": [
+          -8.554400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.554400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2224.0999999046326,
+        "visible": true,
+        "position": [
+          -8.495999999999999,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.495999999999999,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2231.2999999523163,
+        "visible": true,
+        "position": [
+          -8.446400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.446400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2238.399999976158,
+        "visible": true,
+        "position": [
+          -8.390400000572203,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.390400000572203,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2246.5999999046326,
+        "visible": true,
+        "position": [
+          -8.329600000381468,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.329600000381468,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2251.5,
+        "visible": true,
+        "position": [
+          -8.272,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.272,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2257.7999999523163,
+        "visible": true,
+        "position": [
+          -8.228800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.228800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2265.5999999046326,
+        "visible": true,
+        "position": [
+          -8.172,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.172,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2270.899999976158,
+        "visible": true,
+        "position": [
+          -8.116800000190736,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.116800000190736,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2278.899999976158,
+        "visible": true,
+        "position": [
+          -8.060800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.060800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2284.399999976158,
+        "visible": true,
+        "position": [
+          -8.004,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.004,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2292,
+        "visible": true,
+        "position": [
+          -7.9479999999999995,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.9479999999999995,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2299,
+        "visible": true,
+        "position": [
+          -7.893600000381469,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.893600000381469,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2304.2999999523163,
+        "visible": true,
+        "position": [
+          -7.8384000005722045,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.8384000005722045,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2311.399999976158,
+        "visible": true,
+        "position": [
+          -7.78560000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.78560000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2318.5,
+        "visible": true,
+        "position": [
+          -7.727200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.727200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2327.5,
+        "visible": true,
+        "position": [
+          -7.670400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.670400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2334.5,
+        "visible": true,
+        "position": [
+          -7.616800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.616800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2341.7999999523163,
+        "visible": true,
+        "position": [
+          -7.560800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.560800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2347.899999976158,
+        "visible": true,
+        "position": [
+          -7.504,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.504,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2355.5,
+        "visible": true,
+        "position": [
+          -7.451200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.451200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2362.7999999523163,
+        "visible": true,
+        "position": [
+          -7.395200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.395200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2368.5999999046326,
+        "visible": true,
+        "position": [
+          -7.336800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.336800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2376.899999976158,
+        "visible": true,
+        "position": [
+          -7.284,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.284,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2384,
+        "visible": true,
+        "position": [
+          -7.228,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.228,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2389,
+        "visible": true,
+        "position": [
+          -7.170400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.170400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2395.6999999284744,
+        "visible": true,
+        "position": [
+          -7.11520000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.11520000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2403.2999999523163,
+        "visible": true,
+        "position": [
+          -7.060800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.060800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2410.1999999284744,
+        "visible": true,
+        "position": [
+          -7.004800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.004800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2417,
+        "visible": true,
+        "position": [
+          -6.9472000007629395,
+          0,
+          0
+        ],
+        "matrix": [
+          -6.9472000007629395,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2425.399999976158,
+        "visible": true,
+        "position": [
+          -6.894400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -6.894400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2431.5999999046326,
+        "visible": true,
+        "position": [
+          -6.8384000005722045,
+          0,
+          0
+        ],
+        "matrix": [
+          -6.8384000005722045,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2436.7999999523163,
+        "visible": true,
+        "position": [
+          -6.784800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -6.784800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2445.399999976158,
+        "visible": true,
+        "position": [
+          -6.72560000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -6.72560000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2450.899999976158,
+        "visible": true,
+        "position": [
+          -6.672,
+          0,
+          0
+        ],
+        "matrix": [
+          -6.672,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2457.1999999284744,
+        "visible": true,
+        "position": [
+          -6.618400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -6.618400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 2463.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.037599999427794906
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.037599999427794906
+        ]
+      },
+      {
+        "time": 2469.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.09199999999999964
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.09199999999999964
+        ]
+      },
+      {
+        "time": 2479,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.15039999961853034
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.15039999961853034
+        ]
+      },
+      {
+        "time": 2487.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.2047999992370606
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.2047999992370606
+        ]
+      },
+      {
+        "time": 2495.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.2615999994277951
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.2615999994277951
+        ]
+      },
+      {
+        "time": 2502.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.32239999961853005
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.32239999961853005
+        ]
+      },
+      {
+        "time": 2508.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.37759999942779565
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.37759999942779565
+        ]
+      },
+      {
+        "time": 2515,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.4287999992370599
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.4287999992370599
+        ]
+      },
+      {
+        "time": 2522.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.4871999998092651
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.4871999998092651
+        ]
+      },
+      {
+        "time": 2531.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.5391999998092647
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.5391999998092647
+        ]
+      },
+      {
+        "time": 2537,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.6111999998092656
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.6111999998092656
+        ]
+      },
+      {
+        "time": 2542.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.6535999994277955
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.6535999994277955
+        ]
+      },
+      {
+        "time": 2550.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.7080000000000002
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.7080000000000002
+        ]
+      },
+      {
+        "time": 2558,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.7623999996185304
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.7623999996185304
+        ]
+      },
+      {
+        "time": 2566.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.8215999994277947
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.8215999994277947
+        ]
+      },
+      {
+        "time": 2574.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.8879999999999999
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.8879999999999999
+        ]
+      },
+      {
+        "time": 2583.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.9480000000000004
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.9480000000000004
+        ]
+      },
+      {
+        "time": 2591.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.0255999994277953
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.0255999994277953
+        ]
+      },
+      {
+        "time": 2596.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.0879999999999992
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.0879999999999992
+        ]
+      },
+      {
+        "time": 2602.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.1311999998092652
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.1311999998092652
+        ]
+      },
+      {
+        "time": 2609.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.1767999992370601
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.1767999992370601
+        ]
+      },
+      {
+        "time": 2615.5,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.2319999999999993
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.2319999999999993
+        ]
+      },
+      {
+        "time": 2621.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.2815999994277956
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.2815999994277956
+        ]
+      },
+      {
+        "time": 2628.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.3287999992370612
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.3287999992370612
+        ]
+      },
+      {
+        "time": 2635.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.3831999998092641
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.3831999998092641
+        ]
+      },
+      {
+        "time": 2644.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.4407999992370613
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.4407999992370613
+        ]
+      },
+      {
+        "time": 2650.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.5087999992370609
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.5087999992370609
+        ]
+      },
+      {
+        "time": 2656,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.5575999994277954
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.5575999994277954
+        ]
+      },
+      {
+        "time": 2662.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.6031999998092648
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.6031999998092648
+        ]
+      },
+      {
+        "time": 2670.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.6583999996185295
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.6583999996185295
+        ]
+      },
+      {
+        "time": 2678.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.7191999998092644
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.7191999998092644
+        ]
+      },
+      {
+        "time": 2684.5,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.7783999996185305
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.7783999996185305
+        ]
+      },
+      {
+        "time": 2689.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.8311999998092645
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.8311999998092645
+        ]
+      },
+      {
+        "time": 2694.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.873599999427796
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.873599999427796
+        ]
+      },
+      {
+        "time": 2702.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.9335999994277948
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.9335999994277948
+        ]
+      },
+      {
+        "time": 2710.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.984
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.984
+        ]
+      },
+      {
+        "time": 2715.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.04239999961853
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.04239999961853
+        ]
+      },
+      {
+        "time": 2723.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.0943999996185294
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.0943999996185294
+        ]
+      },
+      {
+        "time": 2729.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.1519999999999992
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.1519999999999992
+        ]
+      },
+      {
+        "time": 2737.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.2063999996185295
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.2063999996185295
+        ]
+      },
+      {
+        "time": 2743.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.263199999809265
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.263199999809265
+        ]
+      },
+      {
+        "time": 2750.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.319199999809266
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.319199999809266
+        ]
+      },
+      {
+        "time": 2756,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.370399999618531
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.370399999618531
+        ]
+      },
+      {
+        "time": 2763.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.427999999999999
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.427999999999999
+        ]
+      },
+      {
+        "time": 2770.5,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.4807999992370604
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.4807999992370604
+        ]
+      },
+      {
+        "time": 2778.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.540799999237061
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.540799999237061
+        ]
+      },
+      {
+        "time": 2784.5,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.5951999998092656
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.5951999998092656
+        ]
+      },
+      {
+        "time": 2794.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.652799999237061
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.652799999237061
+        ]
+      },
+      {
+        "time": 2800.5,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.7063999996185295
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.7063999996185295
+        ]
+      },
+      {
+        "time": 2807.5,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.7623999996185304
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.7623999996185304
+        ]
+      },
+      {
+        "time": 2813.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.8167999992370607
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.8167999992370607
+        ]
+      },
+      {
+        "time": 2820.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.87279999923706
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.87279999923706
+        ]
+      },
+      {
+        "time": 2827.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.9271999998092646
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.9271999998092646
+        ]
+      },
+      {
+        "time": 2833.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.984
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.984
+        ]
+      },
+      {
+        "time": 2840.5,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.039999999999999
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.039999999999999
+        ]
+      },
+      {
+        "time": 2847.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.093599999427795
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.093599999427795
+        ]
+      },
+      {
+        "time": 2855.5,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.151199999809265
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.151199999809265
+        ]
+      },
+      {
+        "time": 2862.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.205599999427795
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.205599999427795
+        ]
+      },
+      {
+        "time": 2869.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.26
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.26
+        ]
+      },
+      {
+        "time": 2876.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.317599999427795
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.317599999427795
+        ]
+      },
+      {
+        "time": 2882.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.3743999996185305
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.3743999996185305
+        ]
+      },
+      {
+        "time": 2890.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.427999999999999
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.427999999999999
+        ]
+      },
+      {
+        "time": 2897,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.4855999994277944
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.4855999994277944
+        ]
+      },
+      {
+        "time": 2903.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.539999999999999
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.539999999999999
+        ]
+      },
+      {
+        "time": 2909.5,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.5943999996185294
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.5943999996185294
+        ]
+      },
+      {
+        "time": 2916.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.651199999809265
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.651199999809265
+        ]
+      },
+      {
+        "time": 2923.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 2930.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 2938.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 2943.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 2951.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 2956.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 2964.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 2971.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 2978.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 2986.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 2993.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3000,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3006.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3013.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      }
+    ],
+    "exit": [
+      {
+        "q": 0,
+        "stats": {
+          "webgl": true,
+          "drawCalls": 267,
+          "triangles": 4102,
+          "visibleCars": 1,
+          "targetCars": 0,
+          "movingCars": 1,
+          "slots": 9
+        },
+        "cars": [
+          {
+            "id": "3713644f-833a-4f14-96cc-5f699b28d816",
+            "visible": true,
+            "position": [
+              -6.6,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -6.6,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "bbaa72"
+          },
+          {
+            "id": "42ad4468-757a-4a00-94d2-c2f560da79d2",
+            "visible": false,
+            "position": [
+              -3.3499999999999996,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -3.3499999999999996,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "a1b5ac"
+          },
+          {
+            "id": "1939f04e-2b3b-406e-98b6-d970b9abe247",
+            "visible": false,
+            "position": [
+              -0.09999999999999964,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -0.09999999999999964,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "b16c53"
+          },
+          {
+            "id": "2c3fa79f-7f77-4bd0-a11f-37b85d7121a7",
+            "visible": false,
+            "position": [
+              3.1500000000000004,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              3.1500000000000004,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "d2d0bd"
+          },
+          {
+            "id": "b54991f8-e32d-4ab9-9ec0-11dac30c7d22",
+            "visible": false,
+            "position": [
+              6.4,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              6.4,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "7b8b6e"
+          },
+          {
+            "id": "61f12b48-5ad9-4b4a-9837-afd11049743e",
+            "visible": false,
+            "position": [
+              -6.6,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -6.6,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "b9a28a"
+          },
+          {
+            "id": "20584889-f930-4f70-b773-adf67f3e280d",
+            "visible": false,
+            "position": [
+              -3.3499999999999996,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -3.3499999999999996,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "8f9e9e"
+          },
+          {
+            "id": "0e238fe7-133e-495f-8071-a5ef3a7c8fa2",
+            "visible": false,
+            "position": [
+              -0.09999999999999964,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -0.09999999999999964,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "c7b866"
+          },
+          {
+            "id": "e5b7264d-fc6f-474d-ba10-eca23ba3f456",
+            "visible": false,
+            "position": [
+              3.1500000000000004,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              3.1500000000000004,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "c7c1a9"
+          }
+        ]
+      },
+      {
+        "q": 0,
+        "stats": {
+          "webgl": true,
+          "drawCalls": 267,
+          "triangles": 4102,
+          "visibleCars": 1,
+          "targetCars": 0,
+          "movingCars": 1,
+          "slots": 9
+        },
+        "cars": [
+          {
+            "id": "3713644f-833a-4f14-96cc-5f699b28d816",
+            "visible": true,
+            "position": [
+              -6.6,
+              0,
+              -3.0983999996185303
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -6.6,
+              0,
+              -3.0983999996185303,
+              1
+            ],
+            "rotation": 0,
+            "color": "bbaa72"
+          },
+          {
+            "id": "42ad4468-757a-4a00-94d2-c2f560da79d2",
+            "visible": false,
+            "position": [
+              -3.3499999999999996,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -3.3499999999999996,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "a1b5ac"
+          },
+          {
+            "id": "1939f04e-2b3b-406e-98b6-d970b9abe247",
+            "visible": false,
+            "position": [
+              -0.09999999999999964,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -0.09999999999999964,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "b16c53"
+          },
+          {
+            "id": "2c3fa79f-7f77-4bd0-a11f-37b85d7121a7",
+            "visible": false,
+            "position": [
+              3.1500000000000004,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              3.1500000000000004,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "d2d0bd"
+          },
+          {
+            "id": "b54991f8-e32d-4ab9-9ec0-11dac30c7d22",
+            "visible": false,
+            "position": [
+              6.4,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              6.4,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "7b8b6e"
+          },
+          {
+            "id": "61f12b48-5ad9-4b4a-9837-afd11049743e",
+            "visible": false,
+            "position": [
+              -6.6,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -6.6,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "b9a28a"
+          },
+          {
+            "id": "20584889-f930-4f70-b773-adf67f3e280d",
+            "visible": false,
+            "position": [
+              -3.3499999999999996,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -3.3499999999999996,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "8f9e9e"
+          },
+          {
+            "id": "0e238fe7-133e-495f-8071-a5ef3a7c8fa2",
+            "visible": false,
+            "position": [
+              -0.09999999999999964,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -0.09999999999999964,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "c7b866"
+          },
+          {
+            "id": "e5b7264d-fc6f-474d-ba10-eca23ba3f456",
+            "visible": false,
+            "position": [
+              3.1500000000000004,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              3.1500000000000004,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "c7c1a9"
+          }
+        ]
+      },
+      {
+        "q": 0,
+        "stats": {
+          "webgl": true,
+          "drawCalls": 237,
+          "triangles": 3390,
+          "visibleCars": 0,
+          "targetCars": 0,
+          "movingCars": 0,
+          "slots": 9
+        },
+        "cars": [
+          {
+            "id": "3713644f-833a-4f14-96cc-5f699b28d816",
+            "visible": false,
+            "position": [
+              -14,
+              0,
+              0
+            ],
+            "matrix": [
+              2.220446049250313e-16,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              -1,
+              0,
+              2.220446049250313e-16,
+              0,
+              -14,
+              0,
+              0,
+              1
+            ],
+            "rotation": -1.5707963267948966,
+            "color": "bbaa72"
+          },
+          {
+            "id": "42ad4468-757a-4a00-94d2-c2f560da79d2",
+            "visible": false,
+            "position": [
+              -3.3499999999999996,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -3.3499999999999996,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "a1b5ac"
+          },
+          {
+            "id": "1939f04e-2b3b-406e-98b6-d970b9abe247",
+            "visible": false,
+            "position": [
+              -0.09999999999999964,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -0.09999999999999964,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "b16c53"
+          },
+          {
+            "id": "2c3fa79f-7f77-4bd0-a11f-37b85d7121a7",
+            "visible": false,
+            "position": [
+              3.1500000000000004,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              3.1500000000000004,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "d2d0bd"
+          },
+          {
+            "id": "b54991f8-e32d-4ab9-9ec0-11dac30c7d22",
+            "visible": false,
+            "position": [
+              6.4,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              6.4,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "7b8b6e"
+          },
+          {
+            "id": "61f12b48-5ad9-4b4a-9837-afd11049743e",
+            "visible": false,
+            "position": [
+              -6.6,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -6.6,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "b9a28a"
+          },
+          {
+            "id": "20584889-f930-4f70-b773-adf67f3e280d",
+            "visible": false,
+            "position": [
+              -3.3499999999999996,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -3.3499999999999996,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "8f9e9e"
+          },
+          {
+            "id": "0e238fe7-133e-495f-8071-a5ef3a7c8fa2",
+            "visible": false,
+            "position": [
+              -0.09999999999999964,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -0.09999999999999964,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "c7b866"
+          },
+          {
+            "id": "e5b7264d-fc6f-474d-ba10-eca23ba3f456",
+            "visible": false,
+            "position": [
+              3.1500000000000004,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              3.1500000000000004,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "c7c1a9"
+          }
+        ]
+      }
+    ],
+    "exitRendered": [
+      {
+        "time": 3036.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3044,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3050.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3055.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3062.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3070.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3076.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3083,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3090,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3097.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3102.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3110.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3117.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3123.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3131,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3137.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3144.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3151.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3160.5,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3167,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3177,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3182.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3187.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3196.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3205.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3212.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3216.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3225.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3234.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3241.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3246.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3250.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3257.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3265.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3272.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3278.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3284.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3291.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3301,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3306.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3310.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3319.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3327.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3333.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3338.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3345.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3353.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3360.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3366.5,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3373.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3382.5,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3390.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3398.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3404.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3411,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3415.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3421.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3429.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3435.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3442.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3449.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3457.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3465.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3470.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3477.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3484,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3493.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3500.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3506.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3512,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3518.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3526.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3534.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3542.5,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3549.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.7
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.7
+        ]
+      },
+      {
+        "time": 3556.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.6487999992370606
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.6487999992370606
+        ]
+      },
+      {
+        "time": 3563.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.595199999809265
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.595199999809265
+        ]
+      },
+      {
+        "time": 3568.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.5423999996185302
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.5423999996185302
+        ]
+      },
+      {
+        "time": 3574.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.487199999809265
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.487199999809265
+        ]
+      },
+      {
+        "time": 3581.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.4311999998092655
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.4311999998092655
+        ]
+      },
+      {
+        "time": 3587.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.3751999998092654
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.3751999998092654
+        ]
+      },
+      {
+        "time": 3595.5,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.3200000000000003
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.3200000000000003
+        ]
+      },
+      {
+        "time": 3604.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.2655999994277956
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.2655999994277956
+        ]
+      },
+      {
+        "time": 3609.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.2095999994277955
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.2095999994277955
+        ]
+      },
+      {
+        "time": 3617.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.1527999992370606
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.1527999992370606
+        ]
+      },
+      {
+        "time": 3623.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.0983999996185303
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.0983999996185303
+        ]
+      },
+      {
+        "time": 3631.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -3.0423999996185307
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -3.0423999996185307
+        ]
+      },
+      {
+        "time": 3637,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.987199999809265
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.987199999809265
+        ]
+      },
+      {
+        "time": 3644.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.931199999809265
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.931199999809265
+        ]
+      },
+      {
+        "time": 3652.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.8760000000000003
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.8760000000000003
+        ]
+      },
+      {
+        "time": 3662.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.8135999994277956
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.8135999994277956
+        ]
+      },
+      {
+        "time": 3668.5,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.7591999998092653
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.7591999998092653
+        ]
+      },
+      {
+        "time": 3675.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.7087999992370606
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.7087999992370606
+        ]
+      },
+      {
+        "time": 3681.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.6503999996185303
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.6503999996185303
+        ]
+      },
+      {
+        "time": 3689.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.5903999996185307
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.5903999996185307
+        ]
+      },
+      {
+        "time": 3695.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.5391999998092656
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.5391999998092656
+        ]
+      },
+      {
+        "time": 3702.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.484799999237061
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.484799999237061
+        ]
+      },
+      {
+        "time": 3708.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.431199999809265
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.431199999809265
+        ]
+      },
+      {
+        "time": 3714.399999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.3743999996185305
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.3743999996185305
+        ]
+      },
+      {
+        "time": 3724.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.3175999994277956
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.3175999994277956
+        ]
+      },
+      {
+        "time": 3729.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.2631999998092653
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.2631999998092653
+        ]
+      },
+      {
+        "time": 3734.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.208
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.208
+        ]
+      },
+      {
+        "time": 3744.5,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.1543999996185303
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.1543999996185303
+        ]
+      },
+      {
+        "time": 3748.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.0983999996185307
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.0983999996185307
+        ]
+      },
+      {
+        "time": 3755.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -2.0415999994277954
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -2.0415999994277954
+        ]
+      },
+      {
+        "time": 3761.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.9880000000000002
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.9880000000000002
+        ]
+      },
+      {
+        "time": 3768.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.9311999998092653
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.9311999998092653
+        ]
+      },
+      {
+        "time": 3777.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.8760000000000001
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.8760000000000001
+        ]
+      },
+      {
+        "time": 3782.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.8215999994277954
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.8215999994277954
+        ]
+      },
+      {
+        "time": 3791.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.7631999998092653
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.7631999998092653
+        ]
+      },
+      {
+        "time": 3798.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.7087999992370606
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.7087999992370606
+        ]
+      },
+      {
+        "time": 3808.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.6520000000000001
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.6520000000000001
+        ]
+      },
+      {
+        "time": 3815.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.5903999996185303
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.5903999996185303
+        ]
+      },
+      {
+        "time": 3824.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.5303999996185302
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.5303999996185302
+        ]
+      },
+      {
+        "time": 3835.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.444
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.444
+        ]
+      },
+      {
+        "time": 3840.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.3735999994277956
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.3735999994277956
+        ]
+      },
+      {
+        "time": 3847.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.3183999996185305
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.3183999996185305
+        ]
+      },
+      {
+        "time": 3854.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.2623999996185304
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.2623999996185304
+        ]
+      },
+      {
+        "time": 3863.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.2080000000000002
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.2080000000000002
+        ]
+      },
+      {
+        "time": 3869.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.1360000000000001
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.1360000000000001
+        ]
+      },
+      {
+        "time": 3876.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.0943999996185303
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.0943999996185303
+        ]
+      },
+      {
+        "time": 3880.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -1.0383999996185302
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -1.0383999996185302
+        ]
+      },
+      {
+        "time": 3888.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.9847999992370609
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.9847999992370609
+        ]
+      },
+      {
+        "time": 3894.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.931199999809265
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.931199999809265
+        ]
+      },
+      {
+        "time": 3902,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.8760000000000003
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.8760000000000003
+        ]
+      },
+      {
+        "time": 3910.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.8183999996185305
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.8183999996185305
+        ]
+      },
+      {
+        "time": 3916.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.7631999998092653
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.7631999998092653
+        ]
+      },
+      {
+        "time": 3921.5999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.7087999992370606
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.7087999992370606
+        ]
+      },
+      {
+        "time": 3933,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.6503999996185303
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.6503999996185303
+        ]
+      },
+      {
+        "time": 3937.899999976158,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.5935999994277954
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.5935999994277954
+        ]
+      },
+      {
+        "time": 3946.6999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.54
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.54
+        ]
+      },
+      {
+        "time": 3952.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.4815999994277953
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.4815999994277953
+        ]
+      },
+      {
+        "time": 3958.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.4295999994277957
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.4295999994277957
+        ]
+      },
+      {
+        "time": 3965.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.37359999942779565
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.37359999942779565
+        ]
+      },
+      {
+        "time": 3972.0999999046326,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.3175999994277956
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.3175999994277956
+        ]
+      },
+      {
+        "time": 3978.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.26239999961853044
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.26239999961853044
+        ]
+      },
+      {
+        "time": 3985.1999999284744,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.2087999992370606
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.2087999992370606
+        ]
+      },
+      {
+        "time": 3992.2999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.15279999923706056
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.15279999923706056
+        ]
+      },
+      {
+        "time": 3999.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.09519999980926519
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.09519999980926519
+        ]
+      },
+      {
+        "time": 4005.7999999523163,
+        "visible": true,
+        "position": [
+          -6.6,
+          0,
+          -0.03919999980926514
+        ],
+        "matrix": [
+          -6.6,
+          0,
+          -0.03919999980926514
+        ]
+      },
+      {
+        "time": 4011.899999976158,
+        "visible": true,
+        "position": [
+          -6.6128000001907346,
+          0,
+          0
+        ],
+        "matrix": [
+          -6.6128000001907346,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4019.5999999046326,
+        "visible": true,
+        "position": [
+          -6.668800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -6.668800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4030,
+        "visible": true,
+        "position": [
+          -6.727200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -6.727200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4034.5,
+        "visible": true,
+        "position": [
+          -6.7824000005722045,
+          0,
+          0
+        ],
+        "matrix": [
+          -6.7824000005722045,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4041.5,
+        "visible": true,
+        "position": [
+          -6.839200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -6.839200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4047.5,
+        "visible": true,
+        "position": [
+          -6.8919999999999995,
+          0,
+          0
+        ],
+        "matrix": [
+          -6.8919999999999995,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4055.5999999046326,
+        "visible": true,
+        "position": [
+          -6.948800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -6.948800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4062.399999976158,
+        "visible": true,
+        "position": [
+          -7.005600000381469,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.005600000381469,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4068.6999999284744,
+        "visible": true,
+        "position": [
+          -7.060800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.060800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4075.2999999523163,
+        "visible": true,
+        "position": [
+          -7.111999999999999,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.111999999999999,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4082.0999999046326,
+        "visible": true,
+        "position": [
+          -7.168800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.168800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4088.899999976158,
+        "visible": true,
+        "position": [
+          -7.223200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.223200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4095.5999999046326,
+        "visible": true,
+        "position": [
+          -7.279999999999999,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.279999999999999,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4102.899999976158,
+        "visible": true,
+        "position": [
+          -7.335200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.335200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4109.799999952316,
+        "visible": true,
+        "position": [
+          -7.38960000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.38960000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4116.899999976158,
+        "visible": true,
+        "position": [
+          -7.446400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.446400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4122.799999952316,
+        "visible": true,
+        "position": [
+          -7.501600000381469,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.501600000381469,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4131,
+        "visible": true,
+        "position": [
+          -7.557600000381469,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.557600000381469,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4136.699999928474,
+        "visible": true,
+        "position": [
+          -7.6128000001907346,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.6128000001907346,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4143.299999952316,
+        "visible": true,
+        "position": [
+          -7.668800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.668800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4151.799999952316,
+        "visible": true,
+        "position": [
+          -7.723999999999999,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.723999999999999,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4157.699999928474,
+        "visible": true,
+        "position": [
+          -7.779999999999999,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.779999999999999,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4166.799999952316,
+        "visible": true,
+        "position": [
+          -7.839200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.839200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4172.599999904633,
+        "visible": true,
+        "position": [
+          -7.891200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.891200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4180.899999976158,
+        "visible": true,
+        "position": [
+          -7.951200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -7.951200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4187.399999976158,
+        "visible": true,
+        "position": [
+          -8.004,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.004,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4193,
+        "visible": true,
+        "position": [
+          -8.056800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.056800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4200.399999976158,
+        "visible": true,
+        "position": [
+          -8.112800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.112800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4207.399999976158,
+        "visible": true,
+        "position": [
+          -8.168800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.168800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4213.699999928474,
+        "visible": true,
+        "position": [
+          -8.224,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.224,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4220.199999928474,
+        "visible": true,
+        "position": [
+          -8.27920000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.27920000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4228,
+        "visible": true,
+        "position": [
+          -8.335200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.335200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4234.799999952316,
+        "visible": true,
+        "position": [
+          -8.390400000572203,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.390400000572203,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4244.399999976158,
+        "visible": true,
+        "position": [
+          -8.447200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.447200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4251.899999976158,
+        "visible": true,
+        "position": [
+          -8.508800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.508800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4256.799999952316,
+        "visible": true,
+        "position": [
+          -8.56160000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.56160000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4264.5,
+        "visible": true,
+        "position": [
+          -8.616800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.616800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4270.299999952316,
+        "visible": true,
+        "position": [
+          -8.669600000381468,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.669600000381468,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4277.699999928474,
+        "visible": true,
+        "position": [
+          -8.724,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.724,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4284.299999952316,
+        "visible": true,
+        "position": [
+          -8.77920000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.77920000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4291.899999976158,
+        "visible": true,
+        "position": [
+          -8.84,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.84,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4299.099999904633,
+        "visible": true,
+        "position": [
+          -8.894400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.894400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4305.699999928474,
+        "visible": true,
+        "position": [
+          -8.950400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -8.950400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4311.899999976158,
+        "visible": true,
+        "position": [
+          -9.003200000762938,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.003200000762938,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4319.799999952316,
+        "visible": true,
+        "position": [
+          -9.058400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.058400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4324.799999952316,
+        "visible": true,
+        "position": [
+          -9.114400000572203,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.114400000572203,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4334.799999952316,
+        "visible": true,
+        "position": [
+          -9.172,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.172,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4341.099999904633,
+        "visible": true,
+        "position": [
+          -9.226400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.226400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4349.099999904633,
+        "visible": true,
+        "position": [
+          -9.28160000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.28160000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4356.599999904633,
+        "visible": true,
+        "position": [
+          -9.33920000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.33920000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4363.699999928474,
+        "visible": true,
+        "position": [
+          -9.396800000190733,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.396800000190733,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4375.5,
+        "visible": true,
+        "position": [
+          -9.458400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.458400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4382.799999952316,
+        "visible": true,
+        "position": [
+          -9.546400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.546400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4390.099999904633,
+        "visible": true,
+        "position": [
+          -9.606400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.606400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4394.899999976158,
+        "visible": true,
+        "position": [
+          -9.661600000381469,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.661600000381469,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4401.5,
+        "visible": true,
+        "position": [
+          -9.7,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.7,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4410.099999904633,
+        "visible": true,
+        "position": [
+          -9.758400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.758400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4415.199999928474,
+        "visible": true,
+        "position": [
+          -9.823200000762938,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.823200000762938,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4421.799999952316,
+        "visible": true,
+        "position": [
+          -9.86560000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.86560000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4427.399999976158,
+        "visible": true,
+        "position": [
+          -9.916,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.916,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4432.799999952316,
+        "visible": true,
+        "position": [
+          -9.963200000762939,
+          0,
+          0
+        ],
+        "matrix": [
+          -9.963200000762939,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4436.5,
+        "visible": true,
+        "position": [
+          -10.004,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.004,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4442.299999952316,
+        "visible": true,
+        "position": [
+          -10.056000000000001,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.056000000000001,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4449.599999904633,
+        "visible": true,
+        "position": [
+          -10.111999999999998,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.111999999999998,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4457,
+        "visible": true,
+        "position": [
+          -10.17360000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.17360000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4462.799999952316,
+        "visible": true,
+        "position": [
+          -10.22320000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.22320000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4474.5,
+        "visible": true,
+        "position": [
+          -10.280800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.280800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4479.299999952316,
+        "visible": true,
+        "position": [
+          -10.34,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.34,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4483.399999976158,
+        "visible": true,
+        "position": [
+          -10.38960000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.38960000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4493.399999976158,
+        "visible": true,
+        "position": [
+          -10.446400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.446400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4502,
+        "visible": true,
+        "position": [
+          -10.50320000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.50320000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4510.899999976158,
+        "visible": true,
+        "position": [
+          -10.562400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.562400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4514.799999952316,
+        "visible": true,
+        "position": [
+          -10.628,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.628,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4522.699999928474,
+        "visible": true,
+        "position": [
+          -10.672,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.672,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4528.699999928474,
+        "visible": true,
+        "position": [
+          -10.728800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.728800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4534.899999976158,
+        "visible": true,
+        "position": [
+          -10.782400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.782400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4541.199999928474,
+        "visible": true,
+        "position": [
+          -10.836800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.836800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4547.399999976158,
+        "visible": true,
+        "position": [
+          -10.88960000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.88960000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4554.399999976158,
+        "visible": true,
+        "position": [
+          -10.945600000381468,
+          0,
+          0
+        ],
+        "matrix": [
+          -10.945600000381468,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4560.299999952316,
+        "visible": true,
+        "position": [
+          -11.001600000381469,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.001600000381469,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4567.699999928474,
+        "visible": true,
+        "position": [
+          -11.05760000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.05760000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4573.599999904633,
+        "visible": true,
+        "position": [
+          -11.111999999999998,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.111999999999998,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4583.299999952316,
+        "visible": true,
+        "position": [
+          -11.168800000190735,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.168800000190735,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4588.799999952316,
+        "visible": true,
+        "position": [
+          -11.226400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.226400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4595.699999928474,
+        "visible": true,
+        "position": [
+          -11.279200000762938,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.279200000762938,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4604.5,
+        "visible": true,
+        "position": [
+          -11.335999999999999,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.335999999999999,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4611.299999952316,
+        "visible": true,
+        "position": [
+          -11.392,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.392,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4619.5,
+        "visible": true,
+        "position": [
+          -11.44960000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.44960000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4625.199999928474,
+        "visible": true,
+        "position": [
+          -11.506400000572203,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.506400000572203,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4629.899999976158,
+        "visible": true,
+        "position": [
+          -11.55760000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.55760000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4638,
+        "visible": true,
+        "position": [
+          -11.614400000572203,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.614400000572203,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4644,
+        "visible": true,
+        "position": [
+          -11.668,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.668,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4652.399999976158,
+        "visible": true,
+        "position": [
+          -11.724800000190733,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.724800000190733,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4661.199999928474,
+        "visible": true,
+        "position": [
+          -11.782400000572203,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.782400000572203,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4666.799999952316,
+        "visible": true,
+        "position": [
+          -11.84,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.84,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4672.199999928474,
+        "visible": true,
+        "position": [
+          -11.893600000381468,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.893600000381468,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4679.199999928474,
+        "visible": true,
+        "position": [
+          -11.945600000381468,
+          0,
+          0
+        ],
+        "matrix": [
+          -11.945600000381468,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4685.699999928474,
+        "visible": true,
+        "position": [
+          -12.001600000381469,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.001600000381469,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4692.299999952316,
+        "visible": true,
+        "position": [
+          -12.05760000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.05760000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4699.299999952316,
+        "visible": true,
+        "position": [
+          -12.111999999999998,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.111999999999998,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4706,
+        "visible": true,
+        "position": [
+          -12.168,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.168,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4714.399999976158,
+        "visible": true,
+        "position": [
+          -12.224800000190733,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.224800000190733,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4721.599999904633,
+        "visible": true,
+        "position": [
+          -12.280000000000001,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.280000000000001,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4731.5,
+        "visible": true,
+        "position": [
+          -12.338400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.338400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4736.599999904633,
+        "visible": true,
+        "position": [
+          -12.398400000572206,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.398400000572206,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4743.599999904633,
+        "visible": true,
+        "position": [
+          -12.44720000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.44720000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4748.199999928474,
+        "visible": true,
+        "position": [
+          -12.502400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.502400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4755.599999904633,
+        "visible": true,
+        "position": [
+          -12.556800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.556800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4761.099999904633,
+        "visible": true,
+        "position": [
+          -12.611999999999998,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.611999999999998,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4769.399999976158,
+        "visible": true,
+        "position": [
+          -12.668,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.668,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4777.299999952316,
+        "visible": true,
+        "position": [
+          -12.724,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.724,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4783.599999904633,
+        "visible": true,
+        "position": [
+          -12.780000000000001,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.780000000000001,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4790.599999904633,
+        "visible": true,
+        "position": [
+          -12.83360000038147,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.83360000038147,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4796.399999976158,
+        "visible": true,
+        "position": [
+          -12.888800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.888800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4804.299999952316,
+        "visible": true,
+        "position": [
+          -12.945600000381468,
+          0,
+          0
+        ],
+        "matrix": [
+          -12.945600000381468,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4811.699999928474,
+        "visible": true,
+        "position": [
+          -13.001600000381469,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.001600000381469,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4816.899999976158,
+        "visible": true,
+        "position": [
+          -13.056800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.056800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4825.5,
+        "visible": true,
+        "position": [
+          -13.111999999999998,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.111999999999998,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4830.699999928474,
+        "visible": true,
+        "position": [
+          -13.168,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.168,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4838,
+        "visible": true,
+        "position": [
+          -13.224,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.224,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4845.399999976158,
+        "visible": true,
+        "position": [
+          -13.280800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.280800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4852.299999952316,
+        "visible": true,
+        "position": [
+          -13.335999999999999,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.335999999999999,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4860.299999952316,
+        "visible": true,
+        "position": [
+          -13.39120000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.39120000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4866.099999904633,
+        "visible": true,
+        "position": [
+          -13.446400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.446400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4873.199999928474,
+        "visible": true,
+        "position": [
+          -13.502400000572205,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.502400000572205,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4882.199999928474,
+        "visible": true,
+        "position": [
+          -13.559999999999999,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.559999999999999,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4890.699999928474,
+        "visible": true,
+        "position": [
+          -13.619200000762937,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.619200000762937,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4900.099999904633,
+        "visible": true,
+        "position": [
+          -13.672800000190733,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.672800000190733,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4909.299999952316,
+        "visible": true,
+        "position": [
+          -13.748800000190734,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.748800000190734,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4915.599999904633,
+        "visible": true,
+        "position": [
+          -13.818400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.818400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4921.299999952316,
+        "visible": true,
+        "position": [
+          -13.876000000000001,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.876000000000001,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4927.399999976158,
+        "visible": true,
+        "position": [
+          -13.914400000572204,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.914400000572204,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4932,
+        "visible": true,
+        "position": [
+          -13.95920000076294,
+          0,
+          0
+        ],
+        "matrix": [
+          -13.95920000076294,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4937.599999904633,
+        "visible": false,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4946.699999928474,
+        "visible": false,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4953.5,
+        "visible": false,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4959.699999928474,
+        "visible": false,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4965.5,
+        "visible": false,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4972.399999976158,
+        "visible": false,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4980.199999928474,
+        "visible": false,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4986.699999928474,
+        "visible": false,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 4993.199999928474,
+        "visible": false,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 5001.5,
+        "visible": false,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 5006.599999904633,
+        "visible": false,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 5014.899999976158,
+        "visible": false,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 5020.599999904633,
+        "visible": false,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 5027.199999928474,
+        "visible": false,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      },
+      {
+        "time": 5033.099999904633,
+        "visible": false,
+        "position": [
+          -14,
+          0,
+          0
+        ],
+        "matrix": [
+          -14,
+          0,
+          0
+        ]
+      }
+    ],
+    "reduced": {
+      "q": 4,
+      "stats": {
+        "webgl": true,
+        "drawCalls": 357,
+        "triangles": 6238,
+        "visibleCars": 4,
+        "targetCars": 4,
+        "movingCars": 0,
+        "slots": 9
+      },
+      "cars": [
+        {
+          "id": "3713644f-833a-4f14-96cc-5f699b28d816",
+          "visible": true,
+          "position": [
+            -6.6,
+            0,
+            -3.7
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            -6.6,
+            0,
+            -3.7,
+            1
+          ],
+          "rotation": 0,
+          "color": "bbaa72"
+        },
+        {
+          "id": "42ad4468-757a-4a00-94d2-c2f560da79d2",
+          "visible": true,
+          "position": [
+            -3.3499999999999996,
+            0,
+            -3.7
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            -3.3499999999999996,
+            0,
+            -3.7,
+            1
+          ],
+          "rotation": 0,
+          "color": "a1b5ac"
+        },
+        {
+          "id": "1939f04e-2b3b-406e-98b6-d970b9abe247",
+          "visible": true,
+          "position": [
+            -0.09999999999999964,
+            0,
+            -3.7
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            -0.09999999999999964,
+            0,
+            -3.7,
+            1
+          ],
+          "rotation": 0,
+          "color": "b16c53"
+        },
+        {
+          "id": "2c3fa79f-7f77-4bd0-a11f-37b85d7121a7",
+          "visible": true,
+          "position": [
+            3.1500000000000004,
+            0,
+            -3.7
+          ],
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            3.1500000000000004,
+            0,
+            -3.7,
+            1
+          ],
+          "rotation": 0,
+          "color": "d2d0bd"
+        },
+        {
+          "id": "b54991f8-e32d-4ab9-9ec0-11dac30c7d22",
+          "visible": false,
+          "position": [
+            -14,
+            0,
+            0
+          ],
+          "matrix": [
+            2.220446049250313e-16,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -1,
+            0,
+            2.220446049250313e-16,
+            0,
+            -14,
+            0,
+            0,
+            1
+          ],
+          "rotation": -1.5707963267948966,
+          "color": "7b8b6e"
+        },
+        {
+          "id": "61f12b48-5ad9-4b4a-9837-afd11049743e",
+          "visible": false,
+          "position": [
+            -14,
+            0,
+            0
+          ],
+          "matrix": [
+            2.220446049250313e-16,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -1,
+            0,
+            2.220446049250313e-16,
+            0,
+            -14,
+            0,
+            0,
+            1
+          ],
+          "rotation": -1.5707963267948966,
+          "color": "b9a28a"
+        },
+        {
+          "id": "20584889-f930-4f70-b773-adf67f3e280d",
+          "visible": false,
+          "position": [
+            -14,
+            0,
+            0
+          ],
+          "matrix": [
+            2.220446049250313e-16,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -1,
+            0,
+            2.220446049250313e-16,
+            0,
+            -14,
+            0,
+            0,
+            1
+          ],
+          "rotation": -1.5707963267948966,
+          "color": "8f9e9e"
+        },
+        {
+          "id": "0e238fe7-133e-495f-8071-a5ef3a7c8fa2",
+          "visible": false,
+          "position": [
+            -14,
+            0,
+            0
+          ],
+          "matrix": [
+            2.220446049250313e-16,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -1,
+            0,
+            2.220446049250313e-16,
+            0,
+            -14,
+            0,
+            0,
+            1
+          ],
+          "rotation": -1.5707963267948966,
+          "color": "c7b866"
+        },
+        {
+          "id": "e5b7264d-fc6f-474d-ba10-eca23ba3f456",
+          "visible": false,
+          "position": [
+            -14,
+            0,
+            0
+          ],
+          "matrix": [
+            2.220446049250313e-16,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -1,
+            0,
+            2.220446049250313e-16,
+            0,
+            -14,
+            0,
+            0,
+            1
+          ],
+          "rotation": -1.5707963267948966,
+          "color": "c7c1a9"
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "network": [],
+  "browser": "158.0.4370.33",
+  "passed": true
+}

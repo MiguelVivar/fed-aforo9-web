@@ -1,0 +1,578 @@
+{
+  "artifact": "file:///C:/Users/mviva/OneDrive/Documentos/UNIVERSIDAD/VII%20CICLO/CURSOS/FUNDAMENTOS%20DE%20ELECTR%C3%93NICA%20DIGITAL/PROYECTOS/Proyecto_Integrador_2P/06_Web3D/index.html",
+  "checks": [
+    "exactly nine existing physical vehicle objects",
+    "capture alone does not move vehicles"
+  ],
+  "traces": {
+    "entry": [
+      {
+        "q": 1,
+        "stats": {
+          "webgl": true,
+          "drawCalls": 267,
+          "triangles": 4102,
+          "visibleCars": 1,
+          "slots": 9
+        },
+        "cars": [
+          {
+            "id": "9463920e-ecb9-48fa-b6fc-2926f8eb4d22",
+            "visible": true,
+            "position": [
+              -6.6,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -6.6,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "bbaa72"
+          },
+          {
+            "id": "33309bb4-5839-4d10-b27a-96612d97ace5",
+            "visible": false,
+            "position": [
+              -3.3499999999999996,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -3.3499999999999996,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "a1b5ac"
+          },
+          {
+            "id": "6eea6231-a20a-4f79-a95b-757fb5c8d3b3",
+            "visible": false,
+            "position": [
+              -0.09999999999999964,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -0.09999999999999964,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "b16c53"
+          },
+          {
+            "id": "a786e546-0485-4287-9c50-dc0c1802630b",
+            "visible": false,
+            "position": [
+              3.1500000000000004,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              3.1500000000000004,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "d2d0bd"
+          },
+          {
+            "id": "df12fb14-bcb2-405b-b5b9-fe9523663898",
+            "visible": false,
+            "position": [
+              6.4,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              6.4,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "7b8b6e"
+          },
+          {
+            "id": "6a4f92c8-f1b5-4b71-80d5-ac769c67e70b",
+            "visible": false,
+            "position": [
+              -6.6,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -6.6,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "b9a28a"
+          },
+          {
+            "id": "1a08a68f-3993-46b3-92dd-a86e4d400320",
+            "visible": false,
+            "position": [
+              -3.3499999999999996,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -3.3499999999999996,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "8f9e9e"
+          },
+          {
+            "id": "cd85be0f-b3f5-44a4-a2a0-46ed7656aa26",
+            "visible": false,
+            "position": [
+              -0.09999999999999964,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -0.09999999999999964,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "c7b866"
+          },
+          {
+            "id": "6887d696-fcad-41ac-b986-95c160465713",
+            "visible": false,
+            "position": [
+              3.1500000000000004,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              3.1500000000000004,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "c7c1a9"
+          }
+        ]
+      },
+      {
+        "q": 1,
+        "stats": {
+          "webgl": true,
+          "drawCalls": 267,
+          "triangles": 4102,
+          "visibleCars": 1,
+          "slots": 9
+        },
+        "cars": [
+          {
+            "id": "9463920e-ecb9-48fa-b6fc-2926f8eb4d22",
+            "visible": true,
+            "position": [
+              -6.6,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -6.6,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "bbaa72"
+          },
+          {
+            "id": "33309bb4-5839-4d10-b27a-96612d97ace5",
+            "visible": false,
+            "position": [
+              -3.3499999999999996,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -3.3499999999999996,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "a1b5ac"
+          },
+          {
+            "id": "6eea6231-a20a-4f79-a95b-757fb5c8d3b3",
+            "visible": false,
+            "position": [
+              -0.09999999999999964,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -0.09999999999999964,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "b16c53"
+          },
+          {
+            "id": "a786e546-0485-4287-9c50-dc0c1802630b",
+            "visible": false,
+            "position": [
+              3.1500000000000004,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              3.1500000000000004,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "d2d0bd"
+          },
+          {
+            "id": "df12fb14-bcb2-405b-b5b9-fe9523663898",
+            "visible": false,
+            "position": [
+              6.4,
+              0,
+              -3.7
+            ],
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              6.4,
+              0,
+              -3.7,
+              1
+            ],
+            "rotation": 0,
+            "color": "7b8b6e"
+          },
+          {
+            "id": "6a4f92c8-f1b5-4b71-80d5-ac769c67e70b",
+            "visible": false,
+            "position": [
+              -6.6,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -6.6,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "b9a28a"
+          },
+          {
+            "id": "1a08a68f-3993-46b3-92dd-a86e4d400320",
+            "visible": false,
+            "position": [
+              -3.3499999999999996,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -3.3499999999999996,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "8f9e9e"
+          },
+          {
+            "id": "cd85be0f-b3f5-44a4-a2a0-46ed7656aa26",
+            "visible": false,
+            "position": [
+              -0.09999999999999964,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              -0.09999999999999964,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "c7b866"
+          },
+          {
+            "id": "6887d696-fcad-41ac-b986-95c160465713",
+            "visible": false,
+            "position": [
+              3.1500000000000004,
+              0,
+              3.7
+            ],
+            "matrix": [
+              -1,
+              0,
+              -1.2246467991473532e-16,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1.2246467991473532e-16,
+              0,
+              -1,
+              0,
+              3.1500000000000004,
+              0,
+              3.7,
+              1
+            ],
+            "rotation": 3.141592653589793,
+            "color": "c7c1a9"
+          }
+        ]
+      }
+    ]
+  },
+  "errors": [],
+  "network": [],
+  "browser": "158.0.4370.33",
+  "passed": false,
+  "failure": "AssertionError [ERR_ASSERTION]: accepted entry changes real mesh coordinates over time\n    at check (file:///C:/Users/mviva/OneDrive/Documentos/UNIVERSIDAD/VII%20CICLO/CURSOS/FUNDAMENTOS%20DE%20ELECTR%C3%93NICA%20DIGITAL/PROYECTOS/Proyecto_Integrador_2P/06_Web3D/tests/motion.mjs:9:39)\n    at file:///C:/Users/mviva/OneDrive/Documentos/UNIVERSIDAD/VII%20CICLO/CURSOS/FUNDAMENTOS%20DE%20ELECTR%C3%93NICA%20DIGITAL/PROYECTOS/Proyecto_Integrador_2P/06_Web3D/tests/motion.mjs:32:3"
+}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: accepted entry changes real mesh coordinates over time
+    at check (file:///C:/Users/mviva/OneDrive/Documentos/UNIVERSIDAD/VII%20CICLO/CURSOS/FUNDAMENTOS%20DE%20ELECTR%C3%93NICA%20DIGITAL/PROYECTOS/Proyecto_Integrador_2P/06_Web3D/tests/motion.mjs:9:39)
+    at file:///C:/Users/mviva/OneDrive/Documentos/UNIVERSIDAD/VII%20CICLO/CURSOS/FUNDAMENTOS%20DE%20ELECTR%C3%93NICA%20DIGITAL/PROYECTOS/Proyecto_Integrador_2P/06_Web3D/tests/motion.mjs:32:3 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.19.0
