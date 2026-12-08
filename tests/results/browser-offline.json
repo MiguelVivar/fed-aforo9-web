@@ -170,11 +170,11 @@
     "cinematic": false,
     "following": false,
     "active": true,
-    "frames": 3563,
+    "frames": 3498,
     "pulses": {
       "cable-E": 32,
       "cable-S": 8,
-      "cable-CLK": 51,
+      "cable-CLK": 50,
       "cable-LE": 64,
       "cable-LS": 16,
       "cable-UP": 56,

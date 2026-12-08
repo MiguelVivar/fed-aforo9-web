@@ -36,7 +36,7 @@ export function createCircuitView({logic, els, tooltip}) {
   }
   function renderTree() {
     const items = [{name: 'main', circuit: 'main', path: [], depth: 0}, ...tree.filter(t => t.path.length)];
-    els.tree.innerHTML = items.map(t => `<li style="--d:${t.depth}"><button type="button" class="tree-item${JSON.stringify(t.path) === JSON.stringify(path) ? ' current' : ''}" data-path="${esc(JSON.stringify(t.path))}" data-info="${esc(t.circuit)}">${esc(t.name)}${t.circuit !== t.name ? ` <small>${esc(t.circuit)}</small>` : ''}</button></li>`).join('');
+    els.tree.innerHTML = items.map(t => `<li data-d="${Math.min(4, Number(t.depth) || 0)}"><button type="button" class="tree-item${JSON.stringify(t.path) === JSON.stringify(path) ? ' current' : ''}" data-path="${esc(JSON.stringify(t.path))}" data-info="${esc(t.circuit)}">${esc(t.name)}${t.circuit !== t.name ? ` <small>${esc(t.circuit)}</small>` : ''}</button></li>`).join('');
   }
   function open(p) {
     if (!engine) return;
