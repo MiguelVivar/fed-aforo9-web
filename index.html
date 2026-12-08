@@ -3,42 +3,184 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#171a19">
-<title>Aforo9 · Laboratorio de lógica digital</title>
+<title>Aforo9 · Control de aforo con lógica digital</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
 <script defer src="assets/app.js"></script>
 </head>
 <body>
-<header class="topbar"><a class="brand" href="#laboratorio" aria-label="Aforo9, inicio"><span class="brandmark">P<span>9</span></span><span>Aforo<span class="yellow">9</span><small>LABORATORIO DIGITAL</small></span></a><div class="course">FUNDAMENTOS DE ELECTRÓNICA DIGITAL <span>Proyecto integrador · Segundo parcial</span></div><div class="logos"><img src="assets/logo_unica.png" alt="Universidad Nacional San Luis Gonzaga"><img src="assets/logo_fis.png" alt="Facultad de Ingeniería de Sistemas"></div></header>
-<main id="laboratorio">
-<div class="intro"><div><p class="eyebrow">01 / SIMULADOR INTERACTIVO</p><h1>Nueve plazas.<br>Una lógica que las controla.</h1></div><p class="intro-note">Del pulso al estado.<br>Captura una solicitud, observa los biestables<br class="desktop"> y avanza el reloj para ver el resultado.</p></div>
-<div class="workspace">
-<section class="scene-panel" aria-label="Estacionamiento tridimensional">
-<div class="scene-heading"><span><i class="live-dot"></i> MAQUETA 3D</span><span id="render-label">Preparando WebGL…</span></div>
-<div id="scene" role="img" aria-label="Estacionamiento 3D con nueve plazas y barrera. La ocupación se describe debajo."><div id="scene-error" role="alert" hidden>No se pudo iniciar WebGL. La lógica sigue disponible; abre esta página en un navegador con aceleración gráfica.</div></div>
-<div class="view-tools" aria-label="Cámara"><button id="view-iso" class="small" aria-pressed="true">Perspectiva</button><button id="view-top" class="small" aria-pressed="false">Planta</button><span>Arrastra para girar</span></div>
-<div class="scene-bottom"><div><span class="eyebrow">OCUPACIÓN ACTUAL</span><p><strong id="count">0</strong><span> / 9 plazas</span></p></div><div class="availability"><strong id="available">9</strong><span>disponibles</span></div></div>
-<div id="spaces" class="spaces" aria-label="Estado de cada plaza"></div>
-<p class="scene-caption">Los autos representan el conteo, no sensores individuales. La barrera es una animación didáctica de una solicitud aceptada.</p>
-</section>
-<aside class="console" aria-labelledby="console-title">
-<div class="console-title"><span class="eyebrow">PANEL DE CONTROL</span><span class="mono">FED / 2P</span></div>
-<h2 id="console-title">Cada flanco cuenta.</h2>
-<div class="display-row"><svg id="display" viewBox="0 0 100 160" role="img" aria-label="Display: 0"><g id="segments"></g></svg><div><span class="eyebrow">ESTADO BCD</span><p id="bcd" class="bcd">0000</p><span id="clock-state" class="clock-state">CLK 0 · CAPTURA HABILITADA</span></div></div>
-<div class="leds"><span id="led-empty" class="led green">VACÍO <b>1</b></span><span id="led-full" class="led red">LLENO <b>0</b></span><span id="led-conflict" class="led amber">CONFLICTO <b>0</b></span><span id="led-reject" class="led amber">RECHAZO <b>0</b></span></div>
-<p class="register-note">CONFLICTO / RECHAZO conservan el último flanco.</p>
-<div class="mode"><label for="mode">Modo de operación</label><select id="mode"><option value="manual">Manual · solicitud + reloj</option><option value="step">Paso a paso · ciclo guiado</option></select></div>
-<div class="controls"><button id="entry" class="primary"><span>↗</span> ENTRADA <small>Pulso E</small></button><button id="exit"><span>↙</span> SALIDA <small>Pulso S</small></button><button id="both" class="wide">E + S <span>Solicitudes simultáneas</span></button><button id="clock">CLK ↑↓ <small>Ciclo completo</small></button><button id="reset">RESET <small>Asíncrono</small></button></div>
-<div id="step-controls" hidden><div class="phase-track"><span id="phase">01 / CAPTURAR SOLICITUD</span></div><button id="next" class="primary wide">Siguiente fase →</button></div>
-<div class="feedback" role="status" aria-live="polite" id="feedback">Listo. Envía un pulso de entrada y después un ciclo CLK.</div>
-</aside>
-</div>
-<section class="logic-panel" aria-labelledby="logic-title"><div class="section-head"><div><p class="eyebrow">02 / POR DENTRO DEL CIRCUITO</p><h2 id="logic-title">Señales, sin caja negra.</h2></div><span class="live-label">Valores del modelo web</span></div>
-<div class="logic-grid"><div class="signal-group"><h3>A / Memoria de solicitudes</h3><div id="latches" class="bit-row"></div><p>SR con NOR. Captura con CLK = 0 y RESET = 0; soltar el pulso no borra LE / LS.</p></div><div class="signal-group"><h3>B / Decisión combinacional</h3><div id="control-signals" class="bit-row"></div><p>UP / DN habilitan el conteo. INV fuerza la recuperación síncrona a 0000.</p></div><div class="signal-group"><h3>C / Excitación de los JK</h3><table><thead><tr><th>Bit</th><th>Q</th><th>J</th><th>K</th></tr></thead><tbody id="jk"></tbody></table><p>J/K actuales, antes del siguiente flanco. Al subir CLK se consumen las solicitudes y J/K se recalculan.</p></div></div>
-<details><summary>Banco de pruebas · flancos e inyección de estados</summary><div class="bench"><button id="rise">CLK = 1 · subida</button><button id="fall">CLK = 0 · bajada</button><button id="hold-reset" aria-pressed="false">RESET mantenido: 0</button><label>Estado inválido de prueba<select id="invalid"><option value="10">1010 (10)</option><option value="11">1011 (11)</option><option value="12">1100 (12)</option><option value="13">1101 (13)</option><option value="14">1110 (14)</option><option value="15">1111 (15)</option></select></label><button id="inject">Inyectar estado</button></div><p>Inyección didáctica, no entrada del circuito. En 10–15, el decodificador y los indicadores de extremos pueden tomar valores indiferentes; INV identifica el estado inválido y el próximo flanco recupera 0.</p></details>
-</section>
-<section class="trace-panel"><div class="section-head"><div><p class="eyebrow">03 / TRAZA DE OPERACIÓN</p><h2>Lo que ocurrió en el flanco.</h2></div><button id="download" class="small">Exportar CSV</button></div><div class="table-scroll"><table class="trace"><thead><tr><th>Paso</th><th>Acción</th><th>Q antes → después</th><th>LE / LS muestreados</th><th>Resultado</th></tr></thead><tbody id="trace"></tbody></table></div><p id="trace-empty">Aún no hay flancos registrados. La captura por sí sola no cambia el conteo.</p><p class="register-note">Se conservan hasta 100 operaciones en esta sesión; RESET se registra sin borrar la traza.</p></section>
-<section class="contract"><span class="eyebrow">ALCANCE DE LA MAQUETA</span><h2>Simulación lógica, no conexión física.</h2><p>Reproducción lógica independiente, contrastada con el modelo Python del circuito Logisim-evolution. <strong>No existe conexión en vivo con Logisim.</strong> Las entradas son pulsos digitales: no se implementan sensores físicos ni se promete antirrebote o un evento por pulsación sostenida. El contador interno es módulo 10; el control limita el aforo a 0–9.</p><p>RESET borra el conteo, las solicitudes y los indicadores de forma asíncrona. Una coincidencia LE = LS = 1 conserva el conteo y registra CONFLICTO; entrada en 9 o salida en 0 registra RECHAZO. En todos los casos, el flanco consume las solicitudes.</p></section>
+<div class="app" id="app">
+<header class="topbar">
+  <div class="brand-block">
+    <span class="brandmark" aria-hidden="true">P<span>9</span></span>
+    <span class="brand-name">Aforo<span class="yellow">9</span><small>FUNDAMENTOS DE ELECTRÓNICA DIGITAL · 2P</small></span>
+    <span class="logos"><img src="assets/logo_unica.png" alt="Universidad Nacional San Luis Gonzaga"><img src="assets/logo_fis.png" alt="Facultad de Ingeniería de Sistemas"></span>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="Vistas">
+    <button type="button" role="tab" id="tab-3d" data-view="3d" aria-controls="view-3d" aria-selected="true">Maqueta 3D <kbd>1</kbd></button>
+    <button type="button" role="tab" id="tab-circ" data-view="circ" aria-controls="view-circ" aria-selected="false" tabindex="-1">Circuito <kbd>2</kbd></button>
+    <button type="button" role="tab" id="tab-chrono" data-view="chrono" aria-controls="view-chrono" aria-selected="false" tabindex="-1">Cronograma <kbd>3</kbd></button>
+  </nav>
+  <div class="top-actions">
+    <div class="aforo-pill" id="aforo-pill" data-info="Q"><span class="pill-label">AFORO</span><strong id="aforo-count">0</strong><span class="pill-of">/ 9</span><span class="pill-free" id="aforo-free">9 libres</span></div>
+    <p class="sr-only" id="aforo-live" role="status" aria-live="polite">Aforo 0 de 9.</p>
+    <button type="button" id="btn-demo" class="primary">▶ Demo guiada</button>
+    <button type="button" id="btn-trace" aria-expanded="false" aria-controls="trace">Traza</button>
+    <button type="button" id="btn-help" class="icon" aria-label="Ayuda y atajos de teclado (tecla ?)" aria-haspopup="dialog">?</button>
+    <button type="button" id="btn-fs" class="icon" aria-label="Pantalla completa (tecla F)" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
+  </div>
+</header>
+
+<main class="stage" id="stage">
+  <section id="view-3d" class="view view-3d" role="tabpanel" aria-labelledby="tab-3d">
+    <div id="scene" role="img" aria-label="Estacionamiento 3D con nueve plazas, caseta, barrera y tótem de aforo."></div>
+    <div id="scene-error" class="scene-error" role="alert" hidden>No se pudo iniciar WebGL. La lógica, el panel y el cronograma siguen disponibles; abre la página en un navegador con aceleración gráfica.</div>
+    <p class="scene-hint">Arrastra para girar · rueda: zoom · clic derecho: desplazar · pasa el cursor sobre la maqueta para ver qué es cada bloque</p>
+    <p class="follow-badge" id="follow-badge" hidden>● Cámara cinematográfica siguiendo al auto</p>
+  </section>
+
+  <section id="view-circ" class="view view-circ" role="tabpanel" aria-labelledby="tab-circ" hidden>
+    <aside class="circ-side">
+      <h2>Subcircuitos</h2>
+      <ul id="circ-tree" class="circ-tree"></ul>
+      <h2>Valores en vivo</h2>
+      <dl id="circ-values" class="circ-values"></dl>
+    </aside>
+    <div class="circ-main">
+      <div class="circ-bar">
+        <nav id="circ-crumbs" class="crumbs" aria-label="Ruta del subcircuito"></nav>
+        <div class="tool-group"><button type="button" id="circ-zoom-out" class="icon" aria-label="Alejar">−</button><button type="button" id="circ-zoom-in" class="icon" aria-label="Acercar">+</button><button type="button" id="circ-fit">Ajustar</button></div>
+      </div>
+      <div class="circ-canvas">
+        <svg id="circ-svg" class="circ-svg" aria-label="Circuito Logisim" role="img"></svg>
+        <div class="circ-empty" id="circ-empty">
+          <span class="spinner" aria-hidden="true"></span>
+          <h2>Cargando motor del circuito…</h2>
+          <p>Esta vista dibujará <code>Control_Aforo_Estacionamiento.circ</code> con su geometría exacta (cables, compuertas, túneles y subcircuitos) y lo simulará en vivo.</p>
+          <p class="muted">El motor aún no está conectado en esta compilación. No se muestra un esquema dibujado a mano.</p>
+        </div>
+      </div>
+      <p class="circ-help" id="circ-help"></p>
+      <p class="circ-source" id="circ-source"></p>
+    </div>
+  </section>
+
+  <section id="view-chrono" class="view view-chrono" role="tabpanel" aria-labelledby="tab-chrono" hidden>
+    <div class="chrono-bar">
+      <div class="chrono-title"><h2>Cronograma</h2><span class="note">Un muestreo por cada cambio lógico · <strong>escala de pasos, no tiempo físico</strong></span></div>
+      <div class="tool-group">
+        <button type="button" id="ch-zoom-out" class="icon" aria-label="Alejar (menos pasos por pantalla)">−</button>
+        <button type="button" id="ch-zoom-in" class="icon" aria-label="Acercar (más detalle)">+</button>
+        <button type="button" id="ch-fit">Ajustar</button>
+        <button type="button" id="ch-live" aria-pressed="true">En vivo</button>
+        <button type="button" id="ch-clear">Limpiar</button>
+        <button type="button" id="ch-csv">CSV</button>
+        <button type="button" id="ch-png">PNG</button>
+      </div>
+    </div>
+    <canvas id="chrono" class="chrono-canvas" role="img" aria-label="Formas de onda de CLK, ENTRADA, SALIDA, LE, LS, UP, DN, Q3 a Q0, LLENO, VACÍO, CONFLICTO y RECHAZO"></canvas>
+    <div class="chrono-foot"><input type="range" id="ch-scroll" min="0" max="1000" value="1000" aria-label="Desplazar el cronograma"><span id="ch-info">0 muestras</span><span class="muted">Rueda: desplazar · Ctrl + rueda: zoom · arrastra para mover · pasa el cursor para leer valores</span></div>
+  </section>
+
+  <aside class="panel" id="panel" aria-label="Panel de control">
+    <div class="panel-head">
+      <h2>Panel de control</h2>
+      <span class="engine-chip" id="engine-chip" data-info="engine">modelo JS</span>
+      <button type="button" id="panel-toggle" class="icon" aria-expanded="true" aria-controls="panel-body" aria-label="Plegar panel (tecla P)">—</button>
+    </div>
+    <div class="panel-body" id="panel-body">
+      <div class="readout">
+        <svg id="display" viewBox="0 0 100 160" role="img" aria-label="Display: 0" data-info="display"><g id="segments"></g></svg>
+        <div class="readout-text">
+          <div class="count" data-info="Q"><strong id="count">0</strong><span>/ 9</span></div>
+          <div class="bcd" data-info="Q"><span>Q3 Q2 Q1 Q0</span><b id="bcd">0 0 0 0</b></div>
+          <div id="clock-state" class="clock-state">CLK 0 · captura habilitada</div>
+        </div>
+      </div>
+      <div class="chips" id="chips"></div>
+      <div class="leds" id="leds"></div>
+      <div class="actions">
+        <button type="button" id="entry" class="act act-e" data-info="ENTRADA">ENTRADA<kbd>E</kbd></button>
+        <button type="button" id="exit" class="act act-s" data-info="SALIDA">SALIDA<kbd>S</kbd></button>
+        <button type="button" id="both" class="act" data-info="CONFLICTO">E + S</button>
+        <button type="button" id="clock" class="act act-clk" data-info="CLK">CLK ↑↓<kbd>C</kbd></button>
+        <button type="button" id="reset" class="act act-reset" data-info="RESET">RESET<kbd>R</kbd></button>
+      </div>
+      <div class="group">
+        <div class="group-label">Reloj</div>
+        <div class="seg" role="group" aria-label="Modo de reloj"><button type="button" id="clk-manual" aria-pressed="true">Manual</button><button type="button" id="clk-auto" aria-pressed="false">Automático</button></div>
+        <div class="auto-row" id="auto-row">
+          <label for="clk-speed">Velocidad</label><input type="range" id="clk-speed" min="0.5" max="4" step="0.5" value="1"><output id="clk-speed-out" for="clk-speed">1 Hz</output>
+          <button type="button" id="clk-pause" aria-pressed="false">Pausa</button>
+        </div>
+      </div>
+      <div class="group">
+        <div class="group-label">Escena</div>
+        <div class="seg" role="group" aria-label="Iluminación"><button type="button" id="day" aria-pressed="true">☀ Día</button><button type="button" id="night" aria-pressed="false">☾ Noche</button></div>
+        <div class="seg cams" role="group" aria-label="Cámara"><button type="button" data-cam="perspectiva" aria-pressed="true">Perspectiva</button><button type="button" data-cam="planta" aria-pressed="false">Planta</button><button type="button" data-cam="caseta" aria-pressed="false">Caseta</button><button type="button" data-cam="totem" aria-pressed="false">Tótem</button></div>
+        <label class="switch"><input type="checkbox" id="cinematic"><span>Cámara cinematográfica: sigue al auto</span></label>
+      </div>
+      <p class="feedback" id="feedback" role="status" aria-live="polite">Listo. Pulsa ENTRADA (E) y luego CLK (C).</p>
+    </div>
+    <button type="button" class="panel-pill" id="panel-pill" hidden aria-controls="panel-body" aria-label="Desplegar panel de control (tecla P)">◂ Panel · Aforo <b id="pill-q">0</b>/9</button>
+  </aside>
+
+  <div class="demo" id="demo" role="region" aria-label="Demo guiada" hidden>
+    <div class="demo-steps" id="demo-steps" aria-hidden="true"></div>
+    <div class="demo-main">
+      <div class="demo-text">
+        <p class="demo-kicker" id="demo-kicker">Paso 1 de 10</p>
+        <h3 id="demo-title">Reinicio</h3>
+        <p id="demo-body" aria-live="polite"></p>
+      </div>
+      <div class="demo-ctrl">
+        <button type="button" id="demo-prev" aria-label="Paso anterior (tecla A)">◀ Anterior</button>
+        <button type="button" id="demo-play" aria-label="Pausar demo (Espacio)">❚❚ Pausa</button>
+        <button type="button" id="demo-next" class="primary" aria-label="Paso siguiente (tecla N)">Siguiente ▶</button>
+        <button type="button" id="demo-exit" aria-label="Salir de la demo (Esc)">Salir ✕</button>
+      </div>
+    </div>
+    <div class="demo-dwell"><i id="demo-dwell"></i></div>
+  </div>
 </main>
-<footer><span>Aforo9 · UNICA / FIS</span><span>VII ciclo · Sección B · Ica, diciembre de 2026</span><span>Sin red. Sin sensores. Con lógica.</span></footer>
-<noscript>Activa JavaScript para ejecutar el modelo y la escena 3D.</noscript>
+
+<aside id="trace" class="drawer" aria-labelledby="trace-title" hidden>
+  <div class="drawer-head"><h2 id="trace-title">Traza de eventos</h2><button type="button" id="download">Exportar CSV</button><button type="button" id="trace-close" class="icon" aria-label="Cerrar traza (Esc)">✕</button></div>
+  <p class="note">Cada flanco de subida y cada RESET. Se conservan las últimas 100 operaciones de la sesión.</p>
+  <div class="table-scroll"><table class="trace-table"><thead><tr><th>Paso</th><th>Acción</th><th>Q antes → después</th><th>LE / LS</th><th>Resultado</th></tr></thead><tbody id="trace-body"></tbody></table>
+  <p id="trace-empty" class="note">Aún no hay flancos registrados. La captura por sí sola no cambia el conteo.</p></div>
+</aside>
+
+<div class="modal" id="help" role="dialog" aria-modal="true" aria-labelledby="help-title" hidden>
+  <div class="modal-card">
+    <div class="drawer-head"><h2 id="help-title">Atajos y ayuda</h2><button type="button" id="help-close" class="icon" aria-label="Cerrar ayuda (Esc)">✕</button></div>
+    <div class="help-grid">
+      <dl class="keys">
+        <div><dt><kbd>E</kbd></dt><dd>Pulso de ENTRADA</dd></div>
+        <div><dt><kbd>S</kbd></dt><dd>Pulso de SALIDA</dd></div>
+        <div><dt><kbd>C</kbd></dt><dd>Ciclo de reloj (CLK ↑↓)</dd></div>
+        <div><dt><kbd>R</kbd></dt><dd>RESET asíncrono</dd></div>
+        <div><dt><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></dt><dd>Vistas 3D · Circuito · Cronograma</dd></div>
+        <div><dt><kbd>F</kbd></dt><dd>Pantalla completa</dd></div>
+        <div><dt><kbd>Espacio</kbd></dt><dd>Pausa / continúa la demo (o el reloj automático)</dd></div>
+        <div><dt><kbd>N</kbd> <kbd>A</kbd></dt><dd>Demo: paso siguiente / anterior</dd></div>
+        <div><dt><kbd>L</kbd></dt><dd>Día / noche</dd></div>
+        <div><dt><kbd>P</kbd></dt><dd>Plegar o desplegar el panel</dd></div>
+        <div><dt><kbd>T</kbd></dt><dd>Traza de eventos</dd></div>
+        <div><dt><kbd>?</kbd> <kbd>Esc</kbd></dt><dd>Esta ayuda · cerrar</dd></div>
+      </dl>
+      <div class="scope">
+        <h3>Cómo funciona</h3>
+        <p>ENTRADA y SALIDA son <strong>pulsos</strong>: el bloque captura (latch SR) los guarda en LE/LS mientras CLK = 0. Sólo el <strong>flanco de subida</strong> de CLK cambia el conteo Q3..Q0 y consume las solicitudes.</p>
+        <p>LE = LS = 1 → CONFLICTO (no cuenta). Entrada en 9 o salida en 0 → RECHAZO. Ambos indicadores se conservan hasta el siguiente flanco o RESET.</p>
+        <h3>Alcance honesto</h3>
+        <p>Simulación lógica en el navegador; <strong>no hay conexión en vivo con Logisim</strong>, ni sensores, ni antirrebote. Los autos, la barrera y los pulsos de los cables son representación didáctica del aforo; el valor lógico cambia en el flanco.</p>
+        <p id="help-source" class="muted"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+</div>
+<noscript>Activa JavaScript para ejecutar la simulación y la escena 3D.</noscript>
 </body></html>

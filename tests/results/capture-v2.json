@@ -1,0 +1,31 @@
+{
+  "files": [
+    "tests/screenshots/v2/3d-dia-1920x1080.png",
+    "tests/screenshots/v2/3d-noche-movimiento-1920x1080.png",
+    "tests/screenshots/v2/camara-cinematografica-1920x1080.png",
+    "tests/screenshots/v2/demo-subtitulo-1920x1080.png",
+    "tests/screenshots/v2/cronograma-1920x1080.png",
+    "tests/screenshots/v2/circuito-1920x1080.png",
+    "tests/screenshots/v2/panel-plegado-1920x1080.png",
+    "tests/screenshots/v2/tooltip-3d-1920x1080.png",
+    "tests/screenshots/v2/ayuda-1920x1080.png",
+    "tests/screenshots/v2/3d-dia-1366x768.png",
+    "tests/screenshots/v2/3d-noche-movimiento-1366x768.png",
+    "tests/screenshots/v2/camara-cinematografica-1366x768.png",
+    "tests/screenshots/v2/demo-subtitulo-1366x768.png",
+    "tests/screenshots/v2/cronograma-1366x768.png",
+    "tests/screenshots/v2/circuito-1366x768.png",
+    "tests/screenshots/v2/panel-plegado-1366x768.png",
+    "tests/screenshots/v2/tooltip-3d-1366x768.png",
+    "tests/screenshots/v2/ayuda-1366x768.png",
+    "tests/screenshots/v2/3d-dia-390x844.png",
+    "tests/screenshots/v2/3d-noche-movimiento-390x844.png",
+    "tests/screenshots/v2/demo-subtitulo-390x844.png",
+    "tests/screenshots/v2/cronograma-390x844.png",
+    "tests/screenshots/v2/circuito-390x844.png",
+    "tests/screenshots/v2/panel-plegado-390x844.png",
+    "tests/screenshots/v2/ayuda-390x844.png"
+  ],
+  "errors": [],
+  "network": []
+}

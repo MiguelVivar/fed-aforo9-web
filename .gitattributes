@@ -4,3 +4,4 @@ assets/app.js -whitespace linguist-generated=true
 *.js text eol=lf
 *.mjs text eol=lf
 *.json text eol=lf
+*.circ -text

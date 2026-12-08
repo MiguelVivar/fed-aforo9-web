@@ -7,7 +7,8 @@
     "build": "node build.mjs",
     "test": "node --test tests/model.test.mjs",
     "test:browser": "node tests/browser.mjs",
-    "test:motion": "node tests/motion.mjs"
+    "test:motion": "node tests/motion.mjs",
+    "capture": "node tests/capture.mjs"
   },
   "dependencies": {
     "three": "0.187.0"

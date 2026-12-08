@@ -1,0 +1,8 @@
+# Latch SR con NOR: poner a 0, retener, poner a 1, retener, poner a 0
+S R Q nQ <set> <seq>
+0 1 0 1 1 1
+0 0 0 1 1 2
+1 0 1 0 1 3
+0 0 1 0 1 4
+0 1 0 1 1 5
+0 0 0 1 1 6

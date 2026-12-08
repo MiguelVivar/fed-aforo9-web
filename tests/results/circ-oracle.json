@@ -1,0 +1,349 @@
+{
+  "casos": 160,
+  "iguales": 160,
+  "sensibilidad": {
+    "mutacion": "primera AND de control → OR",
+    "casosDistintos": 20
+  },
+  "distintos": [],
+  "muestra": [
+    {
+      "q": 0,
+      "solicitud": "E",
+      "paso": "estado",
+      "motor": {
+        "q": 0,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 1,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abcdef"
+      },
+      "oraculo": {
+        "q": 0,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 1,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abcdef"
+      },
+      "igual": true
+    },
+    {
+      "q": 0,
+      "solicitud": "ninguna",
+      "paso": "solicitud",
+      "motor": {
+        "q": 0,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 1,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abcdef"
+      },
+      "oraculo": {
+        "q": 0,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 1,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abcdef"
+      },
+      "igual": true
+    },
+    {
+      "q": 1,
+      "solicitud": "ES",
+      "paso": "flanco",
+      "motor": {
+        "q": 1,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 0,
+        "CONF": 1,
+        "RECH": 0,
+        "seg": "bc"
+      },
+      "oraculo": {
+        "q": 1,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 0,
+        "CONF": 1,
+        "RECH": 0,
+        "seg": "bc"
+      },
+      "igual": true
+    },
+    {
+      "q": 2,
+      "solicitud": "S",
+      "paso": "reset",
+      "motor": {
+        "q": 0,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 1,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abcdef"
+      },
+      "oraculo": {
+        "q": 0,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 1,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abcdef"
+      },
+      "igual": true
+    },
+    {
+      "q": 3,
+      "solicitud": "S",
+      "paso": "estado",
+      "motor": {
+        "q": 3,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 0,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abcdg"
+      },
+      "oraculo": {
+        "q": 3,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 0,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abcdg"
+      },
+      "igual": true
+    },
+    {
+      "q": 4,
+      "solicitud": "E",
+      "paso": "solicitud",
+      "motor": {
+        "q": 4,
+        "LE": 1,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 0,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "bcfg"
+      },
+      "oraculo": {
+        "q": 4,
+        "LE": 1,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 0,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "bcfg"
+      },
+      "igual": true
+    },
+    {
+      "q": 4,
+      "solicitud": "ninguna",
+      "paso": "flanco",
+      "motor": {
+        "q": 4,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 0,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "bcfg"
+      },
+      "oraculo": {
+        "q": 4,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 0,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "bcfg"
+      },
+      "igual": true
+    },
+    {
+      "q": 5,
+      "solicitud": "ES",
+      "paso": "reset",
+      "motor": {
+        "q": 0,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 1,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abcdef"
+      },
+      "oraculo": {
+        "q": 0,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 1,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abcdef"
+      },
+      "igual": true
+    },
+    {
+      "q": 6,
+      "solicitud": "ES",
+      "paso": "estado",
+      "motor": {
+        "q": 6,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 0,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "acdefg"
+      },
+      "oraculo": {
+        "q": 6,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 0,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "acdefg"
+      },
+      "igual": true
+    },
+    {
+      "q": 7,
+      "solicitud": "S",
+      "paso": "solicitud",
+      "motor": {
+        "q": 7,
+        "LE": 0,
+        "LS": 1,
+        "LLENO": 0,
+        "VACIO": 0,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abc"
+      },
+      "oraculo": {
+        "q": 7,
+        "LE": 0,
+        "LS": 1,
+        "LLENO": 0,
+        "VACIO": 0,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abc"
+      },
+      "igual": true
+    },
+    {
+      "q": 8,
+      "solicitud": "E",
+      "paso": "flanco",
+      "motor": {
+        "q": 9,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 1,
+        "VACIO": 0,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abcdfg"
+      },
+      "oraculo": {
+        "q": 9,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 1,
+        "VACIO": 0,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abcdfg"
+      },
+      "igual": true
+    },
+    {
+      "q": 8,
+      "solicitud": "ninguna",
+      "paso": "reset",
+      "motor": {
+        "q": 0,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 1,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abcdef"
+      },
+      "oraculo": {
+        "q": 0,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 0,
+        "VACIO": 1,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abcdef"
+      },
+      "igual": true
+    },
+    {
+      "q": 9,
+      "solicitud": "ninguna",
+      "paso": "estado",
+      "motor": {
+        "q": 9,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 1,
+        "VACIO": 0,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abcdfg"
+      },
+      "oraculo": {
+        "q": 9,
+        "LE": 0,
+        "LS": 0,
+        "LLENO": 1,
+        "VACIO": 0,
+        "CONF": 0,
+        "RECH": 0,
+        "seg": "abcdfg"
+      },
+      "igual": true
+    }
+  ]
+}

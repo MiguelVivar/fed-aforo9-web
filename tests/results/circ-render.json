@@ -1,0 +1,260 @@
+{
+  "circuitos": {
+    "main": {
+      "ok": true,
+      "dom": {
+        "wires": 105,
+        "nil": 0,
+        "subs": 6,
+        "texts": 9
+      },
+      "esperado": {
+        "wires": 105,
+        "subs": 6,
+        "texts": 9
+      },
+      "errores": [],
+      "captura": "circ-main.png"
+    },
+    "captura": {
+      "ok": true,
+      "dom": {
+        "wires": 22,
+        "nil": 0,
+        "subs": 2,
+        "texts": 5
+      },
+      "esperado": {
+        "wires": 22,
+        "subs": 2,
+        "texts": 5
+      },
+      "errores": [],
+      "captura": "circ-captura.png"
+    },
+    "latch_SR": {
+      "ok": true,
+      "dom": {
+        "wires": 14,
+        "nil": 0,
+        "subs": 0,
+        "texts": 3
+      },
+      "esperado": {
+        "wires": 14,
+        "subs": 0,
+        "texts": 3
+      },
+      "errores": [],
+      "captura": "circ-latch_SR.png"
+    },
+    "control": {
+      "ok": true,
+      "dom": {
+        "wires": 46,
+        "nil": 0,
+        "subs": 0,
+        "texts": 5
+      },
+      "esperado": {
+        "wires": 46,
+        "subs": 0,
+        "texts": 5
+      },
+      "errores": [],
+      "captura": "circ-control.png"
+    },
+    "estado": {
+      "ok": true,
+      "dom": {
+        "wires": 18,
+        "nil": 0,
+        "subs": 0,
+        "texts": 3
+      },
+      "esperado": {
+        "wires": 18,
+        "subs": 0,
+        "texts": 3
+      },
+      "errores": [],
+      "captura": "circ-estado.png"
+    },
+    "contador_JK": {
+      "ok": true,
+      "dom": {
+        "wires": 54,
+        "nil": 0,
+        "subs": 1,
+        "texts": 5
+      },
+      "esperado": {
+        "wires": 54,
+        "subs": 1,
+        "texts": 5
+      },
+      "errores": [],
+      "captura": "circ-contador_JK.png"
+    },
+    "logica_JK": {
+      "ok": true,
+      "dom": {
+        "wires": 151,
+        "nil": 0,
+        "subs": 0,
+        "texts": 7
+      },
+      "esperado": {
+        "wires": 151,
+        "subs": 0,
+        "texts": 7
+      },
+      "errores": [],
+      "captura": "circ-logica_JK.png"
+    },
+    "eventos": {
+      "ok": true,
+      "dom": {
+        "wires": 24,
+        "nil": 0,
+        "subs": 0,
+        "texts": 4
+      },
+      "esperado": {
+        "wires": 24,
+        "subs": 0,
+        "texts": 4
+      },
+      "errores": [],
+      "captura": "circ-eventos.png"
+    },
+    "bcd_7seg": {
+      "ok": true,
+      "dom": {
+        "wires": 112,
+        "nil": 0,
+        "subs": 0,
+        "texts": 9
+      },
+      "esperado": {
+        "wires": 112,
+        "subs": 0,
+        "texts": 9
+      },
+      "errores": [],
+      "captura": "circ-bcd_7seg.png"
+    },
+    "contraste_bcd": {
+      "ok": true,
+      "dom": {
+        "wires": 39,
+        "nil": 0,
+        "subs": 1,
+        "texts": 3
+      },
+      "esperado": {
+        "wires": 39,
+        "subs": 1,
+        "texts": 3
+      },
+      "errores": [],
+      "captura": "circ-contraste_bcd.png"
+    }
+  },
+  "interaccion": {
+    "poke": {
+      "ev": [
+        [
+          "poke",
+          "ENTRADA"
+        ]
+      ],
+      "LE": 1,
+      "entrada": 1
+    },
+    "enter": [
+      [
+        "enter",
+        [
+          "captura"
+        ]
+      ]
+    ],
+    "hover": [
+      "hover",
+      {
+        "kind": "sub",
+        "label": "captura",
+        "circuit": "captura",
+        "instancePath": [
+          "captura"
+        ],
+        "value": null
+      }
+    ],
+    "zoom": {
+      "antes": 0.7350348027842227,
+      "despues": 1.339320733094462
+    },
+    "errores": [],
+    "ok": true
+  },
+  "conflicto": {
+    "ok": true,
+    "valores": {
+      "Q3": {
+        "valor": 0,
+        "grupo": 2
+      },
+      "Q2": {
+        "valor": 1,
+        "grupo": 3
+      },
+      "Q1": {
+        "valor": 0,
+        "grupo": 4
+      },
+      "Q0": {
+        "valor": 1,
+        "grupo": 5
+      },
+      "CONFLICTO": {
+        "valor": 1,
+        "grupo": 8
+      },
+      "RECHAZO": {
+        "valor": 0,
+        "grupo": 9
+      },
+      "LLENO": {
+        "valor": 0,
+        "grupo": 6
+      },
+      "VACIO": {
+        "valor": 0,
+        "grupo": 7
+      }
+    },
+    "trazos": {
+      "Q3": "#006400",
+      "Q2": "#00d200",
+      "Q1": "#006400",
+      "Q0": "#00d200",
+      "CONFLICTO": "#00d200",
+      "RECHAZO": "#006400"
+    },
+    "esperado": {
+      "Q3": "#006400",
+      "Q2": "#00d200",
+      "Q1": "#006400",
+      "Q0": "#00d200",
+      "CONFLICTO": "#00d200",
+      "RECHAZO": "#006400"
+    },
+    "captura": "circ-main-conflicto.png",
+    "errores": []
+  },
+  "ok": true,
+  "fallos": [],
+  "navegador": "Microsoft Edge headless (playwright-core)"
+}
