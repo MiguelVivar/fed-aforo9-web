@@ -1,0 +1,126 @@
+{
+  "nota": "Mutaciones aplicadas sólo en memoria sobre el texto XML; el archivo no se modifica.",
+  "mutaciones": [
+    {
+      "id": "and-por-or-control",
+      "descripcion": "Primera AND de control cambiada por OR",
+      "circuito": "control",
+      "patron": "<comp lib=\"1\" loc=\"(540,140)\" name=\"AND Gate\"/>",
+      "aplicada": true,
+      "fallos": 58,
+      "porArchivo": {
+        "latch_SR": 0,
+        "control": 6,
+        "estado": 0,
+        "bcd_7seg": 0,
+        "logica_JK": 0,
+        "contraste_bcd": 0,
+        "main": 52
+      },
+      "ejemplo": {
+        "row": 1,
+        "set": 0,
+        "seq": 0,
+        "bad": [
+          {
+            "column": "UP",
+            "expected": 0,
+            "got": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "borrar-cable-main",
+      "descripcion": "Borrado el cable ENTRADA → captura en main",
+      "circuito": "main",
+      "patron": "<wire from=\"(200,200)\" to=\"(360,200)\"/>",
+      "aplicada": true,
+      "fallos": 1402,
+      "porArchivo": {
+        "latch_SR": 0,
+        "control": 0,
+        "estado": 0,
+        "bcd_7seg": 0,
+        "logica_JK": 0,
+        "contraste_bcd": 0,
+        "main": 1402
+      },
+      "ejemplo": {
+        "row": 2,
+        "set": 1,
+        "seq": 2,
+        "bad": [
+          {
+            "column": "LE",
+            "expected": 0,
+            "got": "E"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trigger-invertido-FF0",
+      "descripcion": "FF0 del contador con flanco de bajada",
+      "circuito": "contador_JK",
+      "patron": "<a name=\"label\" val=\"FF0\"/>",
+      "aplicada": true,
+      "fallos": 1220,
+      "porArchivo": {
+        "latch_SR": 0,
+        "control": 0,
+        "estado": 0,
+        "bcd_7seg": 0,
+        "logica_JK": 0,
+        "contraste_bcd": 0,
+        "main": 1220
+      },
+      "ejemplo": {
+        "row": 15,
+        "set": 3,
+        "seq": 5,
+        "bad": [
+          {
+            "column": "Q0",
+            "expected": 1,
+            "got": 0
+          },
+          {
+            "column": "VACIO",
+            "expected": 0,
+            "got": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "tunel-omitido-HAB",
+      "descripcion": "Omitido un túnel HAB en captura",
+      "circuito": "captura",
+      "patron": "<comp lib=\"0\" loc=\"(580,130)\" name=\"Tunnel\">\r\n      <a name=\"label\" val=\"HAB\"/>\r\n    </comp>",
+      "aplicada": true,
+      "fallos": 1338,
+      "porArchivo": {
+        "latch_SR": 0,
+        "control": 0,
+        "estado": 0,
+        "bcd_7seg": 0,
+        "logica_JK": 0,
+        "contraste_bcd": 0,
+        "main": 1338
+      },
+      "ejemplo": {
+        "row": 7,
+        "set": 2,
+        "seq": 3,
+        "bad": [
+          {
+            "column": "LS",
+            "expected": 1,
+            "got": "E"
+          }
+        ]
+      }
+    }
+  ]
+}

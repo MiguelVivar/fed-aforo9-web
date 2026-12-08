@@ -1,0 +1,14 @@
+# Control: 12 combinaciones válidas (LLENO = VACIO = 1 es imposible)
+LE LS LLENO VACIO UP DN CONF RECH
+0 0 0 0 0 0 0 0
+0 0 0 1 0 0 0 0
+0 0 1 0 0 0 0 0
+0 1 0 0 0 1 0 0
+0 1 0 1 0 0 0 1
+0 1 1 0 0 1 0 0
+1 0 0 0 1 0 0 0
+1 0 0 1 1 0 0 0
+1 0 1 0 0 0 0 1
+1 1 0 0 0 0 1 0
+1 1 0 1 0 0 1 0
+1 1 1 0 0 0 1 0

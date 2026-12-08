@@ -1,0 +1,95 @@
+{
+  "nota": "Puertos opcionales sin cable (nQ, S de J-K; dp de displays) se informan igual que en Logisim.",
+  "circuitos": {
+    "main": {
+      "puertosSinCable": [
+        "7-Segment Display.dp@2210,320",
+        "Hex Digit Display.dp@2200,560"
+      ],
+      "noOpcionales": 0,
+      "cablesSueltos": [],
+      "tunelesSolitarios": [],
+      "unionesEnMitad": 0
+    },
+    "captura": {
+      "puertosSinCable": [
+        "latch_SR(latch_LE).nQ@980,160",
+        "latch_SR(latch_LS).nQ@980,320"
+      ],
+      "noOpcionales": 0,
+      "cablesSueltos": [],
+      "tunelesSolitarios": [],
+      "unionesEnMitad": 0
+    },
+    "latch_SR": {
+      "puertosSinCable": [],
+      "noOpcionales": 0,
+      "cablesSueltos": [],
+      "tunelesSolitarios": [],
+      "unionesEnMitad": 0
+    },
+    "control": {
+      "puertosSinCable": [],
+      "noOpcionales": 0,
+      "cablesSueltos": [],
+      "tunelesSolitarios": [],
+      "unionesEnMitad": 0
+    },
+    "estado": {
+      "puertosSinCable": [],
+      "noOpcionales": 0,
+      "cablesSueltos": [],
+      "tunelesSolitarios": [],
+      "unionesEnMitad": 0
+    },
+    "contador_JK": {
+      "puertosSinCable": [
+        "J-K Flip-Flop(FF3).nQ@1030,160",
+        "J-K Flip-Flop(FF3).S@1000,110",
+        "J-K Flip-Flop(FF2).nQ@1030,270",
+        "J-K Flip-Flop(FF2).S@1000,220",
+        "J-K Flip-Flop(FF1).nQ@1030,380",
+        "J-K Flip-Flop(FF1).S@1000,330",
+        "J-K Flip-Flop(FF0).nQ@1030,490",
+        "J-K Flip-Flop(FF0).S@1000,440"
+      ],
+      "noOpcionales": 0,
+      "cablesSueltos": [],
+      "tunelesSolitarios": [],
+      "unionesEnMitad": 0
+    },
+    "logica_JK": {
+      "puertosSinCable": [],
+      "noOpcionales": 0,
+      "cablesSueltos": [],
+      "tunelesSolitarios": [],
+      "unionesEnMitad": 0
+    },
+    "eventos": {
+      "puertosSinCable": [
+        "J-K Flip-Flop(FF_CONF).nQ@670,160",
+        "J-K Flip-Flop(FF_CONF).S@640,110",
+        "J-K Flip-Flop(FF_RECH).nQ@670,290",
+        "J-K Flip-Flop(FF_RECH).S@640,240"
+      ],
+      "noOpcionales": 0,
+      "cablesSueltos": [],
+      "tunelesSolitarios": [],
+      "unionesEnMitad": 0
+    },
+    "bcd_7seg": {
+      "puertosSinCable": [],
+      "noOpcionales": 0,
+      "cablesSueltos": [],
+      "tunelesSolitarios": [],
+      "unionesEnMitad": 0
+    },
+    "contraste_bcd": {
+      "puertosSinCable": [],
+      "noOpcionales": 0,
+      "cablesSueltos": [],
+      "tunelesSolitarios": [],
+      "unionesEnMitad": 0
+    }
+  }
+}

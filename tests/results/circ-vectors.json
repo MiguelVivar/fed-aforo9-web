@@ -1,0 +1,59 @@
+{
+  "circ": "circ/Control_Aforo_Estacionamiento.circ",
+  "sha256": "e3df60268e89d9dae5fa4af4088c127b8b6fc9b679f1bc98f0ebeeea11c85563",
+  "motor": "src/circ",
+  "ms": 54,
+  "files": {
+    "latch_SR": {
+      "rows": 6,
+      "pass": 6,
+      "fail": 0,
+      "expectedRows": 6,
+      "failures": []
+    },
+    "control": {
+      "rows": 12,
+      "pass": 12,
+      "fail": 0,
+      "expectedRows": 12,
+      "failures": []
+    },
+    "estado": {
+      "rows": 10,
+      "pass": 10,
+      "fail": 0,
+      "expectedRows": 10,
+      "failures": []
+    },
+    "bcd_7seg": {
+      "rows": 10,
+      "pass": 10,
+      "fail": 0,
+      "expectedRows": 10,
+      "failures": []
+    },
+    "logica_JK": {
+      "rows": 48,
+      "pass": 48,
+      "fail": 0,
+      "expectedRows": 48,
+      "failures": []
+    },
+    "contraste_bcd": {
+      "rows": 10,
+      "pass": 10,
+      "fail": 0,
+      "expectedRows": 10,
+      "failures": []
+    },
+    "main": {
+      "rows": 1466,
+      "pass": 1466,
+      "fail": 0,
+      "expectedRows": 1466,
+      "failures": []
+    }
+  },
+  "pass": 1562,
+  "fail": 0
+}
