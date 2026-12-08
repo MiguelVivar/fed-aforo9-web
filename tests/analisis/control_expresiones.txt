@@ -1,0 +1,5 @@
+Análisis nativo del circuito implementado. Sin introducir indiferencias de diseño: se conserva el comportamiento real incluso fuera del dominio funcional.
+UP = LE⋅~LS⋅~LLENO
+DN = ~LE⋅LS⋅~VACIO
+CONF = LE⋅LS
+RECH = ~LE⋅LS⋅VACIO+LE⋅~LS⋅LLENO

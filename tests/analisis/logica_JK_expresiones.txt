@@ -1,0 +1,9 @@
+Análisis nativo del circuito implementado. Sin introducir indiferencias de diseño: se conserva el comportamiento real incluso fuera del dominio funcional.
+J3 = DN⋅~Q2⋅~Q1⋅~Q0+UP⋅~Q3⋅Q2⋅Q1⋅Q0
+K3 = Q3⋅Q1+Q3⋅Q2+DN⋅~Q0+UP⋅Q0
+K1 = Q3⋅Q1+Q3⋅Q2+DN⋅~Q0+UP⋅Q0
+J2 = UP⋅~Q3⋅Q1⋅Q0+DN⋅Q3⋅~Q2⋅~Q1⋅~Q0
+K2 = Q3⋅Q1+Q3⋅Q2+DN⋅~Q1⋅~Q0+UP⋅Q1⋅Q0
+J1 = UP⋅~Q3⋅Q0+DN⋅~Q3⋅Q2⋅~Q0+DN⋅Q3⋅~Q2⋅~Q1⋅~Q0
+J0 = DN⋅~Q3+DN⋅~Q2⋅~Q1+UP⋅~Q3+UP⋅~Q2⋅~Q1
+K0 = Q3⋅Q1+Q3⋅Q2+DN+UP
