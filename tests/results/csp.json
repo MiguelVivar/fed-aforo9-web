@@ -1,7 +1,19 @@
 {
-  "url": "http://127.0.0.1:63126/",
+  "url": "http://127.0.0.1:57287/",
   "engine": "circ",
   "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'",
+  "visited": [
+    "diseño",
+    "dividida",
+    "escenario por menú",
+    "modo m en las 5 vistas",
+    "modo k en las 5 vistas",
+    "modo u en las 5 vistas",
+    "escenario por teclado + Esc",
+    "calidad baja/media/alta/auto",
+    "ayuda y preferencias",
+    "demo con presentador"
+  ],
   "errors": [],
   "passed": true
 }

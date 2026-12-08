@@ -87,6 +87,8 @@ try {
   await settle(); const five = await read(); check('ráfagas opuestas convergen sin fantasmas', five.q === 5 && parked(five.cars, 5) && five.stats.visibleCars === 5);
   check('colores originales conservados', JSON.stringify(five.cars.map(c => c.color)) === JSON.stringify(colors));
 
+  // El grupo Escena puede plegarse para caber en pantallas bajas: ábrelo por la UI.
+  if (!(await page.evaluate(() => document.getElementById('grp-scene').open))) await page.click('#grp-scene > summary');
   // Cámara cinematográfica: sigue al auto y vuelve al preset.
   await page.check('#cinematic'); await edge('entry');
   await page.waitForFunction(() => aforo9.snapshot().scene.following, {}, {timeout: 5000});
@@ -94,6 +96,26 @@ try {
   await settle(); await page.waitForFunction(() => !aforo9.snapshot().scene.following, {}, {timeout: 6000});
   check('la cámara vuelve al preset al terminar', !(await read()).stats.following && (await read()).stats.preset === 'perspectiva' && !(await page.isVisible('#follow-badge')));
   await page.uncheck('#cinematic');
+
+  // v3: en la vista Dividida (3D + Circuito) los autos se mueven igual; el renderer sigue activo.
+  await page.keyboard.press('5'); await page.waitForTimeout(300);
+  // Dividida arranca con el panel plegado: despliega los controles antes de pulsarlos.
+  if (!(await page.evaluate(() => aforo9.snapshot().panelOpen))) await page.keyboard.press('p');
+  const splitBefore = await read(); await edge('entry'); const splitStart = await read(); await page.waitForTimeout(400); const splitMid = await read();
+  const movingIdx = splitStart.q - 1;
+  check('vista Dividida: la entrada aceptada mueve el auto en el tiempo', splitStart.q === splitBefore.q + 1 && splitStart.stats.active && splitMid.cars[movingIdx].visible
+    && Math.hypot(splitStart.cars[movingIdx].position[0] - splitMid.cars[movingIdx].position[0], splitStart.cars[movingIdx].position[2] - splitMid.cars[movingIdx].position[2]) > 0.05);
+  await settle(); check('vista Dividida: termina estacionado', parked((await read()).cars, splitStart.q));
+  await edge('exit'); await settle(); await page.keyboard.press('1');
+  // v3: escenario «3 entran y 1 sale» (sólo logic.pulse/cycle/reset) deja 2 autos estacionados en sus plazas.
+  await page.keyboard.press('Shift+Digit1');
+  await page.waitForFunction(() => aforo9.snapshot().scenario.steps >= 4, {}, {timeout: 15000});
+  const scenMid = await read();
+  check('escenario: los autos se mueven durante el escenario', scenMid.stats.movingCars >= 1 || scenMid.cars.some(c => c.visible));
+  await page.waitForFunction(() => !aforo9.snapshot().scenario.active, {}, {timeout: 20000}); await settle();
+  const scenEnd = await read(); check('escenario «3 entran y 1 sale»: 2 autos en sus plazas originales', scenEnd.q === 2 && parked(scenEnd.cars, 2) && scenEnd.stats.visibleCars === 2);
+  for (let i = 0; i < 4; i++) await edge('entry');
+  await settle();
 
   await edge('exit'); await page.emulateMedia({reducedMotion: 'reduce'}); await page.waitForFunction(() => matchMedia('(prefers-reduced-motion: reduce)').matches && aforo9.snapshot().scene.movingCars === 0);
   const reduced = await read(); report.traces.reduced = reduced;

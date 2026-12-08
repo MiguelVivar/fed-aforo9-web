@@ -68,6 +68,8 @@ export function renderCircuit(svg, sim, instancePath = [], opts = {}) {
 
   const L = {
     text: mk('g', {class: 'circ-texts'}, vp),
+    // Halo del camino activo: bajo cables y componentes; invisible (opacity 0) salvo con las clases de design.css.
+    halo: mk('g', {class: 'circ-halos', 'pointer-events': 'none'}, vp),
     wires: mk('g', {class: 'circ-wires', 'stroke-linecap': 'square'}, vp),
     comps: mk('g', {class: 'circ-comps', 'font-family': FONT}, vp),
     dots: mk('g', {class: 'circ-dots', 'pointer-events': 'none'}, vp),
@@ -88,11 +90,18 @@ export function renderCircuit(svg, sim, instancePath = [], opts = {}) {
     return '';
   };
   const isBus = g => g >= 0 && an.groupWidth[g] > 1;
+  const haloByGroup = new Map(); // g → [línea de halo]
+  const subHalos = [];           // [{el, id, nets}] instancias de subcircuito y redes de todo su subárbol
 
   // ------------------------------------------------------------- cables
   circ.wires.forEach((w, i) => {
     const g = an.wireGroup[i];
     const bus = isBus(g);
+    if (g >= 0) {
+      const hl = mk('line', {x1: w.a[0], y1: w.a[1], x2: w.b[0], y2: w.b[1], 'stroke-width': 14, class: 'circ-halo-line', opacity: 0}, L.halo);
+      if (!haloByGroup.has(g)) haloByGroup.set(g, []);
+      haloByGroup.get(g).push(hl);
+    }
     const ln = mk('line', {x1: w.a[0], y1: w.a[1], x2: w.b[0], y2: w.b[1], 'stroke-width': bus ? 4 : 3, stroke: COLORS.nil}, L.wires);
     reg(g, ln);
     const h = mk('line', {x1: w.a[0], y1: w.a[1], x2: w.b[0], y2: w.b[1], 'stroke-width': 10, stroke: 'transparent', 'pointer-events': 'stroke'}, L.wires);
@@ -323,6 +332,13 @@ export function renderCircuit(svg, sim, instancePath = [], opts = {}) {
         const child = inst.children.find(ch => ch.comp === c);
         const grp = mk('g', {class: 'circ-sub', 'data-instance': child ? child.id : c.name}, L.comps);
         grp.style.cursor = 'zoom-in';
+        if (child) {
+          const hb = c.bounds, nets = new Set();
+          const walk = n => { for (const arr of n.groupNets) for (const k of arr) if (k >= 0) nets.add(k); n.children.forEach(walk); };
+          walk(child);
+          const el = mk('rect', {x: hb.x - 8, y: hb.y - 8, width: hb.w + 16, height: hb.h + 16, rx: 8, class: 'circ-sub-halo', opacity: 0, 'data-instance': child.id}, L.halo);
+          subHalos.push({el, id: child.id, nets: Int32Array.from(nets)});
+        }
         if (ap) {
           const tg = mk('g', {transform: `translate(${x - ap.anchor.x},${y - ap.anchor.y})`}, grp);
           for (const s of ap.shapes) {
@@ -349,6 +365,42 @@ export function renderCircuit(svg, sim, instancePath = [], opts = {}) {
 
   // ------------------------------------------------------------- actualización
   const lastColor = new Map();
+  // Camino activo: se compara el valor de cada red con el de la actualización anterior.
+  // Todas las propagaciones de una misma acción síncrona (p. ej. pulse = subir y bajar) forman un lote:
+  // al empezar un lote nuevo con cambios se apagan los halos anteriores y se alterna la clase (chg-a/chg-b)
+  // para reiniciar la animación CSS sin forzar reflujo.
+  const highlight = opts.highlight !== false;
+  let prevNet = null, phase = 'chg-b', batchOpen = false, lit = [], lastChange = {nets: 0, groups: [], subs: []};
+  function markChanges() {
+    const nv = sim.netVal;
+    if (!prevNet || prevNet.length !== nv.length) { prevNet = Uint8Array.from(nv); return; }
+    const changed = new Uint8Array(nv.length);
+    let n = 0;
+    for (let i = 0; i < nv.length; i++) if (nv[i] !== prevNet[i]) { changed[i] = 1; n++; }
+    prevNet.set(nv);
+    if (!n) return;
+    const groups = [], subs = [];
+    for (const g of haloByGroup.keys()) if (inst.groupNets[g].some(k => k >= 0 && changed[k])) groups.push(g);
+    for (const sh of subHalos) for (let i = 0; i < sh.nets.length; i++) if (changed[sh.nets[i]]) { subs.push(sh); break; }
+    if (!groups.length && !subs.length) return;
+    if (!batchOpen) {
+      for (const e of lit) e.classList.remove('chg-a', 'chg-b');
+      lit = [];
+      phase = phase === 'chg-a' ? 'chg-b' : 'chg-a';
+      batchOpen = true;
+      lastChange = {nets: 0, groups: [], subs: []};
+      Promise.resolve().then(() => { batchOpen = false; });
+    }
+    lastChange.nets += n;
+    for (const g of groups) {
+      if (!lastChange.groups.includes(g)) lastChange.groups.push(g);
+      for (const e of haloByGroup.get(g)) { e.classList.remove('chg-a', 'chg-b'); e.classList.add(phase); lit.push(e); }
+    }
+    for (const sh of subs) {
+      if (!lastChange.subs.includes(sh.id)) lastChange.subs.push(sh.id);
+      sh.el.classList.remove('chg-a', 'chg-b'); sh.el.classList.add(phase); lit.push(sh.el);
+    }
+  }
   function update() {
     for (const [g, els] of byGroup) {
       const s = sim.groupState(inst, g);
@@ -358,6 +410,7 @@ export function renderCircuit(svg, sim, instancePath = [], opts = {}) {
       for (const {el, prop} of els) el.setAttribute(prop, col);
     }
     for (const fn of live) fn();
+    if (highlight) markChanges();
   }
   update();
   const unsub = opts.live === false ? null : sim.onChange(update);
@@ -449,6 +502,8 @@ export function renderCircuit(svg, sim, instancePath = [], opts = {}) {
     getTransform: () => ({scale: s, tx, ty}),
     setTransform(t) { s = t.scale ?? s; tx = t.tx ?? tx; ty = t.ty ?? ty; apply(); },
     bounds: () => ({x: bx0, y: by0, w: bx1 - bx0, h: by1 - by0}),
+    /** Camino activo de la última acción: {nets, groups (redes locales con halo), subs (instancias marcadas)}. */
+    changed: () => ({nets: lastChange.nets, groups: lastChange.groups.slice(), subs: lastChange.subs.slice(), lit: lit.length}),
     onPoke(fn) { handlers.poke.add(fn); return () => handlers.poke.delete(fn); },
     onEnter(fn) { handlers.enter.add(fn); return () => handlers.enter.delete(fn); },
     onHover(fn) { handlers.hover.add(fn); return () => handlers.hover.delete(fn); },

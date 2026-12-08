@@ -1,0 +1,502 @@
+{
+  "fecha": "2026-12-08T21:44:30.827Z",
+  "tablas": {
+    "control": {
+      "filas": 16,
+      "columnas": 8,
+      "identica": true
+    },
+    "estado": {
+      "filas": 16,
+      "columnas": 6,
+      "identica": true
+    },
+    "logica_JK": {
+      "filas": 64,
+      "columnas": 14,
+      "identica": true
+    },
+    "bcd_7seg": {
+      "filas": 16,
+      "columnas": 11,
+      "identica": true
+    }
+  },
+  "kmaps": {
+    "ctl-UP": {
+      "expresion": "LE·LS'·LLENO'",
+      "grupos": 1,
+      "X": [
+        3,
+        7,
+        11,
+        15
+      ],
+      "coherente": true
+    },
+    "ctl-DN": {
+      "expresion": "LE'·LS·VACÍO'",
+      "grupos": 1,
+      "X": [
+        3,
+        7,
+        11,
+        15
+      ],
+      "coherente": true
+    },
+    "ctl-CONF": {
+      "expresion": "LE·LS",
+      "grupos": 1,
+      "X": [
+        3,
+        7,
+        11,
+        15
+      ],
+      "coherente": true
+    },
+    "ctl-RECH": {
+      "expresion": "LE·LS'·LLENO + LE'·LS·VACÍO",
+      "grupos": 2,
+      "X": [
+        3,
+        7,
+        11,
+        15
+      ],
+      "coherente": true
+    },
+    "est-LLENO": {
+      "expresion": "Q3·Q0",
+      "grupos": 1,
+      "X": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "est-VACIO": {
+      "expresion": "Q3'·Q2'·Q1'·Q0'",
+      "grupos": 1,
+      "X": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "est-INV": {
+      "expresion": "Q3·Q2 + Q3·Q1",
+      "grupos": 2,
+      "X": [],
+      "coherente": true
+    },
+    "up-J3": {
+      "expresion": "Q2·Q1·Q0",
+      "grupos": 1,
+      "X": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "up-K3": {
+      "expresion": "Q0",
+      "grupos": 1,
+      "X": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "up-J2": {
+      "expresion": "Q1·Q0",
+      "grupos": 1,
+      "X": [
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "up-K2": {
+      "expresion": "Q1·Q0",
+      "grupos": 1,
+      "X": [
+        0,
+        1,
+        2,
+        3,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "up-J1": {
+      "expresion": "Q3'·Q0",
+      "grupos": 1,
+      "X": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "up-K1": {
+      "expresion": "Q0",
+      "grupos": 1,
+      "X": [
+        0,
+        1,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "up-J0": {
+      "expresion": "1",
+      "grupos": 1,
+      "X": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "up-K0": {
+      "expresion": "1",
+      "grupos": 1,
+      "X": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "dn-J3": {
+      "expresion": "Q2'·Q1'·Q0'",
+      "grupos": 1,
+      "X": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "dn-K3": {
+      "expresion": "Q0'",
+      "grupos": 1,
+      "X": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "dn-J2": {
+      "expresion": "Q3·Q0'",
+      "grupos": 1,
+      "X": [
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "dn-K2": {
+      "expresion": "Q1'·Q0'",
+      "grupos": 1,
+      "X": [
+        0,
+        1,
+        2,
+        3,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "dn-J1": {
+      "expresion": "Q3·Q0' + Q2·Q0'",
+      "grupos": 2,
+      "X": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "dn-K1": {
+      "expresion": "Q0'",
+      "grupos": 1,
+      "X": [
+        0,
+        1,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "dn-J0": {
+      "expresion": "1",
+      "grupos": 1,
+      "X": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "dn-K0": {
+      "expresion": "1",
+      "grupos": 1,
+      "X": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "seg-a": {
+      "expresion": "Q3 + Q1 + Q2·Q0 + Q2'·Q0'",
+      "grupos": 4,
+      "X": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "seg-b": {
+      "expresion": "Q2' + Q1·Q0 + Q1'·Q0'",
+      "grupos": 3,
+      "X": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "seg-c": {
+      "expresion": "Q2 + Q1' + Q0",
+      "grupos": 3,
+      "X": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "seg-d": {
+      "expresion": "Q3 + Q2'·Q1 + Q2'·Q0' + Q1·Q0' + Q2·Q1'·Q0",
+      "grupos": 5,
+      "X": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "seg-e": {
+      "expresion": "Q2'·Q0' + Q1·Q0'",
+      "grupos": 2,
+      "X": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "seg-f": {
+      "expresion": "Q3 + Q2·Q1' + Q2·Q0' + Q1'·Q0'",
+      "grupos": 4,
+      "X": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    },
+    "seg-g": {
+      "expresion": "Q3 + Q2·Q1' + Q2'·Q1 + Q1·Q0'",
+      "grupos": 4,
+      "X": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coherente": true
+    }
+  },
+  "excitacion": {
+    "up": "0→1 1→2 2→3 3→4 4→5 5→6 6→7 7→8 8→9 9→0 10→0 11→0 12→0 13→0 14→0 15→0",
+    "dn": "0→9 1→0 2→1 3→2 4→3 5→4 6→5 7→6 8→7 9→8 10→0 11→0 12→0 13→0 14→0 15→0",
+    "none": "0→0 1→1 2→2 3→3 4→4 5→5 6→6 7→7 8→8 9→9 10→0 11→0 12→0 13→0 14→0 15→0"
+  },
+  "mutacion": {
+    "cambio": "primera AND Gate de control → OR Gate",
+    "filasDistintas": 8,
+    "detectada": true,
+    "kmapsIncoherentes": [
+      "ctl-UP",
+      "ctl-RECH"
+    ]
+  },
+  "respaldoEcuacionesIgualCSV": true,
+  "kmapsTotales": {
+    "mapas": 30,
+    "celdasComparadas": 234,
+    "celdasX": 246
+  }
+}

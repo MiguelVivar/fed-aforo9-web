@@ -1,0 +1,2493 @@
+{
+  "fecha": "2026-12-08T21:50:46.805Z",
+  "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'",
+  "presentador": "styles.css",
+  "escenario": [
+    {
+      "q": 0,
+      "LE": 0,
+      "LS": 0,
+      "UP": 0,
+      "DN": 0,
+      "CONF_REG": 0,
+      "RECH_REG": 0,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "1",
+          "esperado": 1,
+          "tabla": "0000",
+          "simPrincipal": "0000",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "none",
+          "esperado": "none",
+          "filas": 1,
+          "q": "0",
+          "tabla": "00000000",
+          "simPrincipal": "00000000",
+          "qn": "0000",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            0
+          ],
+          "ultima": [],
+          "proxima": [
+            "ret:0->0"
+          ],
+          "info": {
+            "kind": "reset",
+            "from": 0,
+            "to": 0
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "reset",
+      "esperado": "q=0, sin arista (RESET)",
+      "okEscenario": true
+    },
+    {
+      "q": 0,
+      "LE": 1,
+      "LS": 0,
+      "UP": 1,
+      "DN": 0,
+      "CONF_REG": 0,
+      "RECH_REG": 0,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "9",
+          "esperado": 9,
+          "tabla": "1000",
+          "simPrincipal": "1000",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "up",
+          "esperado": "up",
+          "filas": 1,
+          "q": "0",
+          "tabla": "00000011",
+          "simPrincipal": "00000011",
+          "qn": "0001",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            0
+          ],
+          "ultima": [],
+          "proxima": [
+            "up:0->1"
+          ],
+          "info": {
+            "kind": "reset",
+            "from": 0,
+            "to": 0
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "ENTRADA (pulse 1,0)",
+      "esperado": "LE=1, próxima up 0→1",
+      "okEscenario": true
+    },
+    {
+      "q": 1,
+      "LE": 0,
+      "LS": 0,
+      "UP": 0,
+      "DN": 0,
+      "CONF_REG": 0,
+      "RECH_REG": 0,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "0",
+          "esperado": 0,
+          "tabla": "0000",
+          "simPrincipal": "0000",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "none",
+          "esperado": "none",
+          "filas": 1,
+          "q": "1",
+          "tabla": "00000000",
+          "simPrincipal": "00000000",
+          "qn": "0001",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            1
+          ],
+          "ultima": [
+            "up:0->1"
+          ],
+          "proxima": [
+            "ret:1->1"
+          ],
+          "info": {
+            "kind": "up",
+            "from": 0,
+            "to": 1,
+            "LE": 1,
+            "LS": 0
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "CLK",
+      "esperado": "q=1, última up 0→1",
+      "okEscenario": true
+    },
+    {
+      "q": 2,
+      "LE": 0,
+      "LS": 0,
+      "UP": 0,
+      "DN": 0,
+      "CONF_REG": 0,
+      "RECH_REG": 0,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "0",
+          "esperado": 0,
+          "tabla": "0000",
+          "simPrincipal": "0000",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "none",
+          "esperado": "none",
+          "filas": 1,
+          "q": "2",
+          "tabla": "00000000",
+          "simPrincipal": "00000000",
+          "qn": "0010",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "1",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "1",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            2
+          ],
+          "ultima": [
+            "up:1->2"
+          ],
+          "proxima": [
+            "ret:2->2"
+          ],
+          "info": {
+            "kind": "up",
+            "from": 1,
+            "to": 2,
+            "LE": 1,
+            "LS": 0
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "ENTRADA+CLK",
+      "esperado": "q=2, última up 1→2",
+      "okEscenario": true
+    },
+    {
+      "q": 2,
+      "LE": 0,
+      "LS": 1,
+      "UP": 0,
+      "DN": 1,
+      "CONF_REG": 0,
+      "RECH_REG": 0,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "4",
+          "esperado": 4,
+          "tabla": "0100",
+          "simPrincipal": "0100",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "dn",
+          "esperado": "dn",
+          "filas": 1,
+          "q": "2",
+          "tabla": "01000111",
+          "simPrincipal": "01000111",
+          "qn": "0001",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "4",
+              "esperado": 4,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "4",
+              "esperado": 4,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "4",
+              "esperado": 4,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "1",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            2
+          ],
+          "ultima": [
+            "up:1->2"
+          ],
+          "proxima": [
+            "dn:2->1"
+          ],
+          "info": {
+            "kind": "up",
+            "from": 1,
+            "to": 2,
+            "LE": 1,
+            "LS": 0
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "SALIDA",
+      "esperado": "LS=1, DN=1, próxima dn 2→1",
+      "okEscenario": true
+    },
+    {
+      "q": 1,
+      "LE": 0,
+      "LS": 0,
+      "UP": 0,
+      "DN": 0,
+      "CONF_REG": 0,
+      "RECH_REG": 0,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "0",
+          "esperado": 0,
+          "tabla": "0000",
+          "simPrincipal": "0000",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "none",
+          "esperado": "none",
+          "filas": 1,
+          "q": "1",
+          "tabla": "00000000",
+          "simPrincipal": "00000000",
+          "qn": "0001",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            1
+          ],
+          "ultima": [
+            "dn:2->1"
+          ],
+          "proxima": [
+            "ret:1->1"
+          ],
+          "info": {
+            "kind": "dn",
+            "from": 2,
+            "to": 1,
+            "LE": 0,
+            "LS": 1
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "CLK",
+      "esperado": "q=1, última dn 2→1",
+      "okEscenario": true
+    },
+    {
+      "q": 1,
+      "LE": 1,
+      "LS": 1,
+      "UP": 0,
+      "DN": 0,
+      "CONF_REG": 0,
+      "RECH_REG": 0,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "12",
+          "esperado": 12,
+          "tabla": "0010",
+          "simPrincipal": "0010",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "none",
+          "esperado": "none",
+          "filas": 1,
+          "q": "1",
+          "tabla": "00000000",
+          "simPrincipal": "00000000",
+          "qn": "0001",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "12",
+              "esperado": 12,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "12",
+              "esperado": 12,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "12",
+              "esperado": 12,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            1
+          ],
+          "ultima": [
+            "dn:2->1"
+          ],
+          "proxima": [
+            "ret:1->1"
+          ],
+          "info": {
+            "kind": "dn",
+            "from": 2,
+            "to": 1,
+            "LE": 0,
+            "LS": 1
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "ENTRADA y SALIDA",
+      "esperado": "LE=LS=1, próxima bucle 1 (CONFLICTO)",
+      "okEscenario": true
+    },
+    {
+      "q": 1,
+      "LE": 0,
+      "LS": 0,
+      "UP": 0,
+      "DN": 0,
+      "CONF_REG": 1,
+      "RECH_REG": 0,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "0",
+          "esperado": 0,
+          "tabla": "0000",
+          "simPrincipal": "0000",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "none",
+          "esperado": "none",
+          "filas": 1,
+          "q": "1",
+          "tabla": "00000000",
+          "simPrincipal": "00000000",
+          "qn": "0001",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            1
+          ],
+          "ultima": [
+            "ret:1->1:conf"
+          ],
+          "proxima": [],
+          "info": {
+            "kind": "conf",
+            "from": 1,
+            "to": 1,
+            "LE": 1,
+            "LS": 1
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "CLK (conflicto)",
+      "esperado": "q=1, CONFLICTO=1, bucle 1 marcado conf",
+      "okEscenario": true
+    },
+    {
+      "q": 0,
+      "LE": 0,
+      "LS": 0,
+      "UP": 0,
+      "DN": 0,
+      "CONF_REG": 0,
+      "RECH_REG": 0,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "1",
+          "esperado": 1,
+          "tabla": "0000",
+          "simPrincipal": "0000",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "none",
+          "esperado": "none",
+          "filas": 1,
+          "q": "0",
+          "tabla": "00000000",
+          "simPrincipal": "00000000",
+          "qn": "0000",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            0
+          ],
+          "ultima": [
+            "dn:1->0"
+          ],
+          "proxima": [
+            "ret:0->0"
+          ],
+          "info": {
+            "kind": "dn",
+            "from": 1,
+            "to": 0,
+            "LE": 0,
+            "LS": 1
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "SALIDA+CLK",
+      "esperado": "q=0, última dn 1→0",
+      "okEscenario": true
+    },
+    {
+      "q": 0,
+      "LE": 0,
+      "LS": 1,
+      "UP": 0,
+      "DN": 0,
+      "CONF_REG": 0,
+      "RECH_REG": 0,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "5",
+          "esperado": 5,
+          "tabla": "0001",
+          "simPrincipal": "0001",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "none",
+          "esperado": "none",
+          "filas": 1,
+          "q": "0",
+          "tabla": "00000000",
+          "simPrincipal": "00000000",
+          "qn": "0000",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "5",
+              "esperado": 5,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "5",
+              "esperado": 5,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "5",
+              "esperado": 5,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            0
+          ],
+          "ultima": [
+            "dn:1->0"
+          ],
+          "proxima": [
+            "rech:0->0"
+          ],
+          "info": {
+            "kind": "dn",
+            "from": 1,
+            "to": 0,
+            "LE": 0,
+            "LS": 1
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "SALIDA en 0",
+      "esperado": "próxima RECHAZO en 0",
+      "okEscenario": true
+    },
+    {
+      "q": 0,
+      "LE": 0,
+      "LS": 0,
+      "UP": 0,
+      "DN": 0,
+      "CONF_REG": 0,
+      "RECH_REG": 1,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "1",
+          "esperado": 1,
+          "tabla": "0000",
+          "simPrincipal": "0000",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "none",
+          "esperado": "none",
+          "filas": 1,
+          "q": "0",
+          "tabla": "00000000",
+          "simPrincipal": "00000000",
+          "qn": "0000",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            0
+          ],
+          "ultima": [
+            "rech:0->0"
+          ],
+          "proxima": [
+            "ret:0->0"
+          ],
+          "info": {
+            "kind": "rech",
+            "from": 0,
+            "to": 0,
+            "LE": 0,
+            "LS": 1
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "CLK (rechazo en 0)",
+      "esperado": "q=0, RECHAZO=1, bucle rech-0",
+      "okEscenario": true
+    },
+    {
+      "q": 9,
+      "LE": 0,
+      "LS": 0,
+      "UP": 0,
+      "DN": 0,
+      "CONF_REG": 0,
+      "RECH_REG": 0,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "2",
+          "esperado": 2,
+          "tabla": "0000",
+          "simPrincipal": "0000",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "none",
+          "esperado": "none",
+          "filas": 1,
+          "q": "9",
+          "tabla": "00000000",
+          "simPrincipal": "00000000",
+          "qn": "1001",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            9
+          ],
+          "ultima": [
+            "up:8->9"
+          ],
+          "proxima": [
+            "ret:9->9"
+          ],
+          "info": {
+            "kind": "up",
+            "from": 8,
+            "to": 9,
+            "LE": 1,
+            "LS": 0
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "9×(ENTRADA+CLK)",
+      "esperado": "q=9, última up 8→9",
+      "okEscenario": true
+    },
+    {
+      "q": 9,
+      "LE": 1,
+      "LS": 0,
+      "UP": 0,
+      "DN": 0,
+      "CONF_REG": 0,
+      "RECH_REG": 0,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "10",
+          "esperado": 10,
+          "tabla": "0001",
+          "simPrincipal": "0001",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "none",
+          "esperado": "none",
+          "filas": 1,
+          "q": "9",
+          "tabla": "00000000",
+          "simPrincipal": "00000000",
+          "qn": "1001",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "10",
+              "esperado": 10,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "10",
+              "esperado": 10,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "10",
+              "esperado": 10,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            9
+          ],
+          "ultima": [
+            "up:8->9"
+          ],
+          "proxima": [
+            "rech:9->9"
+          ],
+          "info": {
+            "kind": "up",
+            "from": 8,
+            "to": 9,
+            "LE": 1,
+            "LS": 0
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "ENTRADA en 9",
+      "esperado": "UP=0, próxima RECHAZO en 9",
+      "okEscenario": true
+    },
+    {
+      "q": 9,
+      "LE": 0,
+      "LS": 0,
+      "UP": 0,
+      "DN": 0,
+      "CONF_REG": 0,
+      "RECH_REG": 1,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "2",
+          "esperado": 2,
+          "tabla": "0000",
+          "simPrincipal": "0000",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "none",
+          "esperado": "none",
+          "filas": 1,
+          "q": "9",
+          "tabla": "00000000",
+          "simPrincipal": "00000000",
+          "qn": "1001",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            9
+          ],
+          "ultima": [
+            "rech:9->9"
+          ],
+          "proxima": [
+            "ret:9->9"
+          ],
+          "info": {
+            "kind": "rech",
+            "from": 9,
+            "to": 9,
+            "LE": 1,
+            "LS": 0
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "CLK (rechazo en 9)",
+      "esperado": "q=9, RECHAZO=1, bucle rech-9",
+      "okEscenario": true
+    },
+    {
+      "q": 9,
+      "LE": 0,
+      "LS": 0,
+      "UP": 0,
+      "DN": 0,
+      "CONF_REG": 0,
+      "RECH_REG": 0,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "2",
+          "esperado": 2,
+          "tabla": "0000",
+          "simPrincipal": "0000",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "none",
+          "esperado": "none",
+          "filas": 1,
+          "q": "9",
+          "tabla": "00000000",
+          "simPrincipal": "00000000",
+          "qn": "1001",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "2",
+              "esperado": 2,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "9",
+              "esperado": 9,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            9
+          ],
+          "ultima": [
+            "ret:9->9"
+          ],
+          "proxima": [],
+          "info": {
+            "kind": "ret",
+            "from": 9,
+            "to": 9,
+            "LE": 0,
+            "LS": 0
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "CLK sin solicitudes",
+      "esperado": "q=9, retención",
+      "okEscenario": true
+    },
+    {
+      "q": 12,
+      "LE": 0,
+      "LS": 0,
+      "UP": 0,
+      "DN": 0,
+      "CONF_REG": 0,
+      "RECH_REG": 0,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "0",
+          "esperado": 0,
+          "tabla": "0000",
+          "simPrincipal": "0000",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "none",
+          "esperado": "none",
+          "filas": 1,
+          "q": "12",
+          "tabla": "01010101",
+          "simPrincipal": "01010101",
+          "qn": "0000",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "12",
+              "esperado": 12,
+              "valor": "X",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "12",
+              "esperado": 12,
+              "valor": "X",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "12",
+              "esperado": 12,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "12",
+              "esperado": 12,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "12",
+              "esperado": 12,
+              "valor": "X",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "12",
+              "esperado": 12,
+              "valor": "X",
+              "sim": 1,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            12
+          ],
+          "ultima": [
+            "ret:9->9"
+          ],
+          "proxima": [
+            "inv:inv->0"
+          ],
+          "info": {
+            "kind": "ret",
+            "from": 9,
+            "to": 9,
+            "LE": 0,
+            "LS": 0
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "forzar 1100 (prueba)",
+      "esperado": "q=12, nodo 12 marcado, próxima inv→0",
+      "okEscenario": true
+    },
+    {
+      "q": 0,
+      "LE": 0,
+      "LS": 0,
+      "UP": 0,
+      "DN": 0,
+      "CONF_REG": 0,
+      "RECH_REG": 0,
+      "checks": {
+        "control": {
+          "filas": 1,
+          "m": "1",
+          "esperado": 1,
+          "tabla": "0000",
+          "simPrincipal": "0000",
+          "ok": true
+        },
+        "jk": {
+          "tbody": "none",
+          "esperado": "none",
+          "filas": 1,
+          "q": "0",
+          "tabla": "00000000",
+          "simPrincipal": "00000000",
+          "qn": "0000",
+          "ok": true
+        },
+        "kmap": {
+          "mapas": [
+            {
+              "id": "ctl-UP",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-DN",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "ctl-RECH",
+              "celda": "1",
+              "esperado": 1,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-LLENO",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            },
+            {
+              "id": "est-VACIO",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "up-J0",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "dn-K1",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "X",
+              "sim": null,
+              "ok": true
+            },
+            {
+              "id": "seg-a",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "1",
+              "sim": 1,
+              "ok": true
+            },
+            {
+              "id": "seg-g",
+              "celda": "0",
+              "esperado": 0,
+              "valor": "0",
+              "sim": 0,
+              "ok": true
+            }
+          ],
+          "ok": true
+        },
+        "states": {
+          "actual": [
+            0
+          ],
+          "ultima": [
+            "inv:inv->0"
+          ],
+          "proxima": [
+            "ret:0->0"
+          ],
+          "info": {
+            "kind": "inv",
+            "from": 12,
+            "to": 0,
+            "LE": 0,
+            "LS": 0
+          },
+          "ok": true
+        }
+      },
+      "dzStyleAttrs": 0,
+      "accion": "CLK (recuperación)",
+      "esperado": "q=0 desde 12, arista inv",
+      "okEscenario": true
+    }
+  ],
+  "circuito": {
+    "animado": {
+      "reducido": false,
+      "antes": 4,
+      "inmediato": {
+        "cambios": {
+          "nets": 46,
+          "groups": [
+            10,
+            12,
+            22,
+            0,
+            5,
+            7,
+            14,
+            16,
+            17,
+            19,
+            20
+          ],
+          "subs": [
+            "contador_JK",
+            "captura",
+            "control",
+            "eventos",
+            "estado",
+            "bcd_7seg"
+          ],
+          "lit": 69
+        },
+        "halos": 42,
+        "subs": [
+          "contador_JK",
+          "eventos",
+          "estado",
+          "bcd_7seg",
+          "captura",
+          "control"
+        ],
+        "opacidad": 0.95
+      },
+      "tras1700ms": {
+        "halos": 42,
+        "opacidad": 0
+      },
+      "cicloSinSolicitud": {
+        "nets": 6,
+        "groups": [
+          0
+        ],
+        "subs": [
+          "contador_JK",
+          "eventos",
+          "captura"
+        ],
+        "lit": 14
+      },
+      "errores": []
+    },
+    "reducido": {
+      "reducido": true,
+      "antes": 4,
+      "inmediato": {
+        "cambios": {
+          "nets": 46,
+          "groups": [
+            10,
+            12,
+            22,
+            0,
+            5,
+            7,
+            14,
+            16,
+            17,
+            19,
+            20
+          ],
+          "subs": [
+            "contador_JK",
+            "captura",
+            "control",
+            "eventos",
+            "estado",
+            "bcd_7seg"
+          ],
+          "lit": 69
+        },
+        "halos": 42,
+        "subs": [
+          "contador_JK",
+          "eventos",
+          "estado",
+          "bcd_7seg",
+          "captura",
+          "control"
+        ],
+        "opacidad": 0.7
+      },
+      "tras1700ms": {
+        "halos": 42,
+        "opacidad": 0.7
+      },
+      "cicloSinSolicitud": {
+        "nets": 6,
+        "groups": [
+          0
+        ],
+        "subs": [
+          "contador_JK",
+          "eventos",
+          "captura"
+        ],
+        "lit": 14
+      },
+      "errores": []
+    }
+  },
+  "legibilidad": {
+    "design-1920x1080-control.png": {
+      "minPx": 15.7,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1920x1080-jk.png": {
+      "minPx": 15.7,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1920x1080-kmap-seg-d.png": {
+      "minPx": 15.7,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1920x1080-kmap-dn-J1.png": {
+      "minPx": 15.7,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1920x1080-states.png": {
+      "minPx": 15.7,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1920x1080-presenter-control.png": {
+      "minPx": 19.6,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1920x1080-presenter-jk.png": {
+      "minPx": 19.6,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1920x1080-presenter-kmap-seg-d.png": {
+      "minPx": 19.6,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1920x1080-presenter-states.png": {
+      "minPx": 19.6,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1920x1080-contrast-control.png": {
+      "minPx": 15.7,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1920x1080-contrast-jk.png": {
+      "minPx": 15.7,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1920x1080-contrast-kmap-seg-d.png": {
+      "minPx": 15.7,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1920x1080-contrast-states.png": {
+      "minPx": 15.7,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1366x768-control.png": {
+      "minPx": 14,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1366x768-jk.png": {
+      "minPx": 14,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1366x768-kmap-seg-d.png": {
+      "minPx": 14,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1366x768-kmap-dn-J1.png": {
+      "minPx": 14,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1366x768-states.png": {
+      "minPx": 14,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1366x768-presenter-control.png": {
+      "minPx": 17,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1366x768-presenter-jk.png": {
+      "minPx": 17,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1366x768-presenter-kmap-seg-d.png": {
+      "minPx": 15.9,
+      "donde": "km-m «0»",
+      "desbordePagina": false
+    },
+    "design-1366x768-presenter-states.png": {
+      "minPx": 14.2,
+      "donde": "st-bin «0000»",
+      "desbordePagina": false
+    },
+    "design-1366x768-contrast-control.png": {
+      "minPx": 14,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1366x768-contrast-jk.png": {
+      "minPx": 14,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1366x768-contrast-kmap-seg-d.png": {
+      "minPx": 14,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    },
+    "design-1366x768-contrast-states.png": {
+      "minPx": 14,
+      "donde": "dz-live «en vivo»",
+      "desbordePagina": false
+    }
+  },
+  "capturas": [
+    "design-1920x1080-control.png",
+    "design-1920x1080-jk.png",
+    "design-1920x1080-kmap-seg-d.png",
+    "design-1920x1080-kmap-dn-J1.png",
+    "design-1920x1080-states.png",
+    "design-1920x1080-circuito-entrada-clk.png",
+    "design-1920x1080-circuito-contador.png",
+    "design-1920x1080-presenter-control.png",
+    "design-1920x1080-presenter-jk.png",
+    "design-1920x1080-presenter-kmap-seg-d.png",
+    "design-1920x1080-presenter-states.png",
+    "design-1920x1080-contrast-control.png",
+    "design-1920x1080-contrast-jk.png",
+    "design-1920x1080-contrast-kmap-seg-d.png",
+    "design-1920x1080-contrast-states.png",
+    "design-1366x768-control.png",
+    "design-1366x768-jk.png",
+    "design-1366x768-kmap-seg-d.png",
+    "design-1366x768-kmap-dn-J1.png",
+    "design-1366x768-states.png",
+    "design-1366x768-circuito-entrada-clk.png",
+    "design-1366x768-circuito-contador.png",
+    "design-1366x768-presenter-control.png",
+    "design-1366x768-presenter-jk.png",
+    "design-1366x768-presenter-kmap-seg-d.png",
+    "design-1366x768-presenter-states.png",
+    "design-1366x768-contrast-control.png",
+    "design-1366x768-contrast-jk.png",
+    "design-1366x768-contrast-kmap-seg-d.png",
+    "design-1366x768-contrast-states.png"
+  ],
+  "errores": [],
+  "fallos": [],
+  "fuente": {
+    "source": "circ",
+    "coherente": true,
+    "mapas": 30,
+    "linea": "Tablas obtenidas simulando los subcircuitos del .circ; coinciden con el analizador de Logisim."
+  },
+  "consola": {
+    "http": []
+  },
+  "cspViolaciones": [],
+  "tooltip": {
+    "visible": true,
+    "texto": "Fila m9: LE=1 LS=0 LLENO=0 VACÍO=1Entra: sube (+1). Salidas simuladas: UP=1, DN=0, CONF=0, RECH=0."
+  },
+  "file": {
+    "source": "circ",
+    "q": 1,
+    "errores": []
+  },
+  "pasos": 17,
+  "passed": true
+}

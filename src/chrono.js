@@ -13,6 +13,14 @@ export function createChrono(canvas, {onCursor} = {}) {
   const samples = [];
   let pxPerStep = 30, start = 0, follow = true, cursor = null, dirty = true, visible = false, drag = null;
   const css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  // Colores y escala desde variables CSS: el alto contraste y el modo presentador cambian el lienzo.
+  const theme = () => ({
+    bg: css('--chrono-bg') || '#141815', fg: css('--chrono-fg') || '#e9e6cf', dim: css('--chrono-dim') || '#9aa294',
+    zero: css('--chrono-zero') || '#7d857a', grid: css('--chrono-grid') || 'rgba(233,230,207,0.12)', gridSoft: css('--chrono-grid-soft') || 'rgba(233,230,207,0.04)',
+    stripe: css('--chrono-stripe') || 'rgba(255,255,255,0.025)', rule: css('--chrono-rule') || 'rgba(233,230,207,0.08)', sep: css('--chrono-sep') || 'rgba(228,194,81,0.5)',
+    busText: css('--chrono-bus-text') || '#f4efcf', line: parseFloat(css('--chrono-line')) || 2.2, scale: parseFloat(css('--chrono-scale')) || 1,
+  });
+  const measure = canvas.getContext('2d');
 
   function record(s) {
     const row = {step: samples.length ? samples.at(-1).step + 1 : 0, t: performance.now()};
@@ -26,10 +34,14 @@ export function createChrono(canvas, {onCursor} = {}) {
   function geometry() {
     const dpr = Math.min(devicePixelRatio || 1, 2), w = canvas.clientWidth, h = canvas.clientHeight;
     if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) { canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr); }
-    const labelW = Math.max(118, Math.min(170, w * 0.11)), top = 34, bottom = 8;
+    const t = theme(), top = Math.round(34 * t.scale), bottom = 8;
     const rowH = (h - top - bottom) / CHRONO_ROWS.length;
+    const fontPx = Math.round(Math.max(13, Math.min(17 * t.scale, rowH * 0.42 * t.scale)));
+    // Columna de etiquetas medida con el texto real (CONFLICTO + valor): nunca se solapan.
+    measure.font = `700 ${fontPx}px "Segoe UI", Arial, sans-serif`;
+    const labelW = Math.ceil(Math.max(118, measure.measureText('CONFLICTO').width + fontPx * 2.4 + 22));
     const plotW = w - labelW - 14, visibleSteps = Math.max(1, Math.floor(plotW / pxPerStep));
-    return {dpr, w, h, labelW, top, rowH, plotW, visibleSteps};
+    return {dpr, w, h, labelW, top, rowH, plotW, visibleSteps, fontPx, t};
   }
   function clampStart(g) {
     const maxStart = Math.max(0, samples.length - g.visibleSteps);
@@ -41,9 +53,8 @@ export function createChrono(canvas, {onCursor} = {}) {
     const g = geometry(), ctx = canvas.getContext('2d');
     ctx.setTransform(g.dpr, 0, 0, g.dpr, 0, 0);
     const maxStart = clampStart(g);
-    const bg = css('--chrono-bg') || '#141815';
-    ctx.fillStyle = bg; ctx.fillRect(0, 0, g.w, g.h);
-    const fontPx = Math.round(Math.max(13, Math.min(17, g.rowH * 0.42)));
+    const t = g.t, fontPx = g.fontPx;
+    ctx.fillStyle = t.bg; ctx.fillRect(0, 0, g.w, g.h);
     // Rejilla de pasos
     ctx.font = `600 ${Math.max(11, fontPx - 3)}px Consolas, "Cascadia Code", monospace`;
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
@@ -51,21 +62,21 @@ export function createChrono(canvas, {onCursor} = {}) {
     for (let i = 0; i <= g.visibleSteps; i++) {
       const idx = start + i, x = g.labelW + i * pxPerStep;
       if (idx > samples.length) break;
-      ctx.strokeStyle = idx % every === 0 ? 'rgba(233,230,207,0.12)' : 'rgba(233,230,207,0.04)';
+      ctx.strokeStyle = idx % every === 0 ? t.grid : t.gridSoft;
       ctx.beginPath(); ctx.moveTo(x + 0.5, g.top - 6); ctx.lineTo(x + 0.5, g.h - 6); ctx.stroke();
-      if (idx % every === 0 && idx < samples.length) { ctx.fillStyle = '#9aa294'; ctx.fillText(String(samples[idx].step), x + pxPerStep / 2, 15); }
+      if (idx % every === 0 && idx < samples.length) { ctx.fillStyle = t.dim; ctx.fillText(String(samples[idx].step), x + pxPerStep / 2, g.top / 2 - 2); }
     }
-    ctx.textAlign = 'left'; ctx.fillStyle = '#9aa294'; ctx.fillText('paso', 10, 15);
+    ctx.textAlign = 'left'; ctx.fillStyle = t.dim; ctx.fillText('paso', 10, g.top / 2 - 2);
     const cur = cursor != null && samples[cursor] ? samples[cursor] : samples.at(-1);
     CHRONO_ROWS.forEach(([k, color, kind], r) => {
       const y0 = g.top + r * g.rowH, hi = y0 + g.rowH * 0.2, lo = y0 + g.rowH * 0.8;
-      if (r % 2 === 0) { ctx.fillStyle = 'rgba(255,255,255,0.025)'; ctx.fillRect(0, y0, g.w, g.rowH); }
-      ctx.fillStyle = '#e9e6cf'; ctx.font = `700 ${fontPx}px "Segoe UI", Arial, sans-serif`; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+      if (r % 2 === 0) { ctx.fillStyle = t.stripe; ctx.fillRect(0, y0, g.w, g.rowH); }
+      ctx.fillStyle = t.fg; ctx.font = `700 ${fontPx}px "Segoe UI", Arial, sans-serif`; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
       ctx.fillText(LABEL[k] || k, 10, y0 + g.rowH / 2);
       if (cur) {
         const v = cur[k];
         ctx.font = `700 ${fontPx}px Consolas, "Cascadia Code", monospace`; ctx.textAlign = 'right';
-        ctx.fillStyle = v === 1 || (kind === 'bus' && v != null) ? color : '#7d857a';
+        ctx.fillStyle = v === 1 || (kind === 'bus' && v != null) ? color : t.zero;
         ctx.fillText(v == null ? 'x' : String(v), g.labelW - 10, y0 + g.rowH / 2);
       }
       ctx.save(); ctx.beginPath(); ctx.rect(g.labelW, y0, g.plotW, g.rowH); ctx.clip();
@@ -78,7 +89,7 @@ export function createChrono(canvas, {onCursor} = {}) {
             const xa = g.labelW + (segStart - start) * pxPerStep + 1, xb = g.labelW + (i - start) * pxPerStep - 1, ym = (hi + lo) / 2, d = Math.min(5, (xb - xa) / 3);
             ctx.beginPath(); ctx.moveTo(xa, ym); ctx.lineTo(xa + d, hi); ctx.lineTo(xb - d, hi); ctx.lineTo(xb, ym); ctx.lineTo(xb - d, lo); ctx.lineTo(xa + d, lo); ctx.closePath();
             ctx.fillStyle = 'rgba(228,194,81,0.16)'; ctx.fill(); ctx.strokeStyle = color; ctx.lineWidth = 2; ctx.stroke();
-            if (xb - xa > fontPx * 0.9) { ctx.fillStyle = '#f4efcf'; ctx.textAlign = 'center'; ctx.font = `700 ${fontPx}px Consolas, monospace`; ctx.fillText(samples[segStart][k] == null ? 'x' : String(samples[segStart][k]), (xa + xb) / 2, ym + 1); }
+            if (xb - xa > fontPx * 0.9) { ctx.fillStyle = t.busText; ctx.textAlign = 'center'; ctx.font = `700 ${fontPx}px Consolas, monospace`; ctx.fillText(samples[segStart][k] == null ? 'x' : String(samples[segStart][k]), (xa + xb) / 2, ym + 1); }
           }
           segStart = i;
         }
@@ -90,18 +101,18 @@ export function createChrono(canvas, {onCursor} = {}) {
           if (prevY == null) ctx.moveTo(xa, y); else if (prevY !== y) ctx.lineTo(xa, y);
           ctx.lineTo(xb, y); prevY = y;
         }
-        ctx.strokeStyle = color; ctx.lineWidth = 2.2; ctx.stroke();
+        ctx.strokeStyle = color; ctx.lineWidth = t.line; ctx.stroke();
       }
       ctx.restore();
-      ctx.strokeStyle = 'rgba(233,230,207,0.08)'; ctx.beginPath(); ctx.moveTo(0, y0 + g.rowH + 0.5); ctx.lineTo(g.w, y0 + g.rowH + 0.5); ctx.stroke();
+      ctx.strokeStyle = t.rule; ctx.beginPath(); ctx.moveTo(0, y0 + g.rowH + 0.5); ctx.lineTo(g.w, y0 + g.rowH + 0.5); ctx.stroke();
     });
-    ctx.strokeStyle = 'rgba(228,194,81,0.5)'; ctx.beginPath(); ctx.moveTo(g.labelW + 0.5, 0); ctx.lineTo(g.labelW + 0.5, g.h); ctx.stroke();
+    ctx.strokeStyle = t.sep; ctx.beginPath(); ctx.moveTo(g.labelW + 0.5, 0); ctx.lineTo(g.labelW + 0.5, g.h); ctx.stroke();
     if (cursor != null && cursor >= start && cursor < start + g.visibleSteps + 1) {
       const x = g.labelW + (cursor - start + 0.5) * pxPerStep;
-      ctx.strokeStyle = '#ffffff'; ctx.setLineDash([4, 4]); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(x, g.top - 8); ctx.lineTo(x, g.h); ctx.stroke(); ctx.setLineDash([]);
+      ctx.strokeStyle = t.fg; ctx.setLineDash([4, 4]); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(x, g.top - 8); ctx.lineTo(x, g.h); ctx.stroke(); ctx.setLineDash([]);
     }
     if (!samples.length) {
-      ctx.fillStyle = '#c3c8b8'; ctx.textAlign = 'center'; ctx.font = `600 ${fontPx + 2}px "Segoe UI", sans-serif`;
+      ctx.fillStyle = t.dim; ctx.textAlign = 'center'; ctx.font = `600 ${fontPx + 2}px "Segoe UI", sans-serif`;
       ctx.fillText('Sin muestras todavía: usa ENTRADA, SALIDA o CLK.', g.labelW + g.plotW / 2, g.h / 2);
     }
     dirty = false;
