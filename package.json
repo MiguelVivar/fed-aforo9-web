@@ -8,7 +8,8 @@
     "test": "node --test tests/model.test.mjs",
     "test:browser": "node tests/browser.mjs",
     "test:motion": "node tests/motion.mjs",
-    "capture": "node tests/capture.mjs"
+    "capture": "node tests/capture.mjs",
+    "test:csp": "npm run build && node tests/csp.mjs"
   },
   "dependencies": {
     "three": "0.187.0"

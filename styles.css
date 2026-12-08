@@ -143,7 +143,9 @@ input[type=range]{accent-color:var(--yellow);width:100%;min-width:0}
 .circ-side{border-right:1px solid var(--edge);background:#141815;padding:.9rem;overflow:auto;display:flex;flex-direction:column;gap:.5rem}
 .circ-side h2,.circ-main h2{font-size:.8rem;font-family:var(--mono);letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin:.2rem 0}
 .circ-tree{list-style:none;margin:0 0 .6rem;padding:0;display:grid;gap:.2rem}
-.circ-tree li{padding-left:calc(var(--d,0) * .9rem)}
+.circ-tree li{padding-left:0}
+/* Sangría por profundidad con clases: la CSP de producción (style-src 'self') bloquea atributos style en línea. */
+.circ-tree li[data-d="1"]{padding-left:.9rem}.circ-tree li[data-d="2"]{padding-left:1.8rem}.circ-tree li[data-d="3"]{padding-left:2.7rem}.circ-tree li[data-d="4"]{padding-left:3.6rem}
 .tree-wait{color:var(--muted);font-size:.85rem;margin-bottom:.2rem}
 .tree-item{display:block;width:100%;text-align:left;min-height:2.1rem;padding:.3rem .6rem;border:1px solid var(--edge);border-radius:6px;background:#1b201c;font:600 .92rem var(--mono);color:var(--text)}
 .tree-item small{color:var(--muted);font-weight:400}

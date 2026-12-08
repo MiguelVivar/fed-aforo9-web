@@ -1,0 +1,7 @@
+{
+  "url": "http://127.0.0.1:63126/",
+  "engine": "circ",
+  "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'",
+  "errors": [],
+  "passed": true
+}

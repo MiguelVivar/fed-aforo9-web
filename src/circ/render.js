@@ -308,9 +308,13 @@ export function renderCircuit(svg, sim, instancePath = [], opts = {}) {
         const va = c.attrs.valign || 'base';
         const lines = String(c.attrs.text || '').split('\n');
         const base = va === 'top' ? 'hanging' : va === 'center' || va === 'middle' ? 'central' : va === 'bottom' ? 'text-after-edge' : 'alphabetic';
-        lines.forEach((ln, i) => mk('text', {x, y: y + i * f.size * 1.2, 'font-size': f.size, 'font-weight': f.bold ? 'bold' : 'normal',
-          'font-style': f.italic ? 'italic' : 'normal', 'text-anchor': ha === 'left' ? 'start' : ha === 'right' ? 'end' : 'middle',
-          'dominant-baseline': base, fill: c.attrs.color || '#000', 'font-family': FONT, style: 'white-space:pre'}, L.text, ln));
+        lines.forEach((ln, i) => {
+          // CSSOM (permitido por la CSP style-src 'self'); un atributo style en línea sería bloqueado.
+          const t = mk('text', {x, y: y + i * f.size * 1.2, 'font-size': f.size, 'font-weight': f.bold ? 'bold' : 'normal',
+            'font-style': f.italic ? 'italic' : 'normal', 'text-anchor': ha === 'left' ? 'start' : ha === 'right' ? 'end' : 'middle',
+            'dominant-baseline': base, fill: c.attrs.color || '#000', 'font-family': FONT}, L.text, ln);
+          t.style.whiteSpace = 'pre';
+        });
         break;
       }
       case 'sub': {
