@@ -250,6 +250,9 @@ export function createParking(host, {onHover, onFollow} = {}) {
 
   /* ── Farolas, árboles y mobiliario ── */
   const lamps = [];
+  // Luces reales de farola (sólo calidad Alta): se crean al elegir Alta y luego sólo se muestran u ocultan.
+  const LAMP_POS = [];
+  let lampLights = null;
   const bulbMat = new THREE.MeshStandardMaterial({color: '#fff6dc', emissive: '#ffd890', emissiveIntensity: 0.1});
   const poolMat = new THREE.MeshBasicMaterial({map: glowTex, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0});
   for (const [x, z, dir] of [[-6.5, -7.6, 1], [1.5, -7.6, 1], [9.5, -7.6, 1], [-13.4, 2.6, -1], [12.7, -1.5, 0]]) {
@@ -263,15 +266,18 @@ export function createParking(host, {onHover, onFollow} = {}) {
     const halo = new THREE.Sprite(new THREE.SpriteMaterial({map: whiteGlow, color: '#ffd890', transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0}));
     halo.scale.set(1.6, 1.6, 1); halo.position.set(ax, 4.2, az); g.add(halo);
     lamps.push({bulb, pool, halo});
+    LAMP_POS.push(new THREE.Vector3(x + ax, 4.1, z + az));
   }
   const trunk = mat('#6b5640'), leaf = mat('#5f7a4a'), leafDark = mat('#4b6340');
+  // Vegetación decorativa: en calidad Baja se oculta (menos geometría y sombras).
+  const decor = new THREE.Group(); decor.name = 'decor'; scene.add(decor);
   for (const [x, z, s] of [[-14.2, -6.4, 1], [-14.6, 6.2, 0.9], [14.3, -6.2, 1.1], [14.6, 6.3, 0.95], [-2.5, -9.3, 0.85], [6.5, -9.4, 1]]) {
-    cyl(0.12 * s, 0.17 * s, 1.7 * s, x, 0.85 * s, z, trunk, scene, 8);
+    cyl(0.12 * s, 0.17 * s, 1.7 * s, x, 0.85 * s, z, trunk, decor, 8);
     for (const [y, r, m] of [[1.9, 0.95, leaf], [2.6, 0.7, leafDark]]) {
-      const crown = new THREE.Mesh(new THREE.IcosahedronGeometry(r * s, 1), m); crown.position.set(x, y * s, z); crown.castShadow = true; scene.add(crown);
+      const crown = new THREE.Mesh(new THREE.IcosahedronGeometry(r * s, 1), m); crown.position.set(x, y * s, z); crown.castShadow = true; decor.add(crown);
     }
   }
-  for (let x = -11; x < 12; x += 2.2) box(1.6, 0.5, 0.6, x, 0.25, -8.6, leafDark);
+  for (let x = -11; x < 12; x += 2.2) box(1.6, 0.5, 0.6, x, 0.25, -8.6, leafDark, decor);
 
   /* ── Autos detallados y variados ── */
   const PALETTE = ['#b8322a', '#2f5d8a', '#e6e4dc', '#9ea3a6', '#2b2e31', '#3f6b4a', '#6fa3b8', '#7a2a35', '#c9b48a'];
@@ -416,6 +422,7 @@ export function createParking(host, {onHover, onFollow} = {}) {
     groundMat.color.set(mix(DAY.ground, NIGHT.ground, t));
     bulbMat.emissiveIntensity = 0.1 + t * 2.6; poolMat.opacity = t * 0.6;
     for (const l of lamps) l.halo.material.opacity = t * 0.9;
+    if (lampLights) for (const l of lampLights) l.intensity = t * 26;
     glassMat.emissive.set('#a88a3c'); glassMat.emissiveIntensity = t * 0.9;
     armLamp.material.emissiveIntensity = 0.4 + t * 1.5;
     for (const c of cars) { c.userData.head.emissiveIntensity = 0.35 + t * 1.8; c.userData.tail.emissiveIntensity = 0.25 + t * 1.4; }
@@ -486,6 +493,27 @@ export function createParking(host, {onHover, onFollow} = {}) {
       return;
     }
     controls.update();
+  }
+
+  /* ── Calidad gráfica (src/quality.js decide el nivel; aquí sólo se aplica, sin recrear el renderer) ── */
+  let quality = {level: 'inicial', shadows: true, shadowMapSize: 1024, maxPixelRatio: 1.75, lampLights: false, decor: true};
+  function setQuality(level, cfg) {
+    const shadowsChanged = cfg.shadows !== renderer.shadowMap.enabled;
+    renderer.setPixelRatio(Math.min(devicePixelRatio || 1, cfg.maxPixelRatio));
+    renderer.shadowMap.enabled = cfg.shadows; sun.castShadow = cfg.shadows;
+    if (sun.shadow.mapSize.x !== cfg.shadowMapSize) {
+      sun.shadow.mapSize.set(cfg.shadowMapSize, cfg.shadowMapSize);
+      sun.shadow.map?.dispose(); sun.shadow.map = null; // se regenera con el nuevo tamaño
+    }
+    if (cfg.lampLights && !lampLights) {
+      lampLights = LAMP_POS.map(p => { const l = new THREE.PointLight(0xffd890, 0, 13, 2); l.position.copy(p); scene.add(l); return l; });
+    }
+    if (lampLights) for (const l of lampLights) { l.visible = cfg.lampLights; l.intensity = night * 26; }
+    decor.visible = cfg.decor;
+    // Activar/desactivar sombras cambia los shaders: se marca cada material para recompilar una vez.
+    if (shadowsChanged) scene.traverse(o => { const m = o.material; if (m) for (const x of Array.isArray(m) ? m : [m]) x.needsUpdate = true; });
+    quality = {level, ...cfg};
+    resize();
   }
 
   /* ── Tamaño: ResizeObserver, DPR acotado, desplazamiento por el panel ── */
@@ -607,6 +635,10 @@ export function createParking(host, {onHover, onFollow} = {}) {
     setCinematic(on) { cinematic = Boolean(on); if (!cinematic && follow) { follow = null; onFollow?.(false); setPreset(preset, 900); } },
     setNight(on, instant = false) { nightTarget = on ? 1 : 0; if (instant || reduced()) { night = nightTarget; applyNight(night); } },
     setInset(px, bottom = 0) { const v = Math.max(0, Math.round(px)), b = Math.max(0, Math.round(bottom)); if (v === inset && b === insetB) return; inset = v; insetB = b; resize(); if (!follow) setPreset(preset, 500); },
+    setQuality,
+    frameCount: () => frames,
+    isActive: () => active,
+    glContext: () => renderer.getContext(),
     setActive(on) { if (on === active) return; active = on; renderer.setAnimationLoop(on ? frame : null); if (on) { last = performance.now(); resize(); } },
     stats() {
       return {webgl: renderer.getContext() instanceof WebGL2RenderingContext, drawCalls: renderer.info.render.calls, triangles: renderer.info.render.triangles,
@@ -614,6 +646,8 @@ export function createParking(host, {onHover, onFollow} = {}) {
         night: nightTarget === 1, nightLevel: night, preset, cinematic, following: Boolean(follow?.on), active, frames,
         pulses: Object.fromEntries(Object.entries(cables).map(([k, c]) => [k, c.count])), activePulses: Object.values(cables).reduce((n, c) => n + c.pulses.length, 0),
         canvas: {w: renderer.domElement.width, h: renderer.domElement.height}, pixelRatio: renderer.getPixelRatio(),
+        quality: quality.level, shadows: renderer.shadowMap.enabled, sunCastShadow: sun.castShadow, shadowMapSize: sun.shadow.mapSize.x,
+        lampLights: lampLights ? lampLights.filter(l => l.visible).length : 0, decor: decor.visible,
         segments: Object.entries(segMeshes).filter(([, m]) => m.material === segOn).map(([k]) => k).join(''),
         leds: Object.fromEntries(Object.entries(leds).map(([k, l]) => [k, l.led.material === l.on ? 1 : 0])),
         carTypes: cars.map(c => c.userData.type), carColors: cars.map(c => c.userData.color)};
@@ -621,7 +655,7 @@ export function createParking(host, {onHover, onFollow} = {}) {
     dispose() {
       disposed = true; motions.clear(); motionPreference.removeEventListener('change', settleReduced); observer.disconnect();
       renderer.domElement.removeEventListener('pointermove', onMove); renderer.domElement.removeEventListener('pointerleave', onLeave);
-      controls.dispose(); renderer.setAnimationLoop(null); renderer.dispose();
+      controls.dispose(); renderer.setAnimationLoop(null); sun.shadow.map?.dispose(); renderer.dispose();
     },
   };
 }

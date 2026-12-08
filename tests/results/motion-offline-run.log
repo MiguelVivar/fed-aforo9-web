@@ -1,5 +1,5 @@
 {
-  "artifact": "file:///C:/Users/mviva/OneDrive/Documentos/UNIVERSIDAD/VII%20CICLO/CURSOS/FUNDAMENTOS%20DE%20ELECTR%C3%93NICA%20DIGITAL/PROYECTOS/Proyecto_Integrador_2P/06_Web3D/index.html",
+  "artifact": "file:///<WEB_ROOT>/index.html",
   "checks": [
     "exactly nine existing physical vehicle objects",
     "capture alone does not move vehicles",

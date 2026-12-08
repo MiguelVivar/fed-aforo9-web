@@ -1,0 +1,3 @@
+Análisis nativo del circuito implementado. Sin introducir indiferencias de diseño: se conserva el comportamiento real incluso fuera del dominio funcional.
+LLENO = Q3⋅Q0
+VACIO = ~Q3⋅~Q2⋅~Q1⋅~Q0

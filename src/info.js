@@ -40,6 +40,10 @@ export const INFO = {
   'cable-DN': ['DN: control → contador', 'Orden de restar. Brilla mientras DN = 1.'],
   'cable-Q': ['Q3..Q0: contador → bcd_7seg', 'Bus de 4 bits con el estado. Un pulso viaja cuando cambia Q.'],
   'cable-SEG': ['a–g: bcd_7seg → display', 'Segmentos del display. Un pulso viaja cuando cambia el número mostrado.'],
+  // Modos de exposición (barra superior)
+  presenter: ['Modo presentador (M)', 'Texto y números más grandes para el proyector y un aviso grande del último evento: entrada, salida, RECHAZO, CONFLICTO o RESET.'],
+  contrast: ['Alto contraste (K)', 'Paleta de contraste alto (WCAG AA) en toda la aplicación: barra, panel, pestañas y cronograma.'],
+  sound: ['Sonidos (U)', 'Sonidos sintetizados en el navegador: barrera al aceptar, clic en cada flanco de reloj y alerta en RECHAZO o CONFLICTO. Desactivados por defecto.'],
 };
 
 export function infoHTML(key) {

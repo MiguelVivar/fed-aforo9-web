@@ -34,8 +34,25 @@ try {
   await page.keyboard.press('3'); await page.waitForTimeout(300);
   await page.keyboard.press('1'); await page.click('#btn-demo'); await page.waitForTimeout(300); await page.click('#demo-next'); await page.click('#demo-exit');
   await page.keyboard.press('?'); await page.keyboard.press('Escape');
-  const result = {url, engine, csp: headers['Content-Security-Policy'], errors, passed: errors.length === 0 && engine === 'circ'};
+  // v3: Diseño, Dividida, escenarios (menú y teclado), presentador, contraste, sonidos y calidad, en todas las vistas.
+  const visited = [];
+  await page.keyboard.press('4'); await page.waitForTimeout(400); visited.push('diseño');
+  await page.keyboard.press('5'); await page.waitForTimeout(400); visited.push('dividida');
+  await page.keyboard.press('1'); await page.click('#btn-scen'); await page.waitForTimeout(150); await page.click('#scen-menu [data-scen="rechazo0"]');
+  await page.waitForFunction(() => !aforo9.snapshot().scenario.active, {}, {timeout: 20000}); visited.push('escenario por menú');
+  for (const mode of ['m', 'k', 'u']) {
+    await page.keyboard.press(mode); await page.waitForTimeout(150);
+    for (const v of ['1', '2', '3', '4', '5']) { await page.keyboard.press(v); await page.waitForTimeout(250); await page.keyboard.press('e'); await page.keyboard.press('c'); }
+    visited.push(`modo ${mode} en las 5 vistas`);
+  }
+  await page.keyboard.press('Shift+Digit1'); await page.waitForFunction(() => aforo9.snapshot().scenario.steps >= 3, {}, {timeout: 15000}); await page.keyboard.press('Escape'); visited.push('escenario por teclado + Esc');
+  await page.keyboard.press('1');
+  for (const q of ['baja', 'media', 'alta', 'auto']) { await page.evaluate(l => { document.getElementById('grp-scene').open = true; document.querySelector(`.panel [data-quality=${l}]`).click(); }, q); await page.waitForTimeout(250); }
+  visited.push('calidad baja/media/alta/auto');
+  await page.keyboard.press('?'); await page.click('#help [data-quality=media]'); await page.click('#help [data-pref=contrast]'); await page.keyboard.press('Escape'); visited.push('ayuda y preferencias');
+  await page.click('#btn-demo'); await page.waitForTimeout(300); for (let i = 0; i < 7; i++) await page.click('#demo-next'); await page.waitForTimeout(500); await page.click('#demo-exit'); visited.push('demo con presentador');
+  const result = {url, engine, csp: headers['Content-Security-Policy'], visited, errors, passed: errors.length === 0 && engine === 'circ'};
   await fs.writeFile(path.join(root, 'tests/results/csp.json'), JSON.stringify(result, null, 2));
-  console.log(JSON.stringify({passed: result.passed, engine, errors: errors.length}));
+  console.log(JSON.stringify({passed: result.passed, engine, visited: visited.length, errors: errors.length}));
   if (!result.passed) { console.error(errors.slice(0, 5)); process.exitCode = 1; }
 } finally { await browser.close(); server.close(); }

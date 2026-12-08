@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
-    "test": "node --test tests/model.test.mjs",
+    "test": "node --test tests/model.test.mjs tests/v3.test.mjs tests/circ.test.mjs tests/design.test.mjs",
+    "test:design": "node tests/design.mjs",
+    "test:integration": "node tests/integration-v3.mjs",
     "test:browser": "node tests/browser.mjs",
     "test:motion": "node tests/motion.mjs",
     "capture": "node tests/capture.mjs",

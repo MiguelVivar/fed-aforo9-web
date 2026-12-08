@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#171a19">
 <title>Aforo9 · Control de aforo con lógica digital</title>
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="design.css">
 <script defer src="assets/app.js"></script>
 </head>
 <body>
@@ -16,16 +16,23 @@
     <span class="logos"><img src="assets/logo_unica.png" alt="Universidad Nacional San Luis Gonzaga"><img src="assets/logo_fis.png" alt="Facultad de Ingeniería de Sistemas"></span>
   </div>
   <nav class="tabs" role="tablist" aria-label="Vistas">
-    <button type="button" role="tab" id="tab-3d" data-view="3d" aria-controls="view-3d" aria-selected="true">Maqueta 3D <kbd>1</kbd></button>
+    <button type="button" role="tab" id="tab-3d" data-view="3d" aria-controls="view-3d" aria-selected="true"><span class="lbl-long">Maqueta </span>3D <kbd>1</kbd></button>
     <button type="button" role="tab" id="tab-circ" data-view="circ" aria-controls="view-circ" aria-selected="false" tabindex="-1">Circuito <kbd>2</kbd></button>
     <button type="button" role="tab" id="tab-chrono" data-view="chrono" aria-controls="view-chrono" aria-selected="false" tabindex="-1">Cronograma <kbd>3</kbd></button>
+    <button type="button" role="tab" id="tab-design" data-view="design" aria-controls="view-design" aria-selected="false" tabindex="-1">Diseño <kbd>4</kbd></button>
+    <button type="button" role="tab" id="tab-split" data-view="split" aria-controls="view-3d view-circ" aria-selected="false" tabindex="-1">Dividida <kbd>5</kbd></button>
   </nav>
   <div class="top-actions">
     <div class="aforo-pill" id="aforo-pill" data-info="Q"><span class="pill-label">AFORO</span><strong id="aforo-count">0</strong><span class="pill-of">/ 9</span><span class="pill-free" id="aforo-free">9 libres</span></div>
     <p class="sr-only" id="aforo-live" role="status" aria-live="polite">Aforo 0 de 9.</p>
-    <button type="button" id="btn-demo" class="primary">▶ Demo guiada</button>
+    <button type="button" id="btn-demo" class="primary">▶ Demo<span class="lbl-long"> guiada</span></button>
     <button type="button" id="btn-trace" aria-expanded="false" aria-controls="trace">Traza</button>
-    <button type="button" id="btn-help" class="icon" aria-label="Ayuda y atajos de teclado (tecla ?)" aria-haspopup="dialog">?</button>
+    <div class="mode-group" role="group" aria-label="Modos de exposición">
+      <button type="button" id="btn-presenter" class="icon mode" aria-pressed="false" aria-label="Modo presentador (tecla M)" data-info="presenter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4.5h18M4.5 4.5v10h15v-10M12 14.5v3.2M8 21l4-3.3 4 3.3M8.5 11.5l2.6-2.6 2 2 3-3.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" id="btn-contrast" class="icon mode" aria-pressed="false" aria-label="Alto contraste (tecla K)" data-info="contrast"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.4" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 3.6a8.4 8.4 0 0 1 0 16.8z" fill="currentColor"/></svg></button>
+      <button type="button" id="btn-sound" class="icon mode" aria-pressed="false" aria-label="Sonidos (tecla U)" data-info="sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path class="snd-on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.6 7.6 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="snd-off" d="M15.5 9.5l5 5M20.5 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    </div>
+    <button type="button" id="btn-help" class="icon" aria-label="Ayuda, atajos y preferencias (tecla ?)" aria-haspopup="dialog">?</button>
     <button type="button" id="btn-fs" class="icon" aria-label="Pantalla completa (tecla F)" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button>
   </div>
 </header>
@@ -62,6 +69,10 @@
       <p class="circ-help" id="circ-help"></p>
       <p class="circ-source" id="circ-source"></p>
     </div>
+  </section>
+
+  <section id="view-design" class="view view-design" role="tabpanel" aria-labelledby="tab-design" hidden>
+    <div id="design-root" class="design-root"></div>
   </section>
 
   <section id="view-chrono" class="view view-chrono" role="tabpanel" aria-labelledby="tab-chrono" hidden>
@@ -105,24 +116,36 @@
         <button type="button" id="clock" class="act act-clk" data-info="CLK">CLK ↑↓<kbd>C</kbd></button>
         <button type="button" id="reset" class="act act-reset" data-info="RESET">RESET<kbd>R</kbd></button>
       </div>
-      <div class="group">
-        <div class="group-label">Reloj</div>
+      <div class="scen-row">
+        <button type="button" id="btn-scen" class="scen-btn" aria-haspopup="menu" aria-expanded="false" aria-controls="scen-menu"><span id="scen-btn-label">Escenarios rápidos</span><span class="caret" aria-hidden="true">▾</span></button>
+      </div>
+      <details class="group fold" id="grp-clock" open>
+        <summary class="group-label">Reloj <span class="sum-state" id="sum-clock">manual</span></summary>
         <div class="seg" role="group" aria-label="Modo de reloj"><button type="button" id="clk-manual" aria-pressed="true">Manual</button><button type="button" id="clk-auto" aria-pressed="false">Automático</button></div>
         <div class="auto-row" id="auto-row">
           <label for="clk-speed">Velocidad</label><input type="range" id="clk-speed" min="0.5" max="4" step="0.5" value="1"><output id="clk-speed-out" for="clk-speed">1 Hz</output>
           <button type="button" id="clk-pause" aria-pressed="false">Pausa</button>
         </div>
-      </div>
-      <div class="group">
-        <div class="group-label">Escena</div>
+      </details>
+      <details class="group fold" id="grp-scene" open>
+        <summary class="group-label">Escena <span class="sum-state" id="sum-scene">día</span></summary>
         <div class="seg" role="group" aria-label="Iluminación"><button type="button" id="day" aria-pressed="true">☀ Día</button><button type="button" id="night" aria-pressed="false">☾ Noche</button></div>
         <div class="seg cams" role="group" aria-label="Cámara"><button type="button" data-cam="perspectiva" aria-pressed="true">Perspectiva</button><button type="button" data-cam="planta" aria-pressed="false">Planta</button><button type="button" data-cam="caseta" aria-pressed="false">Caseta</button><button type="button" data-cam="totem" aria-pressed="false">Tótem</button></div>
         <label class="switch"><input type="checkbox" id="cinematic"><span>Cámara cinematográfica: sigue al auto</span></label>
-      </div>
+        <div class="quality-row">
+          <span class="q-label" id="q-label-panel">Gráficos</span>
+          <div class="seg q-seg" role="group" aria-labelledby="q-label-panel" data-quality-group><button type="button" data-quality="auto" aria-pressed="true">Auto</button><button type="button" data-quality="alta" aria-pressed="false">Alta</button><button type="button" data-quality="media" aria-pressed="false">Media</button><button type="button" data-quality="baja" aria-pressed="false">Baja</button></div>
+        </div>
+        <p class="q-effective" data-quality-effective>Calidad efectiva: —</p>
+      </details>
       <p class="feedback" id="feedback" role="status" aria-live="polite">Listo. Pulsa ENTRADA (E) y luego CLK (C).</p>
     </div>
     <button type="button" class="panel-pill" id="panel-pill" hidden aria-controls="panel-body" aria-label="Desplegar panel de control (tecla P)">◂ Panel · Aforo <b id="pill-q">0</b>/9</button>
   </aside>
+
+  <p class="scen-badge" id="scen-badge" hidden><span class="dot" aria-hidden="true"></span><span id="scen-badge-text">Escenario</span><kbd>Esc</kbd></p>
+  <div class="event-banner" id="event-banner" role="status" aria-live="polite" aria-atomic="true" hidden><span class="eb-kicker">Último evento</span><strong id="event-text"></strong></div>
+  <div class="scen-menu" id="scen-menu" role="menu" aria-label="Escenarios rápidos" hidden></div>
 
   <div class="demo" id="demo" role="region" aria-label="Demo guiada" hidden>
     <div class="demo-steps" id="demo-steps" aria-hidden="true"></div>
@@ -152,7 +175,7 @@
 
 <div class="modal" id="help" role="dialog" aria-modal="true" aria-labelledby="help-title" hidden>
   <div class="modal-card">
-    <div class="drawer-head"><h2 id="help-title">Atajos y ayuda</h2><button type="button" id="help-close" class="icon" aria-label="Cerrar ayuda (Esc)">✕</button></div>
+    <div class="drawer-head"><h2 id="help-title">Atajos, ayuda y preferencias</h2><button type="button" id="help-close" class="icon" aria-label="Cerrar ayuda (Esc)">✕</button></div>
     <div class="help-grid">
       <dl class="keys">
         <div><dt><kbd>E</kbd></dt><dd>Pulso de ENTRADA</dd></div>
@@ -160,6 +183,11 @@
         <div><dt><kbd>C</kbd></dt><dd>Ciclo de reloj (CLK ↑↓)</dd></div>
         <div><dt><kbd>R</kbd></dt><dd>RESET asíncrono</dd></div>
         <div><dt><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></dt><dd>Vistas 3D · Circuito · Cronograma</dd></div>
+        <div><dt><kbd>4</kbd> <kbd>5</kbd></dt><dd>Vista Diseño · vista Dividida (3D + Circuito)</dd></div>
+        <div><dt><kbd>⇧</kbd><kbd>1</kbd>–<kbd>5</kbd></dt><dd>Escenarios rápidos: Mayús + 1 a 5 (Esc los detiene)</dd></div>
+        <div><dt><kbd>M</kbd></dt><dd>Modo presentador (texto grande y aviso)</dd></div>
+        <div><dt><kbd>K</kbd></dt><dd>Alto contraste</dd></div>
+        <div><dt><kbd>U</kbd></dt><dd>Sonidos (desactivados por defecto)</dd></div>
         <div><dt><kbd>F</kbd></dt><dd>Pantalla completa</dd></div>
         <div><dt><kbd>Espacio</kbd></dt><dd>Pausa / continúa la demo (o el reloj automático)</dd></div>
         <div><dt><kbd>N</kbd> <kbd>A</kbd></dt><dd>Demo: paso siguiente / anterior</dd></div>
@@ -169,6 +197,13 @@
         <div><dt><kbd>?</kbd> <kbd>Esc</kbd></dt><dd>Esta ayuda · cerrar</dd></div>
       </dl>
       <div class="scope">
+        <h3>Preferencias</h3>
+        <div class="prefs">
+          <span class="q-label" id="q-label-help">Calidad gráfica</span>
+          <div class="seg q-seg" role="group" aria-labelledby="q-label-help" data-quality-group><button type="button" data-quality="auto" aria-pressed="true">Automática</button><button type="button" data-quality="alta" aria-pressed="false">Alta</button><button type="button" data-quality="media" aria-pressed="false">Media</button><button type="button" data-quality="baja" aria-pressed="false">Baja</button></div>
+          <p class="q-effective" data-quality-effective>Calidad efectiva: —</p>
+          <div class="pref-toggles"><button type="button" class="pref" data-pref="presenter" aria-pressed="false">Presentador <kbd>M</kbd></button><button type="button" class="pref" data-pref="contrast" aria-pressed="false">Alto contraste <kbd>K</kbd></button><button type="button" class="pref" data-pref="sound" aria-pressed="false">Sonidos <kbd>U</kbd></button></div>
+        </div>
         <h3>Cómo funciona</h3>
         <p>ENTRADA y SALIDA son <strong>pulsos</strong>: el bloque captura (latch SR) los guarda en LE/LS mientras CLK = 0. Sólo el <strong>flanco de subida</strong> de CLK cambia el conteo Q3..Q0 y consume las solicitudes.</p>
         <p>LE = LS = 1 → CONFLICTO (no cuenta). Entrada en 9 o salida en 0 → RECHAZO. Ambos indicadores se conservan hasta el siguiente flanco o RESET.</p>

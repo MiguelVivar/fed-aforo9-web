@@ -83,7 +83,7 @@ export function createCircuitView({logic, els, tooltip}) {
   if (typeof ResizeObserver === 'function') new ResizeObserver(() => requestAnimationFrame(refit)).observe(els.svg);
   if (engine) {
     els.empty.hidden = true;
-    els.source.textContent = 'Fuente: Control_Aforo_Estacionamiento.circ (re-simulación fiel del archivo, no Logisim en ejecución)';
+    els.source.textContent = 'Fuente: Control_Aforo_Estacionamiento.circ (re-simulación fiel del archivo, no Logisim en ejecución). Halo amarillo: señales y bloques que cambiaron en la última acción.';
     try { tree = normalizeTree(engine.api.listInstances(engine.project)); } catch { tree = []; }
     open([]);
   } else {
@@ -100,6 +100,8 @@ export function createCircuitView({logic, els, tooltip}) {
     update(s) { setValues(s); view?.update?.(); },
     setActive(on) { if (on) { view?.update?.(); requestAnimationFrame(refit); } },
     path: () => [...path],
+    /** Camino activo de la última acción en el subcircuito abierto (ver renderCircuit().changed). */
+    changed: () => view?.changed?.() ?? null,
     hasEngine: Boolean(engine),
   };
 }

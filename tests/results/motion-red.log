@@ -1,5 +1,5 @@
 {
-  "artifact": "file:///C:/Users/mviva/OneDrive/Documentos/UNIVERSIDAD/VII%20CICLO/CURSOS/FUNDAMENTOS%20DE%20ELECTR%C3%93NICA%20DIGITAL/PROYECTOS/Proyecto_Integrador_2P/06_Web3D/index.html",
+  "artifact": "file:///<WEB_ROOT>/index.html",
   "checks": [
     "exactly nine existing physical vehicle objects",
     "capture alone does not move vehicles"
@@ -558,15 +558,15 @@
   "network": [],
   "browser": "158.0.4370.33",
   "passed": false,
-  "failure": "AssertionError [ERR_ASSERTION]: accepted entry changes real mesh coordinates over time\n    at check (file:///C:/Users/mviva/OneDrive/Documentos/UNIVERSIDAD/VII%20CICLO/CURSOS/FUNDAMENTOS%20DE%20ELECTR%C3%93NICA%20DIGITAL/PROYECTOS/Proyecto_Integrador_2P/06_Web3D/tests/motion.mjs:9:39)\n    at file:///C:/Users/mviva/OneDrive/Documentos/UNIVERSIDAD/VII%20CICLO/CURSOS/FUNDAMENTOS%20DE%20ELECTR%C3%93NICA%20DIGITAL/PROYECTOS/Proyecto_Integrador_2P/06_Web3D/tests/motion.mjs:32:3"
+  "failure": "AssertionError [ERR_ASSERTION]: accepted entry changes real mesh coordinates over time\n    at check (file:///<WEB_ROOT>/tests/motion.mjs:9:39)\n    at file:///<WEB_ROOT>/tests/motion.mjs:32:3"
 }
 node:internal/modules/run_main:107
     triggerUncaughtException(
     ^
 
 AssertionError [ERR_ASSERTION]: accepted entry changes real mesh coordinates over time
-    at check (file:///C:/Users/mviva/OneDrive/Documentos/UNIVERSIDAD/VII%20CICLO/CURSOS/FUNDAMENTOS%20DE%20ELECTR%C3%93NICA%20DIGITAL/PROYECTOS/Proyecto_Integrador_2P/06_Web3D/tests/motion.mjs:9:39)
-    at file:///C:/Users/mviva/OneDrive/Documentos/UNIVERSIDAD/VII%20CICLO/CURSOS/FUNDAMENTOS%20DE%20ELECTR%C3%93NICA%20DIGITAL/PROYECTOS/Proyecto_Integrador_2P/06_Web3D/tests/motion.mjs:32:3 {
+    at check (file:///<WEB_ROOT>/tests/motion.mjs:9:39)
+    at file:///<WEB_ROOT>/tests/motion.mjs:32:3 {
   generatedMessage: false,
   code: 'ERR_ASSERTION',
   actual: false,
